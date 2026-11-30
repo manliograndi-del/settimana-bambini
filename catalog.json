@@ -16768,6 +16768,102 @@
         "2027-01-20T16:30:00+01:00": "2027-01-20T17:45:00+01:00"
       },
       "startsAt": "2027-01-20T16:30:00+01:00"
+    },
+    {
+      "discoverySources": [],
+      "verificationMethod": "Pagina Eventbrite dell’organizzatore letta il 30 novembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-11-30",
+      "scheduleType": "single",
+      "organizationId": "org-cpd-consulta",
+      "id": "nessuno-fuori-gioco-disfestival",
+      "illustration": "icona-sport.webp",
+      "title": "Nessuno fuori gioco – sport per tutti al DisFestival",
+      "category": "Sport",
+      "municipality": "Torino",
+      "venue": "Pala Gianni Asti (ex Pala Ruffini) · viale Bistolfi 10, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Per tutta la famiglia",
+      "costLabel": "Gratuito",
+      "costBand": "free",
+      "booking": "Registrazione gratuita su Eventbrite",
+      "url": "https://www.eventbrite.it/e/biglietti-nessuno-fuori-gioco-2004212472457",
+      "description": "Nella Giornata internazionale delle persone con disabilità, una mattinata di sport inclusivo con musica, spettacoli, danza e prove di tante discipline. Aperta a scuole, bambini e famiglie.",
+      "occurrences": [
+        "2026-12-03T09:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-03T09:30:00+01:00": "2026-12-03T12:30:00+01:00"
+      },
+      "startsAt": "2026-12-03T09:30:00+01:00"
+    },
+    {
+      "discoverySources": [],
+      "verificationMethod": "Pagina Eventbrite dell’organizzatore letta il 30 novembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-11-30",
+      "scheduleType": "single",
+      "organizationId": "org-cpd-consulta",
+      "id": "cipidillo-disfestival-pianezza",
+      "illustration": "illustrations-a.webp",
+      "title": "Le avventure di Cipidillo – DisFestival",
+      "category": "Teatro",
+      "municipality": "Pianezza",
+      "venue": "Nuovo Musinè Sport Village · via dei Prati 16, Pianezza",
+      "ageMinMonths": 60,
+      "ageMaxMonths": null,
+      "ageLabel": "Dai 5 anni",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Prenotazione su Eventbrite",
+      "url": "https://www.eventbrite.it/e/biglietti-le-avventure-di-cipidillo-storia-di-un-grillo-pianezza-2003964442593",
+      "description": "Lo spettacolo della Fondazione TRG sul piccolo grillo verde che cerca «qualcosa che possa fare felice il mondo», in una replica per famiglie del DisFestival della CPD.",
+      "occurrences": [
+        "2026-12-06T15:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-06T15:00:00+01:00": "2026-12-06T17:30:00+01:00"
+      },
+      "startsAt": "2026-12-06T15:00:00+01:00"
+    },
+    {
+      "discoverySources": [],
+      "verificationMethod": "Pagina Eventbrite dell’organizzatore letta il 30 novembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-11-30",
+      "scheduleType": "single",
+      "organizationId": "org-cpd-consulta",
+      "id": "cipidillo-disfestival-torino",
+      "illustration": "illustrations-a.webp",
+      "title": "Le avventure di Cipidillo – DisFestival",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Casa del Teatro Ragazzi e Giovani · corso Galileo Ferraris 266",
+      "ageMinMonths": 60,
+      "ageMaxMonths": null,
+      "ageLabel": "Dai 5 anni",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Posti esauriti: lista d’attesa su Eventbrite",
+      "url": "https://www.eventbrite.it/e/biglietti-le-avventure-di-cipidillo-storia-di-un-grillo-2003337083144",
+      "description": "Lo spettacolo della Fondazione TRG sul piccolo grillo verde che cerca «qualcosa che possa fare felice il mondo», in una replica per famiglie del DisFestival della CPD.",
+      "occurrences": [
+        "2026-12-08T15:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-08T15:00:00+01:00": "2026-12-08T17:30:00+01:00"
+      },
+      "startsAt": "2026-12-08T15:00:00+01:00"
     }
   ],
   "organizations": [
@@ -19207,6 +19303,19 @@
       "rightsStatus": "da_valutare",
       "acquisitionMethod": "manuale",
       "notes": "Aggiunta con il giro del 30 novembre 2026."
+    },
+    {
+      "id": "org-cpd-consulta",
+      "name": "CPD – Consulta per le Persone in Difficoltà",
+      "category": "Associazioni e ludoteche",
+      "municipality": "Torino",
+      "url": "https://www.cpdconsulta.it/",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-11-30",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta il 30 novembre 2026 (DisFestival, prenotazioni su Eventbrite)."
     }
   ]
 }
