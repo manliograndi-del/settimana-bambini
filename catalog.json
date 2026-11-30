@@ -5785,25 +5785,35 @@
       "ageLabel": "3–5 anni",
       "costLabel": "Gratuito",
       "costBand": "free",
-      "booking": "Accesso libero; info Biblioteche civiche torinesi",
-      "url": "",
-      "description": "Laboratorio di lettura per bambini da 3 a 5 anni, ogni mercoledì pomeriggio. Si tiene alla Casa della Salute dei bambini e dei ragazzi, a cura delle Biblioteche civiche.",
-      "discoverySources": [
-        "https://www.torinobimbi.it/3-6-anni"
-      ],
-      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 ottobre 2026. Note: Sito dell'organizzatore non trovato (31 ottobre 2026): dati da TorinoBimbi, link tolto su richiesta di Manlio; contatti nella prenotazione. Ogni mercoledì fino al 9 giugno 2027. Ora di fine non indicata.",
+      "booking": "Accesso libero; info cds.bambini@aslcittaditorino.it, tel. 011 70953621",
+      "url": "https://www.aslcittaditorino.it/wp-content/uploads/2019/03/I-libri-del-mercoledi-3.pdf",
+      "description": "Letture ad alta voce per bambini da 3 a 5 anni, tutti i mercoledì dalle 16:30 alle 17:30 alla Casa della Salute dei bambini e dei ragazzi, con i volontari del Servizio civile e le Senior civiche. Pausa durante le vacanze scolastiche.",
+      "discoverySources": [],
+      "verificationMethod": "Locandina ufficiale ASL Città di Torino (stagione 16/9/2026-9/6/2027) letta il 30 novembre 2026.",
       "verifiedBy": "Ricerca assistita su fonte originale",
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
-      "status": "withdrawn",
-      "verifiedAt": "2026-10-31",
+      "status": "published",
+      "verifiedAt": "2026-11-30",
       "scheduleType": "limited_series",
       "occurrences": [
-        "2026-11-04T16:30:00+01:00",
-        "2026-11-11T16:30:00+01:00"
+        "2026-12-02T16:30:00+01:00",
+        "2026-12-09T16:30:00+01:00",
+        "2026-12-16T16:30:00+01:00",
+        "2027-01-13T16:30:00+01:00",
+        "2027-01-20T16:30:00+01:00",
+        "2027-01-27T16:30:00+01:00"
       ],
-      "startsAt": "2026-11-04T16:30:00+01:00",
-      "withdrawnReason": "Tolto il 31 ottobre 2026: l'unica pagina con i dati era TorinoBimbi e Manlio non vuole link a TorinoBimbi. Rimettere quando si trova la pagina dell'organizzatore."
+      "startsAt": "2026-12-02T16:30:00+01:00",
+      "withdrawnReason": "Tolto il 31 ottobre 2026: l'unica pagina con i dati era TorinoBimbi e Manlio non vuole link a TorinoBimbi. Rimettere quando si trova la pagina dell'organizzatore.",
+      "occurrenceEnds": {
+        "2026-12-02T16:30:00+01:00": "2026-12-02T17:30:00+01:00",
+        "2026-12-09T16:30:00+01:00": "2026-12-09T17:30:00+01:00",
+        "2026-12-16T16:30:00+01:00": "2026-12-16T17:30:00+01:00",
+        "2027-01-13T16:30:00+01:00": "2027-01-13T17:30:00+01:00",
+        "2027-01-20T16:30:00+01:00": "2027-01-20T17:30:00+01:00",
+        "2027-01-27T16:30:00+01:00": "2027-01-27T17:30:00+01:00"
+      }
     },
     {
       "id": "gioca-alla-fiaba-pinocchio-incontra-geppetto-e-m",
