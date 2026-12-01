@@ -110,7 +110,8 @@ h2 small{font:700 13px var(--body);color:var(--muted);margin-left:6px}
 .gstack{display:grid;gap:10px}
 @media(min-width:640px){.gstack{grid-template-columns:1fr 1fr}}
 /* categorie della settimana: una riga */
-.grow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:4px 0 8px}
+.grow{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:4px 0 8px}
+.grow .glossy{width:calc(25% - 4.5px)}
 .grow .glossy{flex-direction:column;gap:3px;min-height:0;font-size:15px;padding:8px 2px 9px;border-radius:22px}
 .grow .glossy img{width:30px;height:30px}
 .grow.picked .glossy{filter:saturate(.25);opacity:.55}
@@ -258,21 +259,21 @@ span.art{display:block;background-repeat:no-repeat}
 .cC .olg.dark{background:#26201f}
 .cC .olg img{width:84%;height:84%;object-fit:contain;border-radius:0;background:none;padding:0}
 
-/* ===== mappa del giorno ===== */
-.daymap{height:340px;margin:14px 0 6px;border-radius:18px;border:3px solid var(--bar);box-shadow:0 4px 0 #0002;overflow:hidden;background:#dfe7ea;z-index:0}
-@media(min-width:640px){.daymap{height:420px}}
-.daymap .pin{background:none;border:0}
-.daymap .pin span{display:grid;place-items:center;width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--pc);border:3px solid #fff;box-shadow:0 2px 0 3px var(--bar);font:700 14px var(--logo);color:#fff}
-.daymap .pin b{transform:rotate(45deg);font-weight:700}
-.daymap .pin b:empty{width:11px;height:11px;border-radius:50%;background:#fff}
-.daymap .leaflet-popup-content-wrapper{border-radius:16px;border:3px solid var(--bar);box-shadow:0 4px 0 #0003}
-.daymap .leaflet-popup-content{margin:10px 10px 8px;font:14px/1.3 var(--body)}
-.mpop .mpl{display:block;font:700 13px var(--logo);color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:0 2px 6px}
-.mpop .mev{display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:6px;border-radius:12px;background:var(--panel);margin-top:6px}
-.mpop .mev:hover{background:#e8e3da}
-.mpop .mth{flex:none;width:58px;height:58px;border-radius:10px;display:block}
-.mpop .mev span{display:flex;flex-direction:column;gap:2px;min-width:0}
-.mpop em{font:700 13px var(--logo);font-style:normal;color:var(--teal-d)}
-.mpop strong{font:700 14px/1.2 var(--logo);color:var(--ink)}
-.mpop i{font-style:normal;font:700 12px var(--logo);color:var(--teal-d);display:flex;gap:4px;align-items:center}.mpop i svg{width:10px;height:10px}
-.daymap .leaflet-control-attribution{font-size:10px}
+/* ===== mappa degli eventi: cartina già pronta, si sposta col dito ===== */
+.emap{position:relative;height:340px;margin:12px 0 6px;border-radius:18px;border:3px solid var(--bar);box-shadow:0 4px 0 #0002;overflow:auto;background:#dfe7ea;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+@media(min-width:640px){.emap{height:440px}}
+.emap-in{position:relative;background-size:100% 100%}
+.emap-c{position:sticky;left:0;bottom:0;display:inline-block;font-size:10px;background:#fffc;padding:1px 5px;border-top-right-radius:6px}
+.mpin{position:absolute;width:34px;height:42px;margin:-40px 0 0 -17px;padding:0;background:none;border:0}
+.mpin span{display:grid;place-items:center;width:30px;height:30px;margin:0 auto;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--pc);border:3px solid #fff;box-shadow:0 2px 0 3px var(--bar);font:700 14px var(--logo);color:#fff}
+.mpin b{transform:rotate(45deg);font-weight:700}
+.mpin b:empty{width:11px;height:11px;border-radius:50%;background:#fff}
+.sheet .mev{display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:6px;border-radius:12px;background:var(--card);margin-top:8px;border:2px solid var(--line)}
+.sheet .mth{flex:none;width:64px;height:64px;border-radius:10px;display:block}
+.sheet .mev span{display:flex;flex-direction:column;gap:2px;min-width:0}
+.sheet .mev em{font:700 13px var(--logo);font-style:normal;color:var(--teal-d)}
+.sheet .mev strong{font:700 15px/1.2 var(--logo);color:var(--ink)}
+/* tasti Gratuito, Torino, Mappa */
+.trow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 4px}
+.tog{min-height:44px;border-radius:30px;background:var(--card);border:3px solid var(--bar);box-shadow:0 3px 0 var(--bar);color:var(--ink);font:700 16px var(--logo);transition:transform .15s}
+.tog[aria-pressed=true]{background:var(--teal);transform:translateY(2px);box-shadow:0 1px 0 var(--bar)}

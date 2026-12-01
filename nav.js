@@ -3,7 +3,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 /* La settimana dei bambini: navigazione a cascata. Eventi da daily-catalog.js (DATA), posti da luoghi.js (LUOGHI), aiuti da aiuti.js (AIUTI). */
 const {romeDate, weekDates, occurrenceDate, upcoming} = Calendar;
 const WEEK = weekDates();
-const EV_CATS = [['storie',['Lettura']],['lab',['Laboratorio','Laboratori','Gioco e parchi','Sport','Associazioni e ludoteche']],['show',['Teatro','Circo','Spettacoli','Cinema','Musica','Festa','Comuni']],['musei',['Museo','Musei e scienza','Natura']]];
+const EV_CATS = [['storie',['Lettura']],['lab',['Laboratorio','Laboratori']],['show',['Teatro','Circo','Spettacoli','Cinema','Musica']],['musei',['Museo','Musei e scienza','Natura']],['feste',['Festa','Comuni']],['musica',['Sport']],['varie',['Gioco e parchi','Associazioni e ludoteche']]];
 const romeTime = v => new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(v));
 const norm = s => String(s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 function buildEvents(all){
@@ -11,7 +11,7 @@ function buildEvents(all){
   return DATA.verifiedEvents.filter(e=>e.status==='published'&&!e.isExample).map(e=>{
     const occ = e.occurrences.filter(o=>(all||WEEK.includes(occurrenceDate(o)))&&upcoming(o,e)).sort()
       .map(o=>o.length===10||e.timeUnknown ? occurrenceDate(o) : occurrenceDate(o)+'T'+romeTime(o));
-    const c = (EV_CATS.find(([,from])=>from.includes(e.category))||['lab'])[0];
+    const c = (typeof GRUPPI!=='undefined'&&GRUPPI[e.id]) || (EV_CATS.find(([,from])=>from.includes(e.category))||['varie'])[0];
     return {id:e.id,t:e.title,c,img:e.illustration,cell:e.illustrationCell,age:e.ageLabel,a0:e.ageMinMonths,a1:e.ageMaxMonths,free:e.costBand==='free',
       com:e.municipality,venue:e.venue,occ,url:e.url,oid:e.organizationId,org:orgs[e.organizationId]||'',d:e.description||'',cost:e.costLabel||'',booking:e.booking||'',checked:e.verifiedAt||''};
   }).filter(e=>e.occ.length);
@@ -47,16 +47,20 @@ const PUMPKIN = '<svg viewBox="0 0 30 28" aria-hidden="true"><path d="M15 6c0-3 
 const ic = k => `<img class="pi" src="ico/${k}.webp" alt="">`;
 const scene = k => `<img class="scene" src="scene/${k}.webp" alt="">`;
 
-const state = {free:false, day:null, cat:null, cs:'c'};
-const resetFilters = () => { state.free=false; };
-const evOK = e => !state.free||e.free;
+const state = {free:false, to:false, map:false, day:null, cat:null, cs:'c'};
+const resetFilters = () => { state.free=false; state.to=false; state.map=false; };
+// Gratuito: solo se la fonte dice gratis (prezzo sconosciuto non conta). Torino: solo eventi nel Comune di Torino.
+const evOK = e => (!state.free||e.free) && (!state.to||e.com==='Torino');
 const plOK = p => !state.free||p.pr==='gratis';
 
 const EVCATS = [
-  {id:'storie',t:'Storie e letture',s:'Storie',icon:'storie',g:'var(--c6)'},
-  {id:'lab',t:'Laboratori e giochi',s:'Giochi',icon:'lab',g:'var(--c3)'},
-  {id:'show',t:'Spettacoli e feste',s:'Spettacoli',icon:'spettacoli',g:'var(--c7)'},
-  {id:'musei',t:'Musei e natura',s:'Musei',icon:'museo',g:'var(--c5)'},
+  {id:'show',t:'Spettacoli',s:'Spettacoli',icon:'spettacoli',g:'var(--c7)'},
+  {id:'storie',t:'Storie e libri',s:'Storie',icon:'storie',g:'var(--c6)'},
+  {id:'lab',t:'Laboratori e lavoretti',s:'Laboratori',icon:'lab',g:'var(--c3)'},
+  {id:'musei',t:'Musei, scienza e natura',s:'Musei',icon:'museo',g:'var(--c5)'},
+  {id:'musica',t:'Musica e movimento',s:'Musica',icon:'danza',g:'var(--c2)'},
+  {id:'feste',t:'Feste e mercatini',s:'Feste',icon:'feste',g:'var(--c4)'},
+  {id:'varie',t:'Varie',s:'Varie',icon:'giochi',g:'var(--c8)'},
 ];
 const SEC = {
   'Dove andare':{id:'dove',nav:'Posti',g:'var(--c3)',nc:'#6fb6ff',icon:'posti',txt:'Posti aperti quasi sempre, per un pomeriggio libero o un giorno di pioggia: musei, parchi, biblioteche, ludoteche, fattorie.',tip:'Le biblioteche civiche e le eduteche del Comune sono gratis.'},
@@ -150,43 +154,40 @@ function render(anim){
     h += `<main class="panel"><div class="in ${anim?'enter':''}">${cur.kind==='week'?weekHTML():cur.kind==='voce'?voceHTML(cur):nodeHTML(cur)}${note()}</div></main>`;
   }
   $('#app').innerHTML = h;
-  if($('#daymap')) dayMap();
+  if($('#emap')) centerMap();
 }
-/* ---- mappa del giorno: un segno per ogni posto con eventi nel giorno scelto; toccandolo compaiono gli eventi ---- */
-const MAP_DAYS = ['2026-11-28']; // giorni con la mappa (prova)
-const PIN = {storie:'#e0177a',lab:'#3f8fe3',show:'#ee7c14',musei:'#8fc11c'};
-let leafletReady = null;
-function loadLeaflet(){
-  if(window.L) return Promise.resolve();
-  return leafletReady = leafletReady || new Promise((ok,ko)=>{
-    const c=document.createElement('link'); c.rel='stylesheet'; c.href='vendor/leaflet/leaflet.css'; document.head.appendChild(c);
-    const s=document.createElement('script'); s.src='vendor/leaflet/leaflet.js'; s.onload=ok; s.onerror=ko; document.head.appendChild(s);
-  });
+/* ---- mappa: cartina già pronta (img/mappa-eventi, fatta con scripts/mappa-base.py) e segni messi sopra con le coordinate
+   trovate durante il giro eventi (coordinate-eventi.js). Il telefono non scarica nient'altro. ---- */
+const PIN = {storie:'#e0177a',lab:'#3f8fe3',show:'#ee7c14',musei:'#5f9e10',musica:'#7a4fd6',feste:'#e23a3a',varie:'#22a39a'};
+function mercator(lat,lon,z){ const n=256*2**z, r=lat*Math.PI/180; return [(lon+180)/360*n, (1-Math.log(Math.tan(r)+1/Math.cos(r))/Math.PI)/2*n]; }
+let mapSpots = [];
+function evMapHTML(list){
+  const at = e => state.day ? e.occ.find(o=>o.startsWith(state.day)) : e.occ[0];
+  const pos = (e,m) => { const [x,y]=mercator(...COORD[e.venue],m.z); return [x-m.x0,y-m.y0]; };
+  const inside = (e,m) => { const [x,y]=pos(e,m); return x>8&&y>8&&x<m.w-8&&y<m.h-8; };
+  const withC = list.filter(e=>COORD[e.venue]);
+  const m = state.to || withC.every(e=>inside(e,MAPPA.torino)) ? MAPPA.torino : MAPPA.dintorni;
+  const spots = [];
+  for(const e of withC.filter(e=>inside(e,m))){
+    const [x,y] = pos(e,m), s = spots.find(s=>Math.hypot(s.x-x,s.y-y)<14);
+    if(s) s.ev.push(e); else spots.push({x,y,ev:[e]});
+  }
+  mapSpots = spots;
+  const pins = spots.map((s,i)=>{ const n=s.ev.length; const cs=[...new Set(s.ev.map(e=>e.c))];
+    return `<button class="mpin" data-pin="${i}" style="left:${s.x.toFixed(0)}px;top:${s.y.toFixed(0)}px;--pc:${cs.length===1?PIN[cs[0]]:'#26201f'}" aria-label="${esc(s.ev.map(e=>e.t).join(' · '))}"><span><b>${n>1?n:''}</b></span></button>`; }).join('');
+  return `<div class="emap" id="emap"><div class="emap-in" style="width:${m.w}px;height:${m.h}px;background-image:url(${m.img})">${pins}</div><small class="emap-c">© OpenStreetMap</small></div>`;
 }
-function dayMap(){
-  const day = state.day, box = $('#daymap');
-  const at = e => e.occ.find(o=>o.startsWith(day));
-  const list = NAV.events.filter(e=>!state.cat||e.c===state.cat).filter(evOK).filter(e=>at(e)&&COORD[e.venue]).sort((a,b)=>at(a)<at(b)?-1:1);
-  const spots = {};
-  for(const e of list){ const k=COORD[e.venue].join(','); (spots[k]=spots[k]||{ll:COORD[e.venue],ev:[]}).ev.push(e); }
-  loadLeaflet().then(()=>{
-    if(!box.isConnected) return;
-    const map = L.map(box,{zoomControl:true,attributionControl:true,scrollWheelZoom:false,tap:true});
-    L.tileLayer(window.TILES||'https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:window.TILES_MAX||18,minZoom:window.TILES_MIN||9,attribution:'© OpenStreetMap'}).addTo(map);
-    map.attributionControl.setPrefix(false);
-    const marks = Object.values(spots).map(s=>{
-      const n = s.ev.length, col = PIN[s.ev[0].c]||'#3f8fe3';
-      const icon = L.divIcon({className:'pin',html:`<span style="--pc:${col}"><b>${n>1?n:''}</b></span>`,iconSize:[30,38],iconAnchor:[15,36],popupAnchor:[0,-32]});
-      const place = esc(s.ev[0].venue.split('·')[0].trim());
-      const html = `<div class="mpop"><b class="mpl">${place}</b>${s.ev.map(e=>`<button class="mev" data-mev="${e.id}">${evArt(e,'mth')}<span><em>${esc(at(e).slice(11,16)||'')}</em><strong>${esc(e.t)}</strong><i>${SVG.play} Scopri</i></span></button>`).join('')}</div>`;
-      return L.marker(s.ll,{icon,title:s.ev.map(e=>e.t).join(' · ')}).bindPopup(html,{maxWidth:270,minWidth:230,autoPanPadding:[20,20]});
-    });
-    const g = L.featureGroup(marks).addTo(map);
-    // si apre su Torino città (dove sono quasi tutti); i posti fuori città restano sulla mappa allontanando lo zoom
-    const city = marks.filter(m=>{const p=m.getLatLng();return Math.abs(p.lat-45.07)<0.05&&Math.abs(p.lng-7.68)<0.07;});
-    map.fitBounds(L.featureGroup(city.length>=marks.length*0.6?city:marks).getBounds(),{padding:[34,34],maxZoom:15});
-    map.on('popupopen',ev=>ev.popup.getElement().querySelectorAll('[data-mev]').forEach(b=>b.addEventListener('click',()=>showEvent(b.dataset.mev))));
-  }).catch(()=>box.remove());
+function centerMap(){
+  const box = $('#emap'); if(!box||!mapSpots.length) return;
+  const xs = mapSpots.map(s=>s.x), ys = mapSpots.map(s=>s.y);
+  box.scrollLeft = (Math.min(...xs)+Math.max(...xs))/2 - box.clientWidth/2;
+  box.scrollTop = (Math.min(...ys)+Math.max(...ys))/2 - box.clientHeight/2;
+}
+function showPin(i){
+  const s = mapSpots[i]; if(!s) return;
+  const at = e => state.day ? e.occ.find(o=>o.startsWith(state.day)) : e.occ[0];
+  const byPlace = {}; for(const e of s.ev){ const k=(e.venue||'').split('·')[0].trim(); (byPlace[k]=byPlace[k]||[]).push(e); }
+  sheet(Object.entries(byPlace).map(([pl,ev])=>`<h3>${esc(pl)}</h3>${ev.sort((a,b)=>at(a)<at(b)?-1:1).map(e=>`<button class="mev" data-ev="${e.id}">${evArt(e,'mth')}<span><em>${esc(dayLabel(at(e)))}</em><strong>${esc(e.t)}</strong></span></button>`).join('')}`).join(''));
 }
 const note = () => `<p class="note">Torino e dintorni. Date, orari e prezzi degli eventi sono controllati sui siti di chi li organizza: le fonti sono nelle schede. Orari e aperture dei posti possono cambiare, controllate sul loro sito prima di andare. Loghi dei rispettivi proprietari. <a href="calendario.html">Calendario della settimana con l’orologio delle età</a></p>`;
 function evCard(e){
@@ -226,10 +227,10 @@ function catsHTML(list){
 }
 function weekHTML(){
   let h = `<div class="grow ${state.cat?'picked':''}">${EVCATS.map(c=>`<button class="glossy" data-cat="${c.id}" aria-pressed="${state.cat===c.id}" style="--g:${c.g}">${ic(c.icon)}<span>${c.s}</span></button>`).join('')}</div>`;
+  h += `<div class="trow"><button class="tog" data-free aria-pressed="${state.free}">Gratuito</button><button class="tog" data-to aria-pressed="${state.to}">Torino</button><button class="tog" data-map aria-pressed="${state.map}">Mappa</button></div>`;
   if(state.day) h += `<div class="allrow"><button class="go-arrow sm" data-allev>Tutti <i>${SVG.arrow}</i></button></div>`;
-  if(state.cat) h += filtersHTML();
   const v = NAV.events.filter(e=>!state.cat||e.c===state.cat).filter(evOK);
-  if(state.day && MAP_DAYS.includes(state.day) && v.some(e=>COORD[e.venue]&&e.occ.some(o=>o.startsWith(state.day)))) h += `<div class="daymap" id="daymap"></div>`;
+  if(state.map){ const vd = v.filter(e=>!state.day||e.occ.some(o=>o.startsWith(state.day))); if(vd.some(e=>COORD[e.venue])) h += evMapHTML(vd); }
   let any = false;
   for(const [,,day] of DAYS){
     if(state.day && state.day!==day) continue;
@@ -317,9 +318,12 @@ document.addEventListener('click',ev=>{
     if(cur===root){ state.day=t.dataset.day; t.parentElement.classList.add('picked'); t.setAttribute('aria-pressed','true'); setTimeout(()=>go(index.settimana,true,true),260); }
     else { state.day = state.day===t.dataset.day?null:t.dataset.day; render(); }
   }
-  else if(t.dataset.cat){ resetFilters(); state.cat = state.cat===t.dataset.cat?null:t.dataset.cat; render(); }
-  else if(t.dataset.allev!==undefined){ resetFilters(); state.cat=null; state.day=null; render(); }
+  else if(t.dataset.cat){ state.cat = state.cat===t.dataset.cat?null:t.dataset.cat; render(); }
+  else if(t.dataset.allev!==undefined){ state.cat=null; state.day=null; render(); }
   else if(t.dataset.free!==undefined){ state.free=!state.free; render(); }
+  else if(t.dataset.to!==undefined){ state.to=!state.to; render(); }
+  else if(t.dataset.map!==undefined){ state.map=!state.map; render(); }
+  else if(t.dataset.pin!==undefined){ showPin(+t.dataset.pin); }
   else if(t.dataset.ty!==undefined){ typeSel=t.dataset.ty||null; render(); }
   else if(t.dataset.ev){ document.querySelector('.sheet')?.remove(); showEvent(t.dataset.ev); }
   else if(t.dataset.pl){ document.querySelector('.sheet')?.remove(); showPlace(+t.dataset.pl); }
