@@ -24,14 +24,13 @@ Aggiornato: **6 novembre 2026**. È l'elenco unico di tutti i posti dove cerchia
 8. **Risparmio:** al massimo **una** ricerca Google per fonte; un sito che non si apre si riprova **una sola volta**, poi si va avanti. Per le fonti tranquille si legge solo la pagina eventi. Niente pagine d'archivio.
 9. **Descrizioni** in 2–3 frasi di italiano semplice, scritte con parole nostre (non copiate).
 10. **Pubblicazione:** gli eventi vanno in linea senza aspettare Manlio (sua decisione del 21/10/2026): PR, build, test, unione, poi una riga a Manlio su cosa è comparso.
+11. **Verificatore** (Manlio, 1/12/2026): in ogni giro eventi (lunedì, giovedì, eventi letti dal computer di Manlio), dopo la raccolta e prima della PR, un sotto-agente che non ha fatto la ricerca riapre la pagina dell'organizzatore di ogni evento **nuovo** e controlla data, ora, luogo, organizzatore, età, prezzo, prenotazione, edizione dell'anno, regole per cercare e doppioni. Verdetto: confermato, da completare (si riprova al giro dopo) o scartato. **Si pubblicano solo i confermati.** Con 3 eventi nuovi o meno li ricontrolla il giro stesso. Gli eventi già pubblicati non si ricontrollano. Dettagli: regola 8 di METODO-SETTIMANALE.md.
 
 ### Quando si legge cosa
 
 | Giro | Quando | Cosa si legge |
 |---|---|---|
-| Aggiornamento completo | Lunedì 07:57 (ora sospeso per il costo) | Tutti gli aggregatori, tutte le fonti **attive**, le fonti **tranquille** del turno della settimana (turno A nelle settimane pari, B nelle dispari), i festival solo se le date cadono nei 14 giorni. Periodo: settimana corrente + successiva. |
-| Controllo del weekend | Giovedì 07:51 | Solo gli aggregatori: programmi del weekend, «Tutta la famiglia» e pagine per età di TorinoBimbi. |
-| Controllo leggero | Martedì, mercoledì, venerdì 07:47 | Solo gli aggregatori; se non c'è niente di nuovo, nessun messaggio. |
+| Aggiornamento completo | Lunedì 07:57 e giovedì 07:51 (uguali dal 21/11/2026) | Le fonti scelte da scegli-fonti.py (aggregatori, fonti attive da rileggere, tranquille del turno, siti bloccati e «solo social» dal computer di Manlio). Periodo: 14 giorni. Poi il verificatore sugli eventi nuovi. |
 | Agenda delle biblioteche | Fine di ogni mese | PDF «In Biblioteca» del mese dopo (o newsletter in Gmail). |
 
 ## 2. Le regole per salvare fonti nuove
