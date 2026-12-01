@@ -149,8 +149,8 @@ function render(anim){
     h += `<main class="panel"><div class="in ${anim?'enter':''}">${homeHTML()}${note()}</div></main>`;
   } else {
     const sub = cur.kind==='voce' ? esc(cur.v.sub) : '';
-    h += `<section class="strip"><div class="in">${scene(cur.icon)}<div class="head" style="--g:${cur.g}"><span class="hi">${ic(cur.icon)}</span><h1 class="big-t">${esc(cur.t)}${sub?`<small>${sub}</small>`:''}</h1></div>
-      ${cur.kind==='week'?'<div style="height:22px"></div>'+daysHTML():''}</div></section>`;
+    if(cur.kind==='week') h += `<section class="strip wk"><div class="in"><h1 class="vh">${esc(cur.t)}</h1>${weekTopHTML()}<div style="height:10px"></div>${daysHTML()}</div></section>`;
+    else h += `<section class="strip"><div class="in">${scene(cur.icon)}<div class="head" style="--g:${cur.g}"><span class="hi">${ic(cur.icon)}</span><h1 class="big-t">${esc(cur.t)}${sub?`<small>${sub}</small>`:''}</h1></div></div></section>`;
     h += `<main class="panel"><div class="in ${anim?'enter':''}">${cur.kind==='week'?weekHTML():cur.kind==='voce'?voceHTML(cur):nodeHTML(cur)}${note()}</div></main>`;
   }
   $('#app').innerHTML = h;
@@ -225,9 +225,13 @@ function catsHTML(list){
     return `<button class="cC" data-open="${n.id}" style="--g:${n.g};--r:${RT[i%6]}">${ic(n.icon)}<b>${esc(n.t)}</b><small><span class="nm">${c}</span></small></button>`;
   }).join('')}</div>`;
 }
+// in alto nella pagina Eventi, al posto dell'illustrazione e del titolo: categorie e tasti
+function weekTopHTML(){
+  return `<div class="grow ${state.cat?'picked':''}">${EVCATS.map(c=>`<button class="glossy" data-cat="${c.id}" aria-pressed="${state.cat===c.id}" style="--g:${c.g}">${ic(c.icon)}<span>${c.s}</span></button>`).join('')}</div>`
+    + `<div class="trow"><button class="tog" data-free aria-pressed="${state.free}">Gratuito</button><button class="tog" data-to aria-pressed="${state.to}">Torino</button><button class="tog" data-map aria-pressed="${state.map}">Mappa</button></div>`;
+}
 function weekHTML(){
-  let h = `<div class="grow ${state.cat?'picked':''}">${EVCATS.map(c=>`<button class="glossy" data-cat="${c.id}" aria-pressed="${state.cat===c.id}" style="--g:${c.g}">${ic(c.icon)}<span>${c.s}</span></button>`).join('')}</div>`;
-  h += `<div class="trow"><button class="tog" data-free aria-pressed="${state.free}">Gratuito</button><button class="tog" data-to aria-pressed="${state.to}">Torino</button><button class="tog" data-map aria-pressed="${state.map}">Mappa</button></div>`;
+  let h = '';
   if(state.day) h += `<div class="allrow"><button class="go-arrow sm" data-allev>Tutti <i>${SVG.arrow}</i></button></div>`;
   const v = NAV.events.filter(e=>!state.cat||e.c===state.cat).filter(evOK);
   if(state.map){ const vd = v.filter(e=>!state.day||e.occ.some(o=>o.startsWith(state.day))); if(vd.some(e=>COORD[e.venue])) h += evMapHTML(vd); }

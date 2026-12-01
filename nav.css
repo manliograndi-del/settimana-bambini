@@ -277,3 +277,15 @@ span.art{display:block;background-repeat:no-repeat}
 .trow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 4px}
 .tog{min-height:44px;border-radius:30px;background:var(--card);border:3px solid var(--bar);box-shadow:0 3px 0 var(--bar);color:var(--ink);font:700 16px var(--logo);transition:transform .15s}
 .tog[aria-pressed=true]{background:var(--teal);transform:translateY(2px);box-shadow:0 1px 0 var(--bar)}
+
+/* pagina Eventi: categorie e tasti in alto, bassi */
+.strip.wk{padding-block:10px 12px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wk .grow{gap:5px;padding:0 0 6px}
+.wk .grow .glossy{flex-direction:row;gap:5px;font-size:13.5px;padding:3px 6px 3px 3px;border-radius:20px;border-width:2px;box-shadow:0 2px 0 color-mix(in srgb,var(--g),#000 40%);justify-content:flex-start}
+.wk .grow .glossy img{width:24px;height:24px;flex:none;padding:1px}
+.wk .grow .glossy span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wk .trow{margin:2px 0 0;gap:6px}
+.wk .tog{min-height:32px;font-size:14px;border-width:2px;box-shadow:0 2px 0 var(--bar)}
+.wk .grow .glossy{width:auto;flex:0 0 auto;font-size:13px;padding-right:10px}
+.wk .grow .glossy span{overflow:visible}
