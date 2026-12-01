@@ -149,7 +149,7 @@ function render(anim){
     h += `<main class="panel"><div class="in ${anim?'enter':''}">${homeHTML()}${note()}</div></main>`;
   } else {
     const sub = cur.kind==='voce' ? esc(cur.v.sub) : '';
-    if(cur.kind==='week') h += `<section class="strip wk"><div class="in"><h1 class="vh">${esc(cur.t)}</h1>${weekTopHTML()}<div style="height:10px"></div>${daysHTML()}</div></section>`;
+    if(cur.kind==='week') h += `<section class="strip wk"><div class="in"><h1 class="vh">${esc(cur.t)}</h1>${weekTopHTML()}<div style="height:10px"></div>${daysHTML()}${togHTML()}</div></section>`;
     else h += `<section class="strip"><div class="in">${scene(cur.icon)}<div class="head" style="--g:${cur.g}"><span class="hi">${ic(cur.icon)}</span><h1 class="big-t">${esc(cur.t)}${sub?`<small>${sub}</small>`:''}</h1></div></div></section>`;
     h += `<main class="panel"><div class="in ${anim?'enter':''}">${cur.kind==='week'?weekHTML():cur.kind==='voce'?voceHTML(cur):nodeHTML(cur)}${note()}</div></main>`;
   }
@@ -172,16 +172,35 @@ function evMapHTML(list){
     const [x,y] = pos(e,m), s = spots.find(s=>Math.hypot(s.x-x,s.y-y)<14);
     if(s) s.ev.push(e); else spots.push({x,y,ev:[e]});
   }
-  mapSpots = spots;
-  const pins = spots.map((s,i)=>{ const n=s.ev.length; const cs=[...new Set(s.ev.map(e=>e.c))];
-    return `<button class="mpin" data-pin="${i}" style="left:${s.x.toFixed(0)}px;top:${s.y.toFixed(0)}px;--pc:${cs.length===1?PIN[cs[0]]:'#26201f'}" aria-label="${esc(s.ev.map(e=>e.t).join(' · '))}"><span><b>${n>1?n:''}</b></span></button>`; }).join('');
-  return `<div class="emap" id="emap"><div class="emap-in" style="width:${m.w}px;height:${m.h}px;background-image:url(${m.img})">${pins}</div><small class="emap-c">© OpenStreetMap</small></div>`;
+  mapSpots = spots; mapBase = m;
+  return `<div class="emap" id="emap"></div>`;
+}
+// la cartina è un'immagine già pronta: Leaflet (nel sito, in vendor/) serve solo per spostarla e ingrandirla con due dita
+let mapBase = null, leafletReady = null;
+function loadLeaflet(){
+  if(window.L) return Promise.resolve();
+  return leafletReady = leafletReady || new Promise((ok,ko)=>{
+    const c=document.createElement('link'); c.rel='stylesheet'; c.href='vendor/leaflet/leaflet.css'; document.head.appendChild(c);
+    const s=document.createElement('script'); s.src='vendor/leaflet/leaflet.js'; s.onload=ok; s.onerror=ko; document.head.appendChild(s);
+  });
 }
 function centerMap(){
-  const box = $('#emap'); if(!box||!mapSpots.length) return;
-  const xs = mapSpots.map(s=>s.x), ys = mapSpots.map(s=>s.y);
-  box.scrollLeft = (Math.min(...xs)+Math.max(...xs))/2 - box.clientWidth/2;
-  box.scrollTop = (Math.min(...ys)+Math.max(...ys))/2 - box.clientHeight/2;
+  const box = $('#emap'), m = mapBase, spots = mapSpots; if(!box||!m) return;
+  loadLeaflet().then(()=>{
+    if(!box.isConnected) return;
+    const map = L.map(box,{crs:L.CRS.Simple,zoomSnap:0.25,attributionControl:true,scrollWheelZoom:false,maxBoundsViscosity:1,bounceAtZoomLimits:false});
+    const all = [[-m.h,0],[0,m.w]];
+    L.imageOverlay(m.img, all).addTo(map);
+    map.attributionControl.setPrefix(false).addAttribution('© OpenStreetMap');
+    map.setMaxBounds(all);
+    spots.forEach((s,i)=>{ const n=s.ev.length, cs=[...new Set(s.ev.map(e=>e.c))];
+      const icon = L.divIcon({className:'mpin',html:`<span style="--pc:${cs.length===1?PIN[cs[0]]:'#26201f'}"><b>${n>1?n:''}</b></span>`,iconSize:[34,42],iconAnchor:[17,40]});
+      L.marker([-s.y,s.x],{icon,title:s.ev.map(e=>e.t).join(' · ')}).on('click',()=>showPin(i)).addTo(map); });
+    const fit = map.getBoundsZoom(all,true);
+    map.setMinZoom(map.getBoundsZoom(all,false)); map.setMaxZoom(fit+2.5);
+    if(spots.length){ const b=L.latLngBounds(spots.map(s=>[-s.y,s.x])); map.fitBounds(b,{padding:[34,34],maxZoom:fit+1}); }
+    else map.fitBounds(all);
+  }).catch(()=>box.remove());
 }
 function showPin(i){
   const s = mapSpots[i]; if(!s) return;
@@ -227,8 +246,10 @@ function catsHTML(list){
 }
 // in alto nella pagina Eventi, al posto dell'illustrazione e del titolo: categorie e tasti
 function weekTopHTML(){
-  return `<div class="grow ${state.cat?'picked':''}">${EVCATS.map(c=>`<button class="glossy" data-cat="${c.id}" aria-pressed="${state.cat===c.id}" style="--g:${c.g}">${ic(c.icon)}<span>${c.s}</span></button>`).join('')}</div>`
-    + `<div class="trow"><button class="tog" data-free aria-pressed="${state.free}">Gratuito</button><button class="tog" data-to aria-pressed="${state.to}">Torino</button><button class="tog" data-map aria-pressed="${state.map}">Mappa</button></div>`;
+  return `<div class="grow ${state.cat?'picked':''}">${EVCATS.map(c=>`<button class="glossy" data-cat="${c.id}" aria-pressed="${state.cat===c.id}" style="--g:${c.g}">${ic(c.icon)}<span>${c.s}</span></button>`).join('')}</div>`;
+}
+function togHTML(){
+  return `<div class="trow"><button class="tog" data-free aria-pressed="${state.free}">Gratuito</button><button class="tog" data-to aria-pressed="${state.to}">Torino</button><button class="tog" data-map aria-pressed="${state.map}">Mappa</button></div>`;
 }
 function weekHTML(){
   let h = '';
