@@ -49,9 +49,11 @@ function build(root, {checkOnly=false, now=new Date()}={}) {
   if(!checkOnly) {
     const script='/* Catalogo pubblico. Generato da scripts/build.cjs. */\nconst DATA = '+JSON.stringify({verifiedEvents:data.events.filter(e=>e.status==='published'&&!e.isExample),organizations:data.organizations})+';\n';
     fs.writeFileSync(path.join(root,'daily-catalog.js'),script);
+    const gf=path.join(root,'gruppi-eventi.json');
+    if(fs.existsSync(gf)) fs.writeFileSync(path.join(root,'gruppi-eventi.js'),'/* Gruppo di ogni evento nella pagina Eventi. Generato da scripts/build.cjs da gruppi-eventi.json. */\nconst GRUPPI = '+JSON.stringify(JSON.parse(fs.readFileSync(gf,'utf8')))+';\n');
     for(const page of ['index.html','calendario.html']) {
       let html=fs.readFileSync(path.join(root,page),'utf8');
-      for(const name of ['daily-catalog.js','calendar.js','playful.js','playful.css','luoghi.js','aiuti.js','nav.js','nav.css','coordinate-eventi.js']) {
+      for(const name of ['daily-catalog.js','calendar.js','playful.js','playful.css','luoghi.js','aiuti.js','nav.js','nav.css','coordinate-eventi.js','gruppi-eventi.js','mappa-eventi.js']) {
         const version=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,name))).digest('hex').slice(0,12);
         html=html.replace(new RegExp('(["/])'+name.replace('.','\\.')+'(?:\\?v=[^"\\s]+)?','g'),'$1'+name+'?v='+version);
       }

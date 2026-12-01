@@ -23,6 +23,10 @@
   44.882,
   7.3341
  ],
+ "Baby Gym Rivoli · via Adda 1/c, Rivoli": [
+  45.06758,
+  7.53888
+ ],
  "Baby Gym Torino · via Vespucci 36, Torino": [
   45.05631,
   7.66213
@@ -44,6 +48,10 @@
   45.06605,
   7.70397
  ],
+ "Biblioteca civica Arduino · via Cavour 31, Moncalieri": [
+  44.99958,
+  7.68666
+ ],
  "Biblioteca civica Bianca Guidetti Serra · piazzetta Università dei Mastri Minusieri 2, Torino": [
   45.07235,
   7.67891
@@ -63,6 +71,10 @@
  "Biblioteca civica Don Lorenzo Milani · via dei Pioppi 43, Torino": [
   45.12689,
   7.71212
+ ],
+ "Biblioteca civica E. Mottini · piazza Mazzini 2, Caluso": [
+  45.30504,
+  7.88909
  ],
  "Biblioteca civica Francesco Cognasso · corso Cincinnato 115, Torino": [
   45.09756,
@@ -104,6 +116,10 @@
   45.19262,
   7.88766
  ],
+ "Biblioteca della Regione Piemonte «Umberto Eco» · via Confienza 14, Torino": [
+  45.06843,
+  7.67542
+ ],
  "Bibliovenaria · via Verdi 18, Venaria Reale": [
   45.12884,
   7.62639
@@ -116,6 +132,14 @@
   45.06747,
   7.63889
  ],
+ "Borgo Navile e piazza Vittorio Emanuele II · Moncalieri": [
+  45.00046,
+  7.68475
+ ],
+ "Botteghe Limone · Moncalieri": [
+  45.00046,
+  7.68475
+ ],
  "CAMERA · via delle Rosine 18, Torino": [
   45.06424,
   7.69076
@@ -123,6 +147,10 @@
  "Camion LEGO · via Giuseppe Luigi Lagrange 45, Torino": [
   45.06356,
   7.68112
+ ],
+ "Cartiera · via Fossano 8, Torino": [
+  45.08536,
+  7.6619
  ],
  "Casa del Quartiere Barrito · via Tepice 23/C, Torino": [
   45.03936,
@@ -136,9 +164,17 @@
   45.05411,
   7.67826
  ],
+ "Casa del Teatro Ragazzi e Giovani · corso Galileo Ferraris 266": [
+  45.04153,
+  7.65394
+ ],
  "Casa del Teatro Ragazzi e Giovani · corso Galileo Ferraris 266/c, Torino": [
   45.04153,
   7.65394
+ ],
+ "Casa della Salute dei bambini e dei ragazzi · via Gorizia 112/a, Torino": [
+  45.04491,
+  7.64032
  ],
  "Casa delle Meraviglie · strada del Nobile 86, Torino": [
   45.05101,
@@ -160,6 +196,10 @@
   45.01372,
   7.64831
  ],
+ "Casa Zoe · salita Padre Denza 9, Moncalieri": [
+  45.0004,
+  7.68515
+ ],
  "Cascina Roccafranca · via Rubino 45, Torino": [
   45.0411,
   7.62454
@@ -172,13 +212,25 @@
   45.39188,
   7.95978
  ],
+ "Castello e Parco di Masino · via al Castello 1, Caravino (TO)": [
+  45.39188,
+  7.95978
+ ],
  "Cecchi Point · via Antonio Cecchi 17, Torino": [
   45.08563,
   7.68224
  ],
+ "Centro Cultura Ludica «Walter Ferrarotti» · via Millelire 40, Torino": [
+  45.01372,
+  7.65085
+ ],
  "Centro Paideia, biblioteca · via Moncalvo 1, Torino": [
   45.06167,
   7.7021
+ ],
+ "Centro storico di Giaveno": [
+  45.01127,
+  7.5141
  ],
  "Centro storico di Rivoli · piazzale Mafalda di Savoia, piazza Martiri, piazza Portici e altre, Rivoli": [
   45.07028,
@@ -187,6 +239,10 @@
  "CH4 Sporting Club · via Trofarello 10, Torino": [
   45.02166,
   7.65948
+ ],
+ "Cinema Esedra · via Bagetti 30, Torino": [
+  45.07464,
+  7.66219
  ],
  "Circolo dei lettori · via Bogino 9, Torino": [
   45.06861,
@@ -227,6 +283,10 @@
  "Infini.To – Museo dell'astronomia e dello spazio · via Osservatorio 8, Pino Torinese": [
   45.03955,
   7.76188
+ ],
+ "La Vita al Centro · via Vincenzo Monti 43/A, Torino": [
+  45.04699,
+  7.68114
  ],
  "Libreria Capitan Tomìn · via Goffredo Casalis 44/B, Torino": [
   45.07646,
@@ -312,13 +372,25 @@
   45.04946,
   7.68156
  ],
+ "Nuovo Musinè Sport Village · via dei Prati 16, Pianezza": [
+  45.09855,
+  7.55923
+ ],
  "Officine S · corso Mortara 24, Torino": [
   45.09015,
   7.67661
  ],
+ "OGR Torino · corso Castelfidardo 22, Torino": [
+  45.06669,
+  7.65965
+ ],
  "Orti Generali · strada Castello di Mirafiori 18/35, Torino": [
   45.01054,
   7.6504
+ ],
+ "Pala Gianni Asti (ex Pala Ruffini) · viale Bistolfi 10, Torino": [
+  45.0585,
+  7.63321
  ],
  "PalaLancia (Centro Polifunzionale Vincenzo Lancia) · via Favorita 111, Chivasso": [
   45.2008,
@@ -351,6 +423,10 @@
  "PAV Parco Arte Vivente · via Giordano Bruno 31, Torino": [
   45.04395,
   7.66438
+ ],
+ "Piazza Bodoni · Torino": [
+  45.06776,
+  7.68249
  ],
  "Piazza Vittorio Emanuele II · Moncalieri": [
   45.0008,
@@ -393,9 +469,21 @@
   45.1352,
   7.6257
  ],
+ "Ritrovo in piazza CLN (davanti alla fontana), arrivo in piazza Castello · Torino": [
+  45.06776,
+  7.68249
+ ],
+ "Santa Pelagia · via San Massimo 21, Torino": [
+  45.06518,
+  7.69009
+ ],
  "Spazio FLIC · via Niccolò Paganini 0/200, Torino": [
   45.08531,
   7.70452
+ ],
+ "Spazio Kairòs · via Mottalciata 7, Torino": [
+  45.08273,
+  7.69902
  ],
  "Spazio Pro – Teatro Provvidenza · via Asinari di Bernezzo 34, Torino": [
   45.07939,
@@ -449,6 +537,10 @@
   45.09102,
   7.70015
  ],
+ "Teatro Principessa Isabella · via Verolengo 212, Torino": [
+  45.0951,
+  7.64927
+ ],
  "Teatro Regio · piazza Castello 215, Torino": [
   45.07059,
   7.68796
@@ -456,6 +548,10 @@
  "Teatro Silvia Coassolo · via Roma 18, Cantalupa": [
   44.93879,
   7.33512
+ ],
+ "Teatro Superga · via Superga 44, Nichelino": [
+  44.99807,
+  7.66031
  ],
  "Teatro Vittoria · via Gramsci 4, Torino": [
   45.06497,

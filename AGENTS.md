@@ -13,3 +13,6 @@ Leggere README.md e docs/PROGETTO.md. Questo repository contiene soltanto il sit
 - Non pubblicare note di ricerca, credenziali, PDF di lavoro, copie storiche o piste non confermate.
 - Prima di pubblicare confrontare main remoto; non sovrascrivere cambiamenti concorrenti. Verificare la distribuzione e annotare il commit nel registro editoriale privato.
 - La riserva prevista è di tredici giorni. Segnalare lacune e copertura parziale senza dichiarare assenza di eventi nel territorio.
+- Pagina Eventi (dal 1/12/2026): ogni evento nuovo va messo in un gruppo in gruppi-eventi.json (id evento → show, storie, lab, musei, musica, feste, varie: Spettacoli; Storie e libri; Laboratori e lavoretti; Musei, scienza e natura; Musica e movimento; Feste e mercatini; Varie). Senza gruppo l'evento finisce nel gruppo della sua categoria.
+- Mappa degli eventi: prima del build lanciare node scripts/coordinate.cjs, così i luoghi nuovi hanno le coordinate e compaiono sulla mappa. La cartina di fondo è già pronta (img/mappa-eventi, scripts/mappa-base.py): non va rifatta a ogni giro.
+- Tasto Gratuito: conta solo costBand "free" (la fonte dice gratis); prezzo sconosciuto non è gratis. Tasto Torino: municipality "Torino".
