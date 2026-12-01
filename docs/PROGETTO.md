@@ -29,6 +29,8 @@ La revisione tecnica non è una verifica integrale degli eventi. Il 18 ottobre s
 
 Le ricerche e le piste sono gestite nel workspace privato. Il sito non scopre autonomamente eventi e non controlla in tempo reale cancellazioni o posti disponibili.
 
+Dal 1° dicembre 2026 ogni giro eventi ha un passo fisso, il **verificatore**: dopo la raccolta e prima della PR un sotto-agente separato, che non ha fatto la ricerca, riapre la pagina dell'organizzatore di ogni evento nuovo, confronta i dati, toglie doppioni e dà il verdetto (confermato, da completare, scartato). Vanno in linea solo i confermati; i «da completare» restano nelle note private e si riprovano al giro dopo. Gli eventi già pubblicati non si ricontrollano. Con tre eventi nuovi o meno il controllo lo fa il giro stesso. Il messaggio a Manlio riporta in una riga confermati, da completare, scartati, errori corretti e fonti nuove, e a parte gli eventi su cui deve decidere lui.
+
 ## Sviluppo e recupero
 
 Clonare https://github.com/manliograndi-del/settimana-bambini in una cartella dedicata, creare un ramo di lavoro e controllare git status prima di modificare. Non inizializzare o pubblicare l’intero workspace editoriale.
