@@ -27,6 +27,7 @@ assert.equal(vm.runInContext('DATA.verifiedEvents.length',ctx),data.events.filte
 assert.equal(coverage(data.events,new Date('2026-10-18T00:00:00+02:00')).length,13);
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8');assert(!/src="(?:data|verified|revision|details|remaining)\.js/.test(html));
 const navCtx=vm.createContext({});vm.runInContext(fs.readFileSync(path.join(root,'luoghi.js'),'utf8')+';this.L=LUOGHI',navCtx);
+navCtx.L.places.forEach((p,i)=>assert(p.id===i,'id del posto diverso dalla posizione: '+p.id+' in '+i));
 for(const p of navCtx.L.places){assert(p.n&&p.s&&p.k,'posto incompleto');for(const k of ['logo','ente'])if(p[k])assert(fs.existsSync(path.join(root,p[k])),'logo mancante: '+p[k]);}
 vm.runInContext(fs.readFileSync(path.join(root,'aiuti.js'),'utf8')+';this.A=AIUTI',navCtx);
 {const A=navCtx.A;assert(A.voci.U01,'manca «Serve aiuto urgente?»');for(const c of A.cats)for(const id of c.voci)assert(A.voci[id]&&A.voci[id].t&&A.voci[id].html,'voce aiuti incompleta: '+id);
