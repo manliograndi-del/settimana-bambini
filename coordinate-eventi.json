@@ -15,6 +15,10 @@
   45.0679,
   7.71225
  ],
+ "Auditorium Franca Rame · viale Cadore 133, Rivalta di Torino": [
+  45.03613,
+  7.51272
+ ],
  "Auditorium Franca Rame · viale Cadore 133, Torino": [
   45.03613,
   7.51272
@@ -40,11 +44,39 @@
   45.13593,
   7.76638
  ],
+ "Biblioteca Archimede, Sala 0-15 anfiteatro · piazza Campidoglio 50, Settimo Torinese": [
+  45.13593,
+  7.76638
+ ],
  "Biblioteca Barbara Allason · piazza della Rimembranza 9, Pecetto Torinese": [
   45.01701,
   7.74952
  ],
+ "Biblioteca Centrale (VALE), Spazio Crescere insieme lato sud · corso Massimo d'Azeglio 15, Torino": [
+  45.04946,
+  7.68156
+ ],
+ "Biblioteca Centrale Torino (Palazzo Nervi) · corso Massimo d’Azeglio 15, Torino": [
+  45.04946,
+  7.68156
+ ],
+ "Biblioteca Centrale Torino (Palazzo Nervi) · corso Massimo d’Azeglio 15, Torino (Giardino delle rose; con maltempo Esedra centrale)": [
+  45.04946,
+  7.68156
+ ],
+ "Biblioteca Centrale Torino (VALE), Spazio Crescere insieme lato nord · corso Massimo d'Azeglio 15, Torino": [
+  45.04946,
+  7.68156
+ ],
  "Biblioteca civica · via G. Matteotti 3, Pianezza": [
+  45.09897,
+  7.54593
+ ],
+ "Biblioteca Civica «A. Arduino» · via Cavour 31, Moncalieri": [
+  44.99958,
+  7.68666
+ ],
+ "Biblioteca civica «T. Fiore Rapelli» · via G. Matteotti 3, Pianezza": [
   45.09897,
   7.54593
  ],
@@ -75,6 +107,14 @@
  "Biblioteca civica Cesare Pavese · via Candiolo 79, Torino": [
   45.01564,
   7.64922
+ ],
+ "Biblioteca civica di Collegno · corso Francia 275, Collegno": [
+  45.07362,
+  7.60453
+ ],
+ "Biblioteca civica di Ivrea · piazza Ottinetti 30, Ivrea": [
+  45.46743,
+  7.87871
  ],
  "Biblioteca civica Don Lorenzo Milani · via dei Pioppi 43, Torino": [
   45.12689,
@@ -160,6 +200,10 @@
   45.06747,
   7.63889
  ],
+ "Binaria Rivalta (libreria) · via Roma 9, Rivalta di Torino": [
+  45.02944,
+  7.52249
+ ],
  "Borgo Antico di Nichelino · via del Castello, Nichelino": [
   44.99322,
   7.6403
@@ -204,6 +248,10 @@
   45.04153,
   7.65394
  ],
+ "Casa del Teatro Ragazzi e Giovani, Sala Grande · corso Galileo Ferraris 266/C, Torino": [
+  45.04153,
+  7.65394
+ ],
  "Casa della Salute dei bambini e dei ragazzi · via Gorizia 112/a, Torino": [
   45.04491,
   7.64032
@@ -236,9 +284,17 @@
   45.0411,
   7.62454
  ],
+ "Castello di Ivrea · Ivrea": [
+  45.4518,
+  7.89325
+ ],
  "Castello di Miradolo · via Cardonata 2, San Secondo di Pinerolo": [
   44.87241,
   7.30737
+ ],
+ "Castello Ducale di Agliè · Agliè": [
+  45.36706,
+  7.76692
  ],
  "Castello e Parco di Masino · via al Castello 1, Caravino": [
   45.39188,
@@ -255,6 +311,14 @@
  "Centro città · ritrovo al Parco Culturale Le Serre, via Tiziano Lanza 31, Grugliasco": [
   45.06654,
   7.59789
+ ],
+ "Centro Civico De Maria · piazza Che Guevara 13, Collegno": [
+  45.08119,
+  7.56646
+ ],
+ "Centro civico Sassi e giardini · corso Montello 3, Collegno": [
+  45.07284,
+  7.59951
  ],
  "Centro commerciale Le Serre · via Spanna 11, Grugliasco": [
   45.06413,
@@ -288,6 +352,10 @@
   45.07464,
   7.66219
  ],
+ "Cinema Hollywood · via Nazionale 73, Pinerolo": [
+  44.88555,
+  7.30415
+ ],
  "Circolo dei lettori · via Bogino 9, Torino": [
   45.06861,
   7.68776
@@ -308,6 +376,10 @@
   45.06478,
   7.68642
  ],
+ "Cortile dell'Istituto Salesiano San Luigi · via Vittorio Emanuele II 80, Chieri": [
+  45.00798,
+  7.82866
+ ],
  "CPG Torino · strada delle Cacce 36, Torino": [
   45.01882,
   7.63825
@@ -315,6 +387,10 @@
  "Eataly Torino Lingotto (Sala 200), Torino": [
   45.0266,
   7.65682
+ ],
+ "Ecomuseo Villaggio Leumann · Collegno": [
+  45.07755,
+  7.57243
  ],
  "Fattoria Sociale Paideia · strada Pino Torinese 15/1, Baldissero Torinese": [
   45.07054,
@@ -348,6 +424,10 @@
   45.04699,
   7.68114
  ],
+ "Le Altalene – Libri & Caffè · via dei Quartieri 6, Torino": [
+  45.07607,
+  7.67507
+ ],
  "Libreria Capitan Tomìn · via Goffredo Casalis 44/B, Torino": [
   45.07646,
   7.65854
@@ -363,6 +443,10 @@
  "MAC – Mostra Archeologica di Chieri · piazza Dante, Chieri": [
   45.01334,
   7.82118
+ ],
+ "MAcA · corso Umbria 90, Torino": [
+  45.09006,
+  7.6637
  ],
  "MAcA Museo A come Ambiente · corso Umbria 90, Torino": [
   45.09006,
@@ -408,6 +492,10 @@
   45.06639,
   7.69327
  ],
+ "Museo del Risparmio · via San Francesco d'Assisi 8/a, Torino": [
+  45.07195,
+  7.68015
+ ],
  "Museo della Chimica MU-CH · via Leinì 84, Settimo Torinese": [
   45.1425,
   7.75446
@@ -424,6 +512,10 @@
   45.08036,
   7.69215
  ],
+ "Museo Regionale di Scienze Naturali · via Accademia Albertina 15, Torino": [
+  45.06425,
+  7.68756
+ ],
  "MUSLI – Museo della Scuola e del Libro per l’Infanzia · via Corte d’Appello 20, Torino": [
   45.07463,
   7.67843
@@ -431,6 +523,10 @@
  "MUSLI – Museo della Scuola e del Libro per l'Infanzia · via Corte d'Appello 20/f": [
   45.07006,
   7.68564
+ ],
+ "Novadea · via Chiesa della Salute 11, Torino": [
+  45.09331,
+  7.67789
  ],
  "Nuova Biblioteca centrale (ex Torino Esposizioni) · corso Massimo d'Azeglio 15, Torino": [
   45.04946,
@@ -448,6 +544,10 @@
   45.06669,
   7.65965
  ],
+ "OGR Torino, Speakers' Corner · corso Castelfidardo 22, Torino": [
+  45.06669,
+  7.65965
+ ],
  "Orti Generali · strada Castello di Mirafiori 18/35, Torino": [
   45.01054,
   7.6504
@@ -455,6 +555,10 @@
  "Pala Gianni Asti (ex Pala Ruffini) · viale Bistolfi 10, Torino": [
   45.0585,
   7.63321
+ ],
+ "Palafeste · viale Matteotti 2, Coazze": [
+  45.05154,
+  7.2945
  ],
  "PalaLancia (Centro Polifunzionale Vincenzo Lancia) · via Favorita 111, Chivasso": [
   45.2008,
@@ -468,9 +572,17 @@
   44.99559,
   7.60577
  ],
+ "Palazzo Civico, cortile d'onore · piazza Palazzo di Città 1, Torino": [
+  45.07297,
+  7.68149
+ ],
  "Palazzo Madama · piazza Castello, Torino": [
   45.07033,
   7.68541
+ ],
+ "Palestra Comunale di Mattie (e cortile) · Mattie": [
+  45.11806,
+  7.11509
  ],
  "Parco comunale di Villa Ceriana · via IV Novembre 33, Buriasco": [
   44.87405,
@@ -484,6 +596,14 @@
   45.14432,
   7.61852
  ],
+ "Partenza da corso Martiri della Libertà, arrivo in Borgo Loreto · Ciriè (TO)": [
+  45.22036,
+  7.59409
+ ],
+ "Partenza dall'ingresso della Biblioteca Centrale · corso Massimo d’Azeglio 15, Torino (Parco del Valentino)": [
+  45.04946,
+  7.68156
+ ],
  "PAV Parco Arte Vivente · via Giordano Bruno 31, Torino": [
   45.04395,
   7.66438
@@ -496,13 +616,29 @@
   45.06776,
   7.68249
  ],
+ "Piazza Caduti e vie del centro · Alpignano": [
+  45.09572,
+  7.5254
+ ],
  "Piazza Castello (accanto a Palazzo Madama) · piazza Castello, Torino": [
   45.07033,
   7.68541
  ],
+ "Piazza della Liberazione (Savonera) · Collegno": [
+  45.07755,
+  7.57243
+ ],
+ "Piazza di Città, davanti al Municipio · Ivrea": [
+  45.4518,
+  7.89325
+ ],
  "Piazza don Cocco e Teatro Perempruner, arrivo al Parco Culturale Le Serre · Grugliasco": [
   45.06805,
   7.57762
+ ],
+ "Piazza Garavella · Carmagnola": [
+  44.84559,
+  7.71927
  ],
  "Piazza Giuseppe Cesare Abba · Torino": [
   45.06776,
@@ -512,13 +648,33 @@
   45.06776,
   7.68249
  ],
+ "Piazza San Donato · Pinerolo": [
+  44.88731,
+  7.33195
+ ],
+ "Piazza San Donato, piazzetta Merini e piazza Vittorio Veneto · Pinerolo": [
+  44.88731,
+  7.33195
+ ],
+ "Piazza Sant'Agostino · Carmagnola": [
+  44.84559,
+  7.71927
+ ],
  "Piazza Sclopis, Brosso": [
   45.49254,
   7.80333
  ],
+ "Piazza Umberto I · Orbassano": [
+  45.00726,
+  7.53692
+ ],
  "Piazza Vittorio Emanuele II · Moncalieri": [
   45.0008,
   7.68465
+ ],
+ "Piazzetta del Centro Commerciale DEGA · viale Piemonte 11, Garino (Vinovo)": [
+  44.97156,
+  7.61333
  ],
  "Piccolo Regio Giacomo Puccini · piazza Castello 215, Torino": [
   45.07059,
@@ -531,6 +687,10 @@
  "Polo del ’900, Spazio Incontri · via del Carmine 14, Torino": [
   45.07624,
   7.67461
+ ],
+ "Pop-App Museum (MUSLI), Palazzo Barolo · via Corte d'Appello 20/F, Torino": [
+  45.07006,
+  7.68564
  ],
  "Pop-App Museum, Palazzo Barolo · via Corte d'Appello 20/F, Torino": [
   45.07006,
@@ -568,6 +728,14 @@
  "Salone «La Nave», Parco Culturale Le Serre · via Tiziano Lanza 31, Grugliasco": [
   45.06318,
   7.57558
+ ],
+ "Salone Cruto (Ecomuseo Sogno di Luce) · via Matteotti 2, Alpignano": [
+  45.09791,
+  7.52587
+ ],
+ "Salone Cruto (ex Opificio Cruto) · via Matteotti 2, Alpignano": [
+  45.09791,
+  7.52587
  ],
  "Santa Pelagia · via San Massimo 21, Torino": [
   45.06518,
@@ -617,6 +785,10 @@
   45.10311,
   7.66909
  ],
+ "Teatro Carignano · piazza Carignano 6, Torino": [
+  45.0693,
+  7.68467
+ ],
  "Teatro Civico Garybaldi · via Partigiani 4, Settimo Torinese": [
   45.14279,
   7.77661
@@ -661,6 +833,10 @@
   45.08184,
   7.62629
  ],
+ "Via al Castello 8, Rivoli": [
+  45.0711,
+  7.5132
+ ],
  "Via Torino (tra via D'Azeglio e via Cuneo) · Nichelino": [
   44.99552,
   7.64662
@@ -668,5 +844,9 @@
  "Via Vittorio Emanuele II · Chieri": [
   45.01388,
   7.82235
+ ],
+ "Via Vittorio Emanuele II · Ciriè (TO)": [
+  45.22036,
+  7.59409
  ]
 }
