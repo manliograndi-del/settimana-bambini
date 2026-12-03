@@ -5775,7 +5775,7 @@
     {
       "id": "i-libri-del-mercoledi",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-i-libri-del-mercoledi.webp",
       "title": "I libri del mercoledì",
       "category": "Lettura",
       "municipality": "Torino",
@@ -15235,7 +15235,7 @@
     {
       "id": "il-dono-del-volontariato-villaggio-di-natale-in",
       "organizationId": "org-volto",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-il-dono-del-volontariato-villaggio-di-natale-in.webp",
       "title": "Il Dono del Volontariato – Villaggio di Natale in piazza Bodoni",
       "category": "Festa",
       "municipality": "Torino",
@@ -15271,7 +15271,7 @@
     {
       "id": "torino-magica-speciale-famiglie",
       "organizationId": "org-somewhere",
-      "illustration": "icona-gioco.webp",
+      "illustration": "illustrazione-torino-magica-speciale-famiglie.webp",
       "title": "Torino Magica® Speciale famiglie",
       "category": "Gioco e parchi",
       "municipality": "Torino",
@@ -15304,7 +15304,7 @@
     {
       "id": "la-gabbianella-e-il-gatto-che-le-insegno-a-volar",
       "organizationId": "assemblea-teatro",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-la-gabbianella-e-il-gatto-che-le-insegno-a-volar.webp",
       "title": "La Gabbianella e il gatto che le insegnò a volare",
       "category": "Teatro",
       "municipality": "Torino",
@@ -15333,7 +15333,7 @@
     {
       "id": "laboratorio-di-cucina-per-bambini-in-cartiera",
       "organizationId": "org-cartiera",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-laboratorio-di-cucina-per-bambini-in-cartiera.webp",
       "title": "Laboratorio di cucina per bambini in Cartiera",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -15365,7 +15365,7 @@
     {
       "id": "benvenuto-2027-festa-a-casa-gianduja",
       "organizationId": "org-10",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-benvenuto-2027-festa-a-casa-gianduja.webp",
       "title": "Benvenuto 2027! – festa a Casa Gianduja",
       "category": "Festa",
       "municipality": "Torino",
@@ -15394,7 +15394,7 @@
     {
       "id": "hansel-e-gretel-marionette-a-casa-gianduja",
       "organizationId": "org-10",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-hansel-e-gretel-marionette-a-casa-gianduja.webp",
       "title": "Hansel e Gretel – marionette a Casa Gianduja",
       "category": "Teatro",
       "municipality": "Torino",
@@ -15424,7 +15424,7 @@
     {
       "id": "gianduja-e-fagiolino-cugini-d-italia-burattini-a",
       "organizationId": "org-10",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-gianduja-e-fagiolino-cugini-d-italia-burattini-a.webp",
       "title": "Gianduja e Fagiolino cugini d'Italia – burattini a Casa Gianduja",
       "category": "Teatro",
       "municipality": "Torino",
@@ -15454,7 +15454,7 @@
     {
       "id": "la-regina-dell-acqua-pupazzi-e-attore-a-casa-gia",
       "organizationId": "org-10",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-la-regina-dell-acqua-pupazzi-e-attore-a-casa-gia.webp",
       "title": "La Regina dell'Acqua – pupazzi e attore a Casa Gianduja",
       "category": "Teatro",
       "municipality": "Torino",
@@ -15484,7 +15484,7 @@
     {
       "id": "grande-festa-di-carnevale-con-gianduja",
       "organizationId": "org-10",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-grande-festa-di-carnevale-con-gianduja.webp",
       "title": "Grande festa di Carnevale con Gianduja",
       "category": "Festa",
       "municipality": "Torino",
@@ -15514,7 +15514,7 @@
     {
       "id": "festa-di-natale-al-centro-cultura-ludica",
       "organizationId": "org-iter-centro-cultura-ludica",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-festa-di-natale-al-centro-cultura-ludica.webp",
       "title": "Festa di Natale al Centro Cultura Ludica",
       "category": "Festa",
       "municipality": "Torino",
@@ -15546,7 +15546,7 @@
     {
       "id": "natale-al-castello-di-masino-visita-speciale-per",
       "organizationId": "org-fai-masino",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-natale-al-castello-di-masino-visita-speciale-per.webp",
       "title": "Natale al Castello di Masino – visita speciale per famiglie",
       "category": "Museo",
       "municipality": "Caravino",
@@ -15576,7 +15576,7 @@
     {
       "id": "c-era-due-volte-il-barone-lamberto",
       "organizationId": "org-onda-larsen",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-c-era-due-volte-il-barone-lamberto.webp",
       "title": "C'era due volte il Barone Lamberto",
       "category": "Teatro",
       "municipality": "Torino",
@@ -15605,7 +15605,7 @@
     {
       "id": "la-legge-dell-aria-acrobatica-aerea",
       "organizationId": "org-flic-scuola-di-circo-con-accademia-dei-f",
-      "illustration": "icona-circo.webp",
+      "illustration": "illustrazione-la-legge-dell-aria-acrobatica-aerea.webp",
       "title": "La legge dell'aria – acrobatica aerea",
       "category": "Circo",
       "municipality": "Torino",
@@ -15635,7 +15635,7 @@
     {
       "id": "lo-specchio-di-alice",
       "organizationId": "org-teatro-principessa-isabella",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-lo-specchio-di-alice.webp",
       "title": "Lo specchio di Alice",
       "category": "Teatro",
       "municipality": "Torino",
@@ -15669,7 +15669,7 @@
     {
       "id": "biscotti-di-natale-laboratorio",
       "organizationId": "org-ch4-sporting-club",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-biscotti-di-natale-laboratorio.webp",
       "title": "Biscotti di Natale – laboratorio",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -15703,7 +15703,7 @@
     {
       "id": "festa-di-natale-de-la-vita-al-centro",
       "organizationId": "org-la-vita-al-centro",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-festa-di-natale-de-la-vita-al-centro.webp",
       "title": "Festa di Natale de La Vita al Centro",
       "category": "Festa",
       "municipality": "Torino",
@@ -15735,7 +15735,7 @@
     {
       "id": "natale-al-baby-gym-rivoli",
       "organizationId": "org-49",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-natale-al-baby-gym-rivoli.webp",
       "title": "Natale al Baby Gym Rivoli",
       "category": "Festa",
       "municipality": "Rivoli",
@@ -15773,7 +15773,7 @@
     {
       "id": "festival-delle-luci-accensione",
       "organizationId": "org-comune-giaveno",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-festival-delle-luci-accensione.webp",
       "title": "Festival delle Luci di Giaveno – accensione",
       "category": "Festa",
       "municipality": "Giaveno",
@@ -15802,7 +15802,7 @@
     {
       "id": "robin-hood",
       "organizationId": "mulino-ad-arte",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-robin-hood.webp",
       "title": "Robin Hood",
       "category": "Teatro",
       "municipality": "Cantalupa",
@@ -15834,7 +15834,7 @@
     {
       "id": "musicaintasca-canti-e-danze-dal-bosco",
       "organizationId": "unione",
-      "illustration": "icona-musica.webp",
+      "illustration": "illustrazione-musicaintasca-canti-e-danze-dal-bosco.webp",
       "title": "Musicaintasca – Canti e danze dal bosco",
       "category": "Musica",
       "municipality": "Torino",
@@ -15864,7 +15864,7 @@
     {
       "id": "toyboys-raccontami-una-nota",
       "organizationId": "unione",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-toyboys-raccontami-una-nota.webp",
       "title": "Toyboys – Raccontami una nota",
       "category": "Teatro",
       "municipality": "Torino",
@@ -15893,7 +15893,7 @@
     {
       "id": "lo-schiaccianoci-a-spasso",
       "organizationId": "moncalieri-new",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-lo-schiaccianoci-a-spasso.webp",
       "title": "Lo Schiaccianoci a spasso",
       "category": "Teatro",
       "municipality": "Moncalieri",
@@ -15929,7 +15929,7 @@
     {
       "id": "la-tombola-dei-libri",
       "organizationId": "moncalieri-new",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-la-tombola-dei-libri.webp",
       "title": "La tombola dei libri",
       "category": "Lettura",
       "municipality": "Moncalieri",
@@ -15958,7 +15958,7 @@
     {
       "id": "un-natale-a-colori-laboratorio-artistico",
       "organizationId": "moncalieri-new",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-un-natale-a-colori-laboratorio-artistico.webp",
       "title": "Un Natale a colori – laboratorio artistico",
       "category": "Laboratorio",
       "municipality": "Moncalieri",
@@ -15987,7 +15987,7 @@
     {
       "id": "storie-sotto-l-albero",
       "organizationId": "moncalieri-new",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-storie-sotto-l-albero.webp",
       "title": "Storie sotto l'albero",
       "category": "Lettura",
       "municipality": "Moncalieri",
@@ -16016,7 +16016,7 @@
     {
       "id": "cosi-non-va-neanche-a-natale-pillola-teatrale-pe",
       "organizationId": "moncalieri-new",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-cosi-non-va-neanche-a-natale-pillola-teatrale-pe.webp",
       "title": "«Così non va, neanche a Natale» – pillola teatrale per famiglie",
       "category": "Teatro",
       "municipality": "Moncalieri",
@@ -16045,7 +16045,7 @@
     {
       "id": "festa-della-befana",
       "organizationId": "moncalieri-new",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-festa-della-befana.webp",
       "title": "Festa della Befana",
       "category": "Festa",
       "municipality": "Moncalieri",
@@ -16077,7 +16077,7 @@
     {
       "id": "nati-per-leggere-letture-in-biblioteca",
       "organizationId": "second-caluso-laboratori",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-nati-per-leggere-letture-in-biblioteca.webp",
       "title": "Nati per leggere – letture in biblioteca",
       "category": "Lettura",
       "municipality": "Caluso",
@@ -16111,7 +16111,7 @@
     {
       "id": "pop-up-lab-christmas-edition-libri-animati",
       "organizationId": "ogr",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-pop-up-lab-christmas-edition-libri-animati.webp",
       "title": "Pop-up Lab | Christmas Edition – libri animati",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -16141,7 +16141,7 @@
     {
       "id": "il-grinch-ruba-il-wi-fi",
       "organizationId": "ogr",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-il-grinch-ruba-il-wi-fi.webp",
       "title": "Il Grinch ruba il Wi-Fi",
       "category": "Teatro",
       "municipality": "Torino",
@@ -16170,7 +16170,7 @@
     {
       "id": "lo-schiaccianoci-fra-dolci-e-gioco",
       "organizationId": "ogr",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-lo-schiaccianoci-fra-dolci-e-gioco.webp",
       "title": "Lo Schiaccianoci fra dolci e gioco",
       "category": "Teatro",
       "municipality": "Torino",
@@ -16201,7 +16201,7 @@
     {
       "id": "oriental-christmas-party",
       "organizationId": "ogr",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-oriental-christmas-party.webp",
       "title": "Oriental Christmas Party",
       "category": "Festa",
       "municipality": "Torino",
@@ -16230,7 +16230,7 @@
     {
       "id": "incanto-di-luce-laboratorio",
       "organizationId": "ogr",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-incanto-di-luce-laboratorio.webp",
       "title": "Incanto di luce – laboratorio",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -16262,7 +16262,7 @@
     {
       "id": "immersi-nel-suono-sound-bath",
       "organizationId": "ogr",
-      "illustration": "icona-musica.webp",
+      "illustration": "illustrazione-immersi-nel-suono-sound-bath.webp",
       "title": "Immersi nel suono – Sound Bath",
       "category": "Musica",
       "municipality": "Torino",
@@ -16291,7 +16291,7 @@
     {
       "id": "disegno-a-occhi-chiusi",
       "organizationId": "ogr",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-disegno-a-occhi-chiusi.webp",
       "title": "Disegno a occhi chiusi",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -16320,7 +16320,7 @@
     {
       "id": "mondi-paradossali-laboratorio-sulla-mostra-the-q",
       "organizationId": "ogr",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-mondi-paradossali-laboratorio-sulla-mostra-the-q.webp",
       "title": "Mondi Paradossali – laboratorio sulla mostra The Quantum Effect",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -16351,7 +16351,7 @@
     {
       "id": "il-natale-di-gianduja-burattini",
       "organizationId": "ogr",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-il-natale-di-gianduja-burattini.webp",
       "title": "Il Natale di Gianduja – burattini",
       "category": "Teatro",
       "municipality": "Torino",
@@ -16380,7 +16380,7 @@
     {
       "id": "chi-trova-un-albero-trova-il-natale",
       "organizationId": "org-capitan-tomin",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-chi-trova-un-albero-trova-il-natale.webp",
       "title": "Chi trova un albero trova il Natale!",
       "category": "Lettura",
       "municipality": "Torino",
@@ -16409,7 +16409,7 @@
     {
       "id": "che-natale-charlie-brown-corti-dei-peanuts-al-ci",
       "organizationId": "org-capitan-tomin",
-      "illustration": "icona-cinema.webp",
+      "illustration": "illustrazione-che-natale-charlie-brown-corti-dei-peanuts-al-ci.webp",
       "title": "Che Natale, Charlie Brown! – corti dei Peanuts al cinema",
       "category": "Cinema",
       "municipality": "Torino",
@@ -16438,7 +16438,7 @@
     {
       "id": "che-storia-in-musica-questo-natale",
       "organizationId": "org-capitan-tomin",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-che-storia-in-musica-questo-natale.webp",
       "title": "Che storia (in musica) questo Natale!",
       "category": "Lettura",
       "municipality": "Torino",
@@ -16467,7 +16467,7 @@
     {
       "id": "che-storia-questo-natale",
       "organizationId": "org-capitan-tomin",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-che-storia-in-musica-questo-natale.webp",
       "title": "Che storia questo Natale!",
       "category": "Lettura",
       "municipality": "Torino",
@@ -16496,7 +16496,7 @@
     {
       "id": "scrooge-teatro-superga",
       "organizationId": "org-teatro-superga",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-scrooge-teatro-superga.webp",
       "title": "Scrooge – Teatro Superga",
       "category": "Teatro",
       "municipality": "Nichelino",
@@ -16528,7 +16528,7 @@
     {
       "id": "ceramica-pop-up-magia-di-natale",
       "organizationId": "org-22",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-ceramica-pop-up-magia-di-natale.webp",
       "title": "Ceramica Pop-Up – Magia di Natale",
       "category": "Laboratorio",
       "municipality": "Moncalieri",
@@ -16560,7 +16560,7 @@
     {
       "id": "gaming-la-biblioteca-si-mette-in-gioco",
       "organizationId": "org-biblioteca-regione-piemonte",
-      "illustration": "icona-gioco.webp",
+      "illustration": "illustrazione-gaming-la-biblioteca-si-mette-in-gioco.webp",
       "title": "Gaming – La Biblioteca si mette in… gioco!",
       "category": "Gioco e parchi",
       "municipality": "Torino",
@@ -16590,7 +16590,7 @@
     {
       "id": "all-opera-piccoli-elfi-e-natale",
       "organizationId": "org-biblioteca-regione-piemonte",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-all-opera-piccoli-elfi-e-natale.webp",
       "title": "All'opera, piccoli elfi: è Natale!",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -16622,7 +16622,7 @@
     {
       "id": "il-natale-delle-storie-letture-con-musica-e-bura",
       "organizationId": "org-biblioteca-regione-piemonte",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-il-natale-delle-storie-letture-con-musica-e-bura.webp",
       "title": "Il Natale delle storie – letture con musica e burattini",
       "category": "Lettura",
       "municipality": "Torino",
@@ -16651,7 +16651,7 @@
     {
       "id": "un-mondo-di-storie-prende-vita-kamishibai",
       "organizationId": "org-biblioteca-regione-piemonte",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-un-mondo-di-storie-prende-vita-kamishibai.webp",
       "title": "Un mondo di storie prende vita – kamishibai",
       "category": "Lettura",
       "municipality": "Torino",
@@ -16680,7 +16680,7 @@
     {
       "id": "wish-upon-a-star-coro-santa-pelagia-singers",
       "organizationId": "fondazione-omi",
-      "illustration": "icona-musica.webp",
+      "illustration": "illustrazione-wish-upon-a-star-coro-santa-pelagia-singers.webp",
       "title": "Wish Upon a Star – Coro Santa Pelagia Singers",
       "category": "Musica",
       "municipality": "Torino",
@@ -16712,7 +16712,7 @@
     {
       "id": "il-sabato-da-corti-li-dalla-mia-parte",
       "organizationId": "fondazione-omi",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-il-sabato-da-corti-li-dalla-mia-parte.webp",
       "title": "Il Sabato da Corti.Lì – «Dalla mia parte»",
       "category": "Lettura",
       "municipality": "Torino",
@@ -16744,7 +16744,7 @@
     {
       "id": "santa-pelagia-baby-la-musica-dei-quattro-element",
       "organizationId": "fondazione-omi",
-      "illustration": "icona-musica.webp",
+      "illustration": "illustrazione-santa-pelagia-baby-la-musica-dei-quattro-element.webp",
       "title": "Santa Pelagia Baby – La musica dei quattro elementi: Aria",
       "category": "Musica",
       "municipality": "Torino",
@@ -16784,7 +16784,7 @@
       "scheduleType": "single",
       "organizationId": "org-cpd-consulta",
       "id": "nessuno-fuori-gioco-disfestival",
-      "illustration": "icona-sport.webp",
+      "illustration": "illustrazione-nessuno-fuori-gioco-disfestival.webp",
       "title": "Nessuno fuori gioco – sport per tutti al DisFestival",
       "category": "Sport",
       "municipality": "Torino",
@@ -16872,7 +16872,7 @@
     {
       "id": "calendario-dell-avvento-in-piazza-castello",
       "organizationId": "org-citta-di-torino",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-calendario-dell-avvento-in-piazza-castello.webp",
       "title": "Calendario dell'Avvento in piazza Castello",
       "category": "Festa",
       "municipality": "Torino",
@@ -16946,7 +16946,7 @@
     {
       "id": "natale-di-luce-festa-in-piazza-risorgimento-con",
       "organizationId": "org-antescena",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-natale-di-luce-festa-in-piazza-risorgimento-con.webp",
       "title": "Natale di Luce – festa in piazza Risorgimento con truccabimbi",
       "category": "Festa",
       "municipality": "Torino",
@@ -16978,7 +16978,7 @@
     {
       "id": "consegna-la-letterina-a-babbo-natale-in-piazza-a",
       "organizationId": "org-for-music-aps",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-consegna-la-letterina-a-babbo-natale-in-piazza-a.webp",
       "title": "Consegna la letterina a Babbo Natale in piazza Abba",
       "category": "Festa",
       "municipality": "Torino",
@@ -17036,7 +17036,7 @@
     {
       "id": "un-magico-natale-al-musli-laboratori-per-bambini",
       "organizationId": "org-fondazione-tancredi-di-barolo-musli",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-un-magico-natale-al-musli-laboratori-per-bambini.webp",
       "title": "Un magico Natale al MUSLI – laboratori per bambini",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -17078,7 +17078,7 @@
     {
       "id": "scriviamo-in-bella-laboratorio-di-calligrafia-al",
       "organizationId": "org-fondazione-tancredi-di-barolo-musli",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-scriviamo-in-bella-laboratorio-di-calligrafia-al.webp",
       "title": "Scriviamo in bella! – laboratorio di calligrafia al MUSLI",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -17110,7 +17110,7 @@
     {
       "id": "la-notte-di-natale-teatro-in-fasce",
       "organizationId": "org-teatro-in-fasce",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-la-notte-di-natale-teatro-in-fasce.webp",
       "title": "La notte di Natale – Teatro in Fasce",
       "category": "Teatro",
       "municipality": "Torino",
@@ -17142,7 +17142,7 @@
     {
       "id": "festa-della-luce-a-cascina-roccafranca",
       "organizationId": "org-cascina-roccafranca",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-festa-della-luce-a-cascina-roccafranca.webp",
       "title": "Festa della Luce a Cascina Roccafranca",
       "category": "Festa",
       "municipality": "Torino",
@@ -17171,7 +17171,7 @@
     {
       "id": "un-nome-per-lo-spazio-piccoli-letture-animate-pe",
       "organizationId": "org-biblioteca-alpignano",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-un-nome-per-lo-spazio-piccoli-letture-animate-pe.webp",
       "title": "Un nome per lo spazio piccoli – letture animate per i 30 anni della biblioteca",
       "category": "Lettura",
       "municipality": "Alpignano",
@@ -17200,7 +17200,7 @@
     {
       "id": "giocando-s-impara-giochi-in-biblioteca-a-chieri",
       "organizationId": "org-ludichieri",
-      "illustration": "icona-gioco.webp",
+      "illustration": "illustrazione-giocando-s-impara-giochi-in-biblioteca-a-chieri.webp",
       "title": "Giocando s'impara – giochi in biblioteca a Chieri",
       "category": "Gioco e parchi",
       "municipality": "Chieri",
@@ -17234,7 +17234,7 @@
     {
       "id": "presepe-vivente-itinerante-a-chieri",
       "organizationId": "org-incontrinsieme-chieri",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-presepe-vivente-itinerante-a-chieri.webp",
       "title": "Presepe vivente itinerante a Chieri",
       "category": "Festa",
       "municipality": "Chieri",
@@ -17266,7 +17266,7 @@
     {
       "id": "ludus-alla-mac-giochi-dell-antichita-per-famigli",
       "organizationId": "org-citta-di-chieri",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-ludus-alla-mac-giochi-dell-antichita-per-famigli.webp",
       "title": "Ludus alla MAC – giochi dell'antichità per famiglie",
       "category": "Museo",
       "municipality": "Chieri",
@@ -17298,7 +17298,7 @@
     {
       "id": "luci-della-sera-letture-con-il-teatrino-delle-om",
       "organizationId": "org-citta-di-chieri",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-luci-della-sera-letture-con-il-teatrino-delle-om.webp",
       "title": "Luci della sera – letture con il teatrino delle ombre",
       "category": "Lettura",
       "municipality": "Chieri",
@@ -17327,7 +17327,7 @@
     {
       "id": "aspettando-il-natale-spettacolo-di-magia-in-bibl",
       "organizationId": "org-citta-di-chieri",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-aspettando-il-natale-spettacolo-di-magia-in-bibl.webp",
       "title": "Aspettando il Natale – spettacolo di magia in biblioteca a Chieri",
       "category": "Teatro",
       "municipality": "Chieri",
@@ -17356,7 +17356,7 @@
     {
       "id": "letture-di-natale-davanti-al-camino-della-contes",
       "organizationId": "cosso-new",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-letture-di-natale-davanti-al-camino-della-contes.webp",
       "title": "Letture di Natale davanti al camino della Contessa",
       "category": "Lettura",
       "municipality": "San Secondo di Pinerolo",
@@ -17385,7 +17385,7 @@
     {
       "id": "gli-esploratori-presentazione-delle-commedie-scr",
       "organizationId": "org-35",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-gli-esploratori-presentazione-delle-commedie-scr.webp",
       "title": "Gli esploratori – presentazione delle commedie scritte dai bambini",
       "category": "Teatro",
       "municipality": "Torino",
@@ -17417,7 +17417,7 @@
     {
       "id": "scarti-di-genio-diamo-nuova-vita-alle-cose",
       "organizationId": "org-35",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-scarti-di-genio-diamo-nuova-vita-alle-cose.webp",
       "title": "Scarti di genio: diamo nuova vita alle cose",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -17449,7 +17449,7 @@
     {
       "id": "vesto-il-gesto-laboratorio-di-danza-e-movimento",
       "organizationId": "org-sandretto",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-vesto-il-gesto-laboratorio-di-danza-e-movimento.webp",
       "title": "Vesto il gesto – laboratorio di danza e movimento per famiglie",
       "category": "Laboratorio",
       "municipality": "Torino",
