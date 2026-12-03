@@ -24,7 +24,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px;b
 .logo b{font:700 42px/0.95 var(--logo);letter-spacing:.5px;display:flex;align-items:flex-end}
 .logo b span{display:inline-block;transform:translateY(var(--y,0))}
 .logo .pk{position:relative}
-.logo .pk svg{position:absolute;left:50%;top:-2px;width:17px;height:16px;transform:translateX(-50%)}
+.logo .pk svg{position:absolute;left:50%;top:-4px;width:22px;height:19px;transform:translateX(-40%) rotate(-8deg)}
 .nav{display:flex;gap:2px;margin-left:auto;flex:1;justify-content:flex-end;min-width:0}
 .nav button{display:flex;flex-direction:column;align-items:center;gap:1px;padding:2px 6px 4px;border-radius:8px;border-bottom:3px solid transparent;min-width:0}
 .nav img,.nav svg{width:30px;height:30px;border-radius:50%;background:#fff1}

@@ -43,7 +43,7 @@ const SVG = {
   back:'<svg viewBox="0 0 40 40"><path d="M33 20H11M20 9 9 20l11 11" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   play:'<svg viewBox="0 0 20 20"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg>',
 };
-const PUMPKIN = '<svg viewBox="0 0 30 28" aria-hidden="true"><path d="M15 6c0-3 1-5 4-6" stroke="#7cb342" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="9" cy="17" rx="8" ry="10" fill="#f07f1e"/><ellipse cx="21" cy="17" rx="8" ry="10" fill="#f07f1e"/><ellipse cx="15" cy="17" rx="7" ry="10.5" fill="#ff9a2e"/></svg>';
+const HAT = '<svg viewBox="0 0 32 28" aria-hidden="true"><path d="M5 22C6 12 11 4 19 3c5 0 8 4 9 10-2-3-4-4-6-4-3 1-4 6-4 13z" fill="#d62828"/><path d="M12 7c2-2 5-3 7-3" stroke="#ff5a5a" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".7"/><rect x="2" y="20" width="19" height="6.5" rx="3.2" fill="#fff"/><circle cx="27.5" cy="15" r="3.6" fill="#fff"/></svg>';
 const ic = k => `<img class="pi" src="ico/${k}.webp" alt="">`;
 const scene = k => `<img class="scene" src="scene/${k}.webp" alt="">`;
 
@@ -120,7 +120,7 @@ const unit = n => n.kind==='week'?'eventi':n.kind==='aiuti'?'voci':'posti';
 /* ---- barra in alto: logo, sezioni, Indietro ---- */
 function topHTML(){
   const L = 'bambini'.split(''); const cols=['#ff5a5f','#ffb000','#3fd17a','#2fa3ff','#c46bff','#ff7a1a','#2fd0c4'];
-  const logo = `<button class="logo" data-go="home" aria-label="Prima pagina"><small>la settimana dei</small><b>${L.map((l,i)=>`<span class="${i===6?'pk':''}" style="color:${cols[i]};--y:${i%2?'-1px':'1px'}">${i===6?'ı'+PUMPKIN:l}</span>`).join('')}</b></button>`;
+  const logo = `<button class="logo" data-go="home" aria-label="Prima pagina"><small>la settimana dei</small><b>${L.map((l,i)=>`<span class="${i===6?'pk':''}" style="color:${cols[i]};--y:${i%2?'-1px':'1px'}">${i===6?'ı'+HAT:l}</span>`).join('')}</b></button>`;
   const sec = section(cur);
   const nav = root.kids.map(n=>`<button data-open="${n.id}" style="--nc:${n.nc}" aria-current="${sec===n}">${ic(n.icon)}<span>${n.nav}</span></button>`).join('');
   let h = `<header class="top"><div class="in">${logo}<nav class="nav" aria-label="Sezioni">${nav}</nav></div>`;
