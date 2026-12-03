@@ -96,6 +96,18 @@
   45.0562,
   7.68258
  ],
+ "Biblioteca civica Nicolò e Paola Francone, Sala Conferenze · via Vittorio Emanuele II 1, Chieri": [
+  45.01518,
+  7.81938
+ ],
+ "Biblioteca civica Nicolò e Paola Francone, Sala Studio Roccati · via Vittorio Emanuele II 1, Chieri": [
+  45.01518,
+  7.81938
+ ],
+ "Biblioteca civica Nicolò e Paola Francone, Sezione ragazzi · via Vittorio Emanuele II 1, Chieri": [
+  45.01518,
+  7.81938
+ ],
  "Biblioteca civica Pozzo Strada – Luigi Carluccio · via Monte Ortigara 95, Torino": [
   45.06829,
   7.62688
@@ -111,6 +123,10 @@
  "Biblioteca civica Villa Amoretti · corso Orbassano 200, Torino": [
   45.04269,
   7.63899
+ ],
+ "Biblioteca comunale «Caduti per la Libertà», ex Opificio Cruto · via G. Matteotti 2, Alpignano": [
+  45.09791,
+  7.52587
  ],
  "Biblioteca comunale MOviMEnte · piazza 12 Maggio 1944, Chivasso": [
   45.19262,
@@ -268,6 +284,10 @@
   45.07054,
   7.79407
  ],
+ "Fondazione Sandretto Re Rebaudengo · via Modane 16, Torino": [
+  45.0574,
+  7.65233
+ ],
  "GAM – Galleria Civica d'Arte Moderna e Contemporanea · via Magenta 31, Torino": [
   45.06517,
   7.66918
@@ -299,6 +319,10 @@
  "Libreria Therese · corso Belgio 49/bis, Torino": [
   45.0724,
   7.70912
+ ],
+ "MAC – Mostra Archeologica di Chieri · piazza Dante, Chieri": [
+  45.01334,
+  7.82118
  ],
  "MAcA Museo A come Ambiente · corso Umbria 90, Torino": [
   45.09006,
@@ -428,6 +452,18 @@
   45.06776,
   7.68249
  ],
+ "Piazza Castello (accanto a Palazzo Madama) · piazza Castello, Torino": [
+  45.07033,
+  7.68541
+ ],
+ "Piazza Giuseppe Cesare Abba · Torino": [
+  45.06776,
+  7.68249
+ ],
+ "Piazza Risorgimento · Torino (Circoscrizione 4)": [
+  45.06776,
+  7.68249
+ ],
  "Piazza Vittorio Emanuele II · Moncalieri": [
   45.0008,
   7.68465
@@ -443,6 +479,10 @@
  "Polo del ’900, Spazio Incontri · via del Carmine 14, Torino": [
   45.07624,
   7.67461
+ ],
+ "Pop-App Museum, Palazzo Barolo · via Corte d'Appello 20/F, Torino": [
+  45.07006,
+  7.68564
  ],
  "Punto di servizio bibliotecario I ragazzi e le ragazze di Utøya · via Zumaglia 39, Torino": [
   45.08013,
@@ -560,5 +600,9 @@
  "Tedacà Bellarte · via Bellardi 116, Torino": [
   45.08184,
   7.62629
+ ],
+ "Via Vittorio Emanuele II · Chieri": [
+  45.01388,
+  7.82235
  ]
 }
