@@ -21552,6 +21552,70 @@
         "2027-01-10T16:30:00+01:00"
       ],
       "startsAt": "2027-01-10T16:30:00+01:00"
+    },
+    {
+      "id": "magie-natalizie-spettacolo-di-magia-a-citta-del",
+      "organizationId": "org-citta-del-sole",
+      "illustration": "icona-festa.webp",
+      "title": "Magie Natalizie – spettacolo di magia a Città del Sole",
+      "category": "Festa",
+      "municipality": "Torino",
+      "venue": "Città del Sole · via Nizza 97/b, Torino",
+      "ageMinMonths": 72,
+      "ageMaxMonths": 131,
+      "ageLabel": "6–10 anni",
+      "costLabel": "5 €",
+      "costBand": "low",
+      "booking": "Non indicata: info 011 6691224, to.nizza@cittadelsole.com",
+      "url": "https://www.cittadelsole.it/ita/evento/torino-via-nizza-11",
+      "description": "Un pomeriggio di magie a tema natalizio nel negozio di giochi di via Nizza: alberi di carta che compaiono dal nulla e palline che cambiano colore.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 10 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-10",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-12T16:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-12T16:00:00+01:00": "2026-12-12T17:00:00+01:00"
+      },
+      "startsAt": "2026-12-12T16:00:00+01:00"
+    },
+    {
+      "id": "gli-esploratori-spettacoli-dai-testi-scritti-dai",
+      "organizationId": "org-tangram-teatro",
+      "illustration": "icona-teatro.webp",
+      "title": "Gli Esploratori – spettacoli dai testi scritti dai bambini",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Community Hub · via Baltea 3, Torino (11 e 12/12); Tangram Teatro · via Don Orione 5, Torino (18 e 19/12)",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Gratuito",
+      "costBand": "free",
+      "booking": "Obbligatoria: modulo online sulla pagina",
+      "url": "https://www.tangramteatro.it/lacittà-esploratori",
+      "description": "Due spettacoli professionali nati da brevi testi teatrali scritti da bambini di quinta elementare dell'IC Ennio Morricone, nel progetto «La città che ha tante voci». Capitolo 1 l'11 e il 18 dicembre, Capitolo 2 il 12 e il 19 dicembre.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 10 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-10",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2026-12-11T20:00:00+01:00",
+        "2026-12-12T20:00:00+01:00",
+        "2026-12-18T20:00:00+01:00",
+        "2026-12-19T20:00:00+01:00"
+      ],
+      "startsAt": "2026-12-11T20:00:00+01:00"
     }
   ],
   "organizations": [
@@ -24602,6 +24666,19 @@
       "rightsStatus": "da_valutare",
       "acquisitionMethod": "manuale",
       "notes": "Aggiunta con il giro del lunedì 7 dicembre 2026."
+    },
+    {
+      "id": "org-tangram-teatro",
+      "name": "Tangram Teatro Torino",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "url": "https://www.tangramteatro.it/",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-10",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del giovedì 10 dicembre 2026."
     }
   ]
 }
