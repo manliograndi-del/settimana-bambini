@@ -9971,5 +9971,149 @@
       "quality": 88,
       "note": "Ritaglio 672x504; controllo visivo delle tessere."
     }
+  },
+  {
+    "eventId": "la-ballerina-e-il-soldatino-di-stagno-teatro-a-c",
+    "title": "La Ballerina e il Soldatino di Stagno – teatro a Casa Bit",
+    "source": "https://www.casa-bit.it/rassegna-teatro/",
+    "description": "Spettacolo della rassegna del Piccolo Teatro di Casa Bit ispirato alla fiaba di Andersen, con due repliche domenicali per bambini e famiglie.",
+    "asset": "illustrazione-la-ballerina-e-il-soldatino-di-stagno-teatro-a-c.png",
+    "generatedOn": "2026-12-10",
+    "prompt": "Style reference: stile-544.jpg (Poster_design_for_reading_program) from Manlio's EsempiGrafica folder, chosen at random. Scene: A small one-legged tin toy soldier and a graceful paper ballerina on a little puppet-theatre stage in a cosy room, a toy castle and a paper boat, families with children sitting on cushions watching",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-la-ballerina-e-il-soldatino-di-stagno-teatro-a-c.webp",
+      "derivedFrom": "illustrazione-la-ballerina-e-il-soldatino-di-stagno-teatro-a-c.png",
+      "date": "2026-12-10",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "natale-tra-le-stelle-al-planetario",
+    "title": "Natale tra le stelle al Planetario",
+    "source": "https://www.planetarioditorino.it/natale-al-planetario",
+    "description": "Nei giorni di Santo Stefano e della domenica dopo Natale il museo si visita liberamente e in planetario ci sono spettacoli sul cielo, sui pianeti e le galassie, anche dal vivo.",
+    "asset": "illustrazione-natale-tra-le-stelle-al-planetario.png",
+    "generatedOn": "2026-12-10",
+    "prompt": "Style reference: stile-544.jpg (Poster_design_for_reading_program) from Manlio's EsempiGrafica folder, chosen at random. Scene: Families with children reclining under a big planetarium dome full of stars, planets and a spiral galaxy, a small decorated Christmas tree at the side, a big observatory telescope",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-natale-tra-le-stelle-al-planetario.webp",
+      "derivedFrom": "illustrazione-natale-tra-le-stelle-al-planetario.png",
+      "date": "2026-12-10",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "funlab-di-natale-la-valigetta-dell-astronomo-al",
+    "title": "FunLab di Natale «La valigetta dell'astronomo» al Planetario",
+    "source": "https://www.planetarioditorino.it/natale-al-planetario#laboratorio-di-natale",
+    "description": "Laboratorio in cui bambine e bambini costruiscono la propria attrezzatura da astronomo, insieme alla visita del museo e agli spettacoli in planetario.",
+    "asset": "illustrazione-funlab-di-natale-la-valigetta-dell-astronomo-al.png",
+    "generatedOn": "2026-12-10",
+    "prompt": "Style reference: stile-544.jpg (Poster_design_for_reading_program) from Manlio's EsempiGrafica folder, chosen at random. Scene: Children aged 6 to 11 at a workshop table building their own astronomer kit inside a small suitcase: a cardboard telescope, a star map, a compass and a torch, Christmas garlands and paper stars hanging above",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-funlab-di-natale-la-valigetta-dell-astronomo-al.webp",
+      "derivedFrom": "illustrazione-funlab-di-natale-la-valigetta-dell-astronomo-al.png",
+      "date": "2026-12-10",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "funlab-della-befana-la-valigetta-dell-astronomo",
+    "title": "FunLab della Befana «La valigetta dell'astronomo» al Planetario",
+    "source": "https://www.planetarioditorino.it/natale-al-planetario#befana",
+    "description": "Per l'Epifania torna il laboratorio per costruire la valigetta dell'astronomo, con visita libera del museo e spettacoli in planetario.",
+    "asset": "illustrazione-funlab-della-befana-la-valigetta-dell-astronomo.png",
+    "generatedOn": "2026-12-10",
+    "prompt": "Style reference: stile-544.jpg (Poster_design_for_reading_program) from Manlio's EsempiGrafica folder, chosen at random. Scene: Children on an observatory terrace at night with a little astronomer's suitcase full of homemade cardboard telescopes and star charts, a kind old woman on a broomstick flying past the moon with a sack of gifts",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-funlab-della-befana-la-valigetta-dell-astronomo.webp",
+      "derivedFrom": "illustrazione-funlab-della-befana-la-valigetta-dell-astronomo.png",
+      "date": "2026-12-10",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "natale-all-arrembaggio-teatro-della-domenica-mat",
+    "title": "Natale all'arrembaggio – teatro della domenica mattina al Teatro Agnelli",
+    "source": "https://www.assembleateatro.com/pagina-vuota",
+    "description": "Spettacolo natalizio di avventura e pirati nella domenica mattina per famiglie del Teatro Agnelli.",
+    "asset": "illustrazione-natale-all-arrembaggio-teatro-della-domenica-mat.png",
+    "generatedOn": "2026-12-10",
+    "prompt": "Style reference: stile-537.jpg (Vintage_children_ski_poster_design) from Manlio's EsempiGrafica folder, chosen at random. Scene: A cheerful pirate ship on a theatre stage decorated with Christmas lights and a small Christmas tree on the mast, friendly pirate actors opening a treasure chest full of presents, children cheering in the audience",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-natale-all-arrembaggio-teatro-della-domenica-mat.webp",
+      "derivedFrom": "illustrazione-natale-all-arrembaggio-teatro-della-domenica-mat.png",
+      "date": "2026-12-10",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "rattoppe-musica-e-pupazzi-impertinenti-a-spazio",
+    "title": "Rattoppé – musica e pupazzi impertinenti a Spazio Kairòs",
+    "source": "https://ondalarsen.org/corsi-spettacoli/baronelamberto-2/",
+    "description": "Varietà musicale con una giovane cantante che vuole sfondare, ostacolata da pupazzi pelosi dispettosi e scelte musicali strampalate. Prima dello spettacolo c'è la merenda.",
+    "asset": "illustrazione-rattoppe-musica-e-pupazzi-impertinenti-a-spazio.png",
+    "generatedOn": "2026-12-10",
+    "prompt": "Style reference: stile-537.jpg (Vintage_children_ski_poster_design) from Manlio's EsempiGrafica folder, chosen at random. Scene: A young singer with a microphone on a small stage being teased by mischievous furry puppets popping up around her, funny musical instruments, children laughing, a snack table with cups and biscuits",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-rattoppe-musica-e-pupazzi-impertinenti-a-spazio.webp",
+      "derivedFrom": "illustrazione-rattoppe-musica-e-pupazzi-impertinenti-a-spazio.png",
+      "date": "2026-12-10",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "magie-natalizie-spettacolo-di-magia-a-citta-del",
+    "title": "Magie Natalizie – spettacolo di magia a Città del Sole",
+    "source": "https://www.cittadelsole.it/ita/evento/torino-via-nizza-11",
+    "description": "Un pomeriggio di magie a tema natalizio nel negozio di giochi di via Nizza: alberi di carta che compaiono dal nulla e palline che cambiano colore.",
+    "asset": "illustrazione-magie-natalizie-spettacolo-di-magia-a-citta-del.png",
+    "generatedOn": "2026-12-10",
+    "prompt": "Style reference: stile-537.jpg (Vintage_children_ski_poster_design) from Manlio's EsempiGrafica folder, chosen at random. Scene: A magician in a colourful toy shop making a paper Christmas tree appear out of nothing and Christmas baubles changing colour in mid-air, amazed children aged 6 to 10, shelves full of board games and toys",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-magie-natalizie-spettacolo-di-magia-a-citta-del.webp",
+      "derivedFrom": "illustrazione-magie-natalizie-spettacolo-di-magia-a-citta-del.png",
+      "date": "2026-12-10",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "gli-esploratori-spettacoli-dai-testi-scritti-dai",
+    "title": "Gli Esploratori – spettacoli dai testi scritti dai bambini",
+    "source": "https://www.tangramteatro.it/lacittà-esploratori",
+    "description": "Due spettacoli professionali nati da brevi testi teatrali scritti da bambini di quinta elementare dell'IC Ennio Morricone, nel progetto «La città che ha tante voci». Capitolo 1 l'11 e il 18 dicembre, Capitolo 2 il 12 e il 19 dicembre.",
+    "asset": "illustrazione-gli-esploratori-spettacoli-dai-testi-scritti-dai.png",
+    "generatedOn": "2026-12-10",
+    "prompt": "Style reference: stile-537.jpg (Vintage_children_ski_poster_design) from Manlio's EsempiGrafica folder, chosen at random. Scene: Young actors dressed as explorers with backpacks, maps and magnifying glasses on a theatre stage whose set is a colourful little city with many houses and windows, schoolchildren in the audience clapping",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-gli-esploratori-spettacoli-dai-testi-scritti-dai.webp",
+      "derivedFrom": "illustrazione-gli-esploratori-spettacoli-dai-testi-scritti-dai.png",
+      "date": "2026-12-10",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
   }
 ]
