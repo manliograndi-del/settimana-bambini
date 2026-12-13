@@ -10115,5 +10115,113 @@
       "quality": 88,
       "note": "Ritaglio 672x504; controllo visivo delle tessere."
     }
+  },
+  {
+    "eventId": "il-tappetone-di-corte-edizione-di-natale",
+    "title": "Il tappetone di corte – edizione di Natale",
+    "source": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/iniziative/2026/12/il-tappetone-di-corte-edizione-natale/",
+    "description": "Visita e laboratorio per i più piccoli: con materiali tattili, gesti e movimento si costruiscono insieme scene di festa a Palazzo Turinetti. Ogni bambino con un adulto.",
+    "asset": "illustrazione-il-tappetone-di-corte-edizione-di-natale.png",
+    "generatedOn": "2026-12-13",
+    "prompt": "Style reference: stile-559.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Toddlers and their parents sitting on a huge soft colourful play mat in an elegant baroque palace hall with stucco ceilings, building a festive scene with tactile fabric pieces, felt stars, soft cubes and ribbons, a small Christmas tree in the corner",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-il-tappetone-di-corte-edizione-di-natale.webp",
+      "derivedFrom": "illustrazione-il-tappetone-di-corte-edizione-di-natale.png",
+      "date": "2026-12-13",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "il-museo-nelle-tue-mani-edizione-di-natale",
+    "title": "Il museo nelle tue mani – edizione di Natale",
+    "source": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/iniziative/2026/12/museo-nelle-tue-mani/",
+    "description": "Si costruisce un museo in festa, stanza dopo stanza: carte, forme e colori diventano ambienti ispirati al Natale, uniti in un allestimento collettivo.",
+    "asset": "illustrazione-il-museo-nelle-tue-mani-edizione-di-natale.png",
+    "generatedOn": "2026-12-13",
+    "prompt": "Style reference: stile-559.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children aged 6 to 10 around a big table building a miniature paper museum with many little rooms made of coloured card, cut-out shapes, tiny paper Christmas trees and garlands, a grand museum hall with paintings in golden frames behind them",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-il-museo-nelle-tue-mani-edizione-di-natale.webp",
+      "derivedFrom": "illustrazione-il-museo-nelle-tue-mani-edizione-di-natale.png",
+      "date": "2026-12-13",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "piccoli-passi-in-publifoto-edizione-di-natale",
+    "title": "Piccoli passi in Publifoto – edizione di Natale",
+    "source": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/iniziative/2026/12/piccoli-passi-in-publifoto0/",
+    "description": "Nel giorno di Santo Stefano le fotografie dell’Archivio Publifoto si esplorano con il corpo e i sensi: luci, superfici tattili e piccoli percorsi. Ogni bambino con un adulto.",
+    "asset": "illustrazione-piccoli-passi-in-publifoto-edizione-di-natale.png",
+    "generatedOn": "2026-12-13",
+    "prompt": "Style reference: stile-559.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Toddlers with parents crawling and walking along a little sensory path of soft textured tiles in a museum room, large old black-and-white photographs projected softly on the walls, warm spots of light, little twinkling lights and a winter feeling",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-piccoli-passi-in-publifoto-edizione-di-natale.webp",
+      "derivedFrom": "illustrazione-piccoli-passi-in-publifoto-edizione-di-natale.png",
+      "date": "2026-12-13",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "storybox-edizione-di-natale",
+    "title": "StoryBox – edizione di Natale",
+    "source": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/iniziative/2026/12/storybox/",
+    "description": "Le opere del museo aiutano a inventare una storia di Natale: carte con personaggi, luoghi e oggetti diventano un racconto collettivo delle famiglie.",
+    "asset": "illustrazione-storybox-edizione-di-natale.png",
+    "generatedOn": "2026-12-13",
+    "prompt": "Style reference: stile-559.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A family group sitting on the floor of a museum gallery inventing a Christmas story together with big illustrated story cards spread out: a sleigh, a castle, a snowy town, a lantern, a fox, an open storybox glowing with ideas, artworks on the walls",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-storybox-edizione-di-natale.webp",
+      "derivedFrom": "illustrazione-storybox-edizione-di-natale.png",
+      "date": "2026-12-13",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "giochi-da-tavolo-al-mrsn",
+    "title": "Giochi da tavolo al MRSN",
+    "source": "https://mrsntorino.it/giochi-da-tavolo-al-mrsn-20-dic-26/",
+    "description": "Una giornata di giochi da tavolo a tema natura e scienza lungo il percorso del museo: oltre 50 giochi e volontari che spiegano le regole.",
+    "asset": "illustrazione-giochi-da-tavolo-al-mrsn.png",
+    "generatedOn": "2026-12-13",
+    "prompt": "Style reference: stile-557.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Families playing nature and science board games at small tables inside a natural history museum, a big dinosaur skeleton and stuffed animals behind them, dice, cards with leaves, insects and minerals, a friendly volunteer explaining the rules",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-giochi-da-tavolo-al-mrsn.webp",
+      "derivedFrom": "illustrazione-giochi-da-tavolo-al-mrsn.png",
+      "date": "2026-12-13",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "fila-a-nanna-a-palazzo-carignano-il-principe-sor",
+    "title": "Fila a Nanna a Palazzo Carignano – Il principe sordo e il palazzo con l’onda",
+    "source": "https://abbonamentomusei.it/evento/fila-a-nanna-a-palazzo-carignano/",
+    "description": "Attività teatrale ispirata alla fiaba del podcast «Fila a nanna» di Abbonamento Musei, tra le sale dell’Appartamento dei Principi.",
+    "asset": "illustrazione-fila-a-nanna-a-palazzo-carignano-il-principe-sor.png",
+    "generatedOn": "2026-12-13",
+    "prompt": "Style reference: stile-557.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children in pyjamas sitting on cushions in a princely palace apartment with red damask walls and gilded doors, listening to a storyteller actor dressed as a young prince with a hand to his ear, a big painted sea wave rolling through the palace window, a soft night-time bedtime atmosphere",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-fila-a-nanna-a-palazzo-carignano-il-principe-sor.webp",
+      "derivedFrom": "illustrazione-fila-a-nanna-a-palazzo-carignano-il-principe-sor.png",
+      "date": "2026-12-13",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
   }
 ]
