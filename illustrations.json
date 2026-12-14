@@ -10223,5 +10223,653 @@
       "quality": 88,
       "note": "Ritaglio 672x504; controllo visivo delle tessere."
     }
+  },
+  {
+    "eventId": "intorno-al-cervo-visita-narrata-e-laboratorio-di",
+    "title": "Intorno al cervo – visita narrata e laboratorio di disegno per famiglie",
+    "source": "https://www.ordinemauriziano.it/eventi/intorno-al-cervo/",
+    "description": "Passeggiata narrata nella Palazzina alla scoperta delle sculture, poi un laboratorio di disegno dal vero ispirato al grande cervo. Appuntamento per famiglie.",
+    "asset": "illustrazione-intorno-al-cervo-visita-narrata-e-laboratorio-di.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-557.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Families with children sketching on drawing boards in a grand baroque hunting lodge hall, a huge bronze deer statue standing on the roof dome seen through tall windows, a storyteller guide pointing at stucco sculptures",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-intorno-al-cervo-visita-narrata-e-laboratorio-di.webp",
+      "derivedFrom": "illustrazione-intorno-al-cervo-visita-narrata-e-laboratorio-di.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "natale-in-biblioteca-letture-laboratorio-e-meren",
+    "title": "Natale in biblioteca – letture, laboratorio e merenda",
+    "source": "https://bct.comune.torino.it/eventi-attivita/natale-in-biblioteca-3",
+    "description": "Festa di auguri in biblioteca: per i bambini letture e un laboratorio natalizio, poi merenda e brindisi per tutti. Si può portare qualcosa da condividere.",
+    "asset": "illustrazione-natale-in-biblioteca-letture-laboratorio-e-meren.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-557.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A cosy children's library decorated for Christmas, kids sitting on cushions listening to a story, a table with paper stars being made, and a festive snack table with biscuits and juice",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-natale-in-biblioteca-letture-laboratorio-e-meren.webp",
+      "derivedFrom": "illustrazione-natale-in-biblioteca-letture-laboratorio-e-meren.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "gioco-dell-oca-al-risorgimento-per-famiglie",
+    "title": "Gioco dell'oca al Risorgimento – per famiglie",
+    "source": "https://www.museorisorgimentotorino.it/news/festivita-2026/",
+    "description": "Durante le vacanze di Natale il museo propone un grande gioco dell'oca guidato sulla storia del Risorgimento, da fare insieme tra grandi e piccoli.",
+    "asset": "illustrazione-gioco-dell-oca-al-risorgimento-per-famiglie.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-557.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A giant board game with spiral squares laid on the floor of a 19th-century museum hall with tricolour flags and old portraits in golden frames, children and parents moving as living game pieces, a huge dice",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-gioco-dell-oca-al-risorgimento-per-famiglie.webp",
+      "derivedFrom": "illustrazione-gioco-dell-oca-al-risorgimento-per-famiglie.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "pippi-calzelunghe-spettacolo-di-natale-per-famig",
+    "title": "Pippi Calzelunghe – spettacolo di Natale per famiglie",
+    "source": "https://www.comune.chivasso.to.it/it/eventi/pippi-calzelunghe",
+    "description": "Pippi, la bambina più forte e indipendente del mondo, in uno spettacolo con musica, canzoni, danza e animazioni video. Racconta avventure divertenti e parla di diversità e accoglienza.",
+    "asset": "illustrazione-pippi-calzelunghe-spettacolo-di-natale-per-famig.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-557.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A theatre stage with a cheerful girl with wild red braids and mismatched stockings dancing beside a big spotted horse puppet and a small monkey, video projections of stars, families applauding",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-pippi-calzelunghe-spettacolo-di-natale-per-famig.webp",
+      "derivedFrom": "illustrazione-pippi-calzelunghe-spettacolo-di-natale-per-famig.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "jack-e-il-tesoro-dei-pirati",
+    "title": "Jack e il tesoro dei pirati",
+    "source": "https://teatrocardinalmassaia.com/spettacolo/jack-e-il-tesoro-dei-pirati/",
+    "description": "Commedia musicale interattiva: Jack e la sua ciurma cercano il tesoro dei pirati, ostacolati dal Re Polipo. Il pubblico in sala aiuta a spezzare la maledizione.",
+    "asset": "illustrazione-jack-e-il-tesoro-dei-pirati.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-564.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A colourful theatre stage set as a pirate ship, a young pirate captain and his crew pointing at a treasure chest, a giant comic octopus king with a crown rising from painted waves, children in the audience cheering",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-jack-e-il-tesoro-dei-pirati.webp",
+      "derivedFrom": "illustrazione-jack-e-il-tesoro-dei-pirati.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "momo",
+    "title": "Momo",
+    "source": "https://mulinoadarte.com/eventi/momo-cantalupa",
+    "description": "Spettacolo ispirato al romanzo di Michael Ende: Momo, bambina che sa ascoltare, sfida gli Uomini Grigi che rubano il tempo alle persone. Narrazione, musica e immagini su tempo, ascolto e amicizia.",
+    "asset": "illustrazione-momo.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-564.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A small girl with curly hair and an oversized jacket sitting in the ruins of an old amphitheatre, listening kindly, while mysterious grey men in grey hats with cigars walk away holding clocks, flowers of time glowing",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-momo.webp",
+      "derivedFrom": "illustrazione-momo.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "arriva-la-befana",
+    "title": "Arriva la Befana!",
+    "source": "https://officine-s.it/6-gennaio-arriva-la-befana/",
+    "description": "Festa della Befana per bambini con musica, animazione e giochi. È l'ultimo appuntamento delle feste di Officine S.",
+    "asset": "illustrazione-arriva-la-befana.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-564.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A joyful party room with children dancing, coloured balloons and streamers, a friendly old witch on a broom with a patched shawl handing out stockings full of sweets",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-arriva-la-befana.webp",
+      "derivedFrom": "illustrazione-arriva-la-befana.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "il-segreto-del-mostro-nian-storie-tamburi-e-orig",
+    "title": "Il segreto del mostro Nian – storie, tamburi e origami",
+    "source": "https://www.cittadelsole.it/ita/evento/torino-via-nizza-13",
+    "description": "Un pomeriggio nel negozio di giocattoli con la leggenda del mostro Nian, raccontata con ritmi di tamburi e origami. Per bambini piccoli.",
+    "asset": "illustrazione-il-segreto-del-mostro-nian-storie-tamburi-e-orig.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-564.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Small children in a toy shop folding origami red paper lanterns, a storyteller beating a round drum, a friendly colourful Chinese-New-Year lion-like monster peeking playfully, red decorations",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-il-segreto-del-mostro-nian-storie-tamburi-e-orig.webp",
+      "derivedFrom": "illustrazione-il-segreto-del-mostro-nian-storie-tamburi-e-orig.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "quando-arriva-la-rabbia-laboratorio-per-bambini",
+    "title": "Quando arriva la rabbia – laboratorio per bambini e genitori",
+    "source": "https://www.cittadelsole.it/ita/evento/torino-via-nizza-12",
+    "description": "Un laboratorio da fare insieme, bambini e accompagnatori, per riconoscere e gestire la rabbia. Lo conduce lo psicologo Marco Barra.",
+    "asset": "illustrazione-quando-arriva-la-rabbia-laboratorio-per-bambini.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-536.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Young children and parents on a soft carpet in a toy shop playing with feelings cards, a cute little red cloud character with steam calming down into a smile, pillows and colourful toys",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-quando-arriva-la-rabbia-laboratorio-per-bambini.webp",
+      "derivedFrom": "illustrazione-quando-arriva-la-rabbia-laboratorio-per-bambini.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "la-fagiana-delle-fiabe-teatro-per-famiglie-con-m",
+    "title": "La fagiana delle fiabe – teatro per famiglie con merenda",
+    "source": "https://ondalarsen.org/corsi-spettacoli/la-fagiana-delle-fiabe/",
+    "description": "Una fagiana con una gabbietta magica racconta storie di animali su coraggio, amicizia e diversità, accompagnata dalla fisarmonica. Dopo lo spettacolo c'è un piccolo laboratorio creativo.",
+    "asset": "illustrazione-la-fagiana-delle-fiabe-teatro-per-famiglie-con-m.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-536.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A storyteller dressed as a pheasant with long feather tail holding a small magic birdcage from which tiny animals come out, an accordion, children watching in a small cosy theatre, snacks on a table",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-la-fagiana-delle-fiabe-teatro-per-famiglie-con-m.webp",
+      "derivedFrom": "illustrazione-la-fagiana-delle-fiabe-teatro-per-famiglie-con-m.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "il-martedi-dei-ragazzi-che-noia",
+    "title": "Il Martedì dei Ragazzi: Che Noia!",
+    "source": "https://www.comune.moncalieri.to.it/vivere-comune/eventi/martedi-dei-ragazzi-che-noia",
+    "description": "Lettura animata per i più piccoli a cura di Lidia Portella, nell'appuntamento del martedì della biblioteca.",
+    "asset": "illustrazione-il-martedi-dei-ragazzi-che-noia.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-536.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A bored little child yawning on a sofa in a library, while a lively reader opens a picture book from which colourful fantastic creatures jump out, small children laughing on cushions",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-il-martedi-dei-ragazzi-che-noia.webp",
+      "derivedFrom": "illustrazione-il-martedi-dei-ragazzi-che-noia.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "immagina-il-natale",
+    "title": "Immagina il Natale",
+    "source": "https://www.bibliotecavenariareale.it/dicembre-2026-in-bibliovenaria/",
+    "description": "Laboratorio creativo per realizzare piccoli regali e decorazioni natalizie, con la lettura di «Sotto lo stesso cielo» e l'incontro con l'illustratore Lorenzo Livrieri.",
+    "asset": "illustrazione-immagina-il-natale.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-536.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children aged 3 to 8 at a craft table making small Christmas gifts and paper ornaments, an illustrator drawing a starry night sky on a big sheet, a picture book open, warm library lights",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-immagina-il-natale.webp",
+      "derivedFrom": "illustrazione-immagina-il-natale.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "clown-in-liberta",
+    "title": "Clown in libertà",
+    "source": "https://casateatroragazzi.it/spettacoli/clown-in-liberta/",
+    "description": "Spettacolo di clownerie senza parole del Teatro Necessario, con musica dal vivo.",
+    "asset": "illustrazione-clown-in-liberta.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-560.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Three wordless clowns with red noses doing acrobatic tricks on stage with ladders and buckets, a live musician with an accordion and drum in the corner, a laughing audience of families",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-clown-in-liberta.webp",
+      "derivedFrom": "illustrazione-clown-in-liberta.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "scrooge-spettacolo-teatrale-per-famiglie",
+    "title": "Scrooge – spettacolo teatrale per famiglie",
+    "source": "https://www.cecchipoint.it/scrooge-spettacolo-teatrale-per-famiglie/",
+    "description": "Il Canto di Natale in versione teatrale per famiglie della compagnia Non Fate Caso a Noi, che apre la rassegna «Piccole Correlazioni».",
+    "asset": "illustrazione-scrooge-spettacolo-teatrale-per-famiglie.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-560.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A theatre stage with a grumpy old miser in a nightgown and nightcap holding a candle, three friendly glowing ghosts around him, Victorian snowy London street backdrop",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-scrooge-spettacolo-teatrale-per-famiglie.webp",
+      "derivedFrom": "illustrazione-scrooge-spettacolo-teatrale-per-famiglie.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "lettura-di-natale",
+    "title": "Lettura di Natale",
+    "source": "https://www.comune.borgaro-torinese.to.it/notizia/lettura-di-natale-alla-biblioteca-civica-gianni-rodari/",
+    "description": "Letture a tema natalizio per bambini dai 3 ai 6 anni in biblioteca.",
+    "asset": "illustrazione-lettura-di-natale.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-560.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Little children aged 3 to 6 sitting on a rug around a reader holding a big Christmas picture book, a decorated tree, snowflakes on the library windows",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-lettura-di-natale.webp",
+      "derivedFrom": "illustrazione-lettura-di-natale.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "in-famiglia-al-museo-lavazza-speciale-carnevale",
+    "title": "In famiglia al Museo Lavazza – Speciale Carnevale «Un Carnevale di colori e meraviglie»",
+    "source": "https://www.ticketlandia.com/m/event/laboratori-famiglie-museo-lavazza",
+    "description": "Laboratorio di Carnevale per i più piccoli con un genitore, tra colori e travestimenti.",
+    "asset": "illustrazione-in-famiglia-al-museo-lavazza-speciale-carnevale.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-560.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Toddlers with a parent playing with colourful confetti, soft fabric costumes and paint in a modern museum workshop, coffee-coloured cups and Carnival streamers around",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-in-famiglia-al-museo-lavazza-speciale-carnevale.webp",
+      "derivedFrom": "illustrazione-in-famiglia-al-museo-lavazza-speciale-carnevale.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "in-famiglia-al-museo-lavazza-speciale-carnevale-2",
+    "title": "In famiglia al Museo Lavazza – Speciale Carnevale «Una maschera, mille trasformazioni»",
+    "source": "https://www.ticketlandia.com/m/event/laboratori-famiglie-museo-lavazza",
+    "description": "Laboratorio di Carnevale per bambini con un genitore dedicato alle maschere.",
+    "asset": "illustrazione-in-famiglia-al-museo-lavazza-speciale-carnevale-2.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-549.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children with a parent decorating colourful Carnival masks with feathers, sequins and paint at a long table in a modern museum workshop with coffee-bean motifs on the walls",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-in-famiglia-al-museo-lavazza-speciale-carnevale-2.webp",
+      "derivedFrom": "illustrazione-in-famiglia-al-museo-lavazza-speciale-carnevale-2.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "luna-cosi-diventerai-grande-sottodiciotto-film-f",
+    "title": "Luna, così diventerai grande – Sottodiciotto Film Festival",
+    "source": "https://www.sottodiciottofilmfestival.it/programma-generale-2026/",
+    "description": "Anteprima del film d'animazione Rai Kids di Lisa Arioli (35'), con incontro con gli autori e merenda per i bambini.",
+    "asset": "illustrazione-luna-cosi-diventerai-grande-sottodiciotto-film-f.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-549.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A cinema hall full of children watching an animated film on the big screen showing a gentle moon smiling at a little girl, popcorn and a small snack table",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-luna-cosi-diventerai-grande-sottodiciotto-film-f.webp",
+      "derivedFrom": "illustrazione-luna-cosi-diventerai-grande-sottodiciotto-film-f.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "anselmo-wannabe-sottodiciotto-film-festival",
+    "title": "Anselmo Wannabe – Sottodiciotto Film Festival",
+    "source": "https://www.sottodiciottofilmfestival.it/programma-generale-2026/",
+    "description": "Proiezione di episodi della serie animata Rai Kids, presentata dallo studio IBRIDO.",
+    "asset": "illustrazione-anselmo-wannabe-sottodiciotto-film-festival.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-549.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Kids in a cinema laughing at an animated series on the big screen with a funny lanky boy dreaming of being a superhero, cartoon thought bubbles, red velvet seats",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-anselmo-wannabe-sottodiciotto-film-festival.webp",
+      "derivedFrom": "illustrazione-anselmo-wannabe-sottodiciotto-film-festival.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "that-s-animato-for-kids-premiazione-sottodiciott",
+    "title": "That's Animato! For Kids + premiazione – Sottodiciotto Film Festival",
+    "source": "https://www.sottodiciottofilmfestival.it/programma-generale-2026/",
+    "description": "Rassegna di cortometraggi d'animazione pensati per i più piccoli, seguita dalla premiazione.",
+    "asset": "illustrazione-that-s-animato-for-kids-premiazione-sottodiciott.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-549.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A cinema stage with a small award ceremony, a golden trophy shaped like a film reel, the screen showing many little animated short films in frames, children clapping",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-that-s-animato-for-kids-premiazione-sottodiciott.webp",
+      "derivedFrom": "illustrazione-that-s-animato-for-kids-premiazione-sottodiciott.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "il-piccolo-principe-e-la-sua-rosa",
+    "title": "Il Piccolo Principe e la sua Rosa",
+    "source": "https://www.marionettegrilli.it/Stagione20262027.pdf",
+    "description": "Nuova produzione con pupazzi e attore, di e con Marco Grilli. Il biglietto comprende la visita al museo, un laboratorio creativo e lo spettacolo.",
+    "asset": "illustrazione-il-piccolo-principe-e-la-sua-rosa.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-548.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A puppet theatre with a small boy puppet with a long scarf standing on a tiny planet beside a single rose under a glass dome, a puppeteer behind, stars and a sunset sky",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-il-piccolo-principe-e-la-sua-rosa.webp",
+      "derivedFrom": "illustrazione-il-piccolo-principe-e-la-sua-rosa.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "yes-land",
+    "title": "Yes Land",
+    "source": "https://www.happyticket.com/it/torino/acquista-biglietti/1-321577-yes-land.htm",
+    "description": "Spettacolo di circo-teatro con Giulio Lanzafame, regia di Lanzafame e Oliver Dalemare.",
+    "asset": "illustrazione-yes-land.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-548.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A circus-theatre stage with a juggler acrobat balancing on a giant ball, colourful hoops and a whimsical imaginary land of paper hills, young children watching",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-yes-land.webp",
+      "derivedFrom": "illustrazione-yes-land.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "a-ciascuno-il-suo-segno-stampa-prova-scegli",
+    "title": "A ciascuno il suo segno – Stampa, prova, scegli!",
+    "source": "https://www.eventbrite.it/e/a-ciascuno-il-suo-segno-stampa-prova-scegli-tickets-2005863389394",
+    "description": "La biblioteca diventa un laboratorio con postazioni di timbri, matrici e rulli per provare diverse tecniche di stampa. Alla fine si vota la tecnica preferita.",
+    "asset": "illustrazione-a-ciascuno-il-suo-segno-stampa-prova-scegli.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-548.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A library turned printing workshop, children and parents using rubber stamps, ink rollers and linocut plates, colourful prints hanging to dry on strings",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-a-ciascuno-il-suo-segno-stampa-prova-scegli.webp",
+      "derivedFrom": "illustrazione-a-ciascuno-il-suo-segno-stampa-prova-scegli.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "il-canto-di-natale-la-notte-di-ebeneezer-scrooge",
+    "title": "Il Canto di Natale – la notte di Ebeneezer Scrooge",
+    "source": "https://www.eventbrite.com/e/biglietti-il-canto-di-natale-la-notte-di-ebeneezer-scrooge-2003031022709",
+    "description": "Spettacolo teatrale tratto dal Canto di Natale di Dickens, con Scrooge che guida il pubblico nella sua notte di Natale.",
+    "asset": "illustrazione-il-canto-di-natale-la-notte-di-ebeneezer-scrooge.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-548.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: An old miser with a candle walking through a snowy night guided by a glowing Christmas spirit, a church-hall stage with simple painted backdrops of old London houses",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-il-canto-di-natale-la-notte-di-ebeneezer-scrooge.webp",
+      "derivedFrom": "illustrazione-il-canto-di-natale-la-notte-di-ebeneezer-scrooge.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "favole-della-nonna",
+    "title": "Favole della nonna",
+    "source": "https://turismotorino.org/it/visita/eventi/favole-della-nonna",
+    "description": "Nel parco del Castello si raccontano le favole care a Camillo Cavour; segue una piccola merenda.",
+    "asset": "illustrazione-favole-della-nonna.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-561.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A grandmother storyteller reading fairy tales to small children sitting on blankets in the park of an old castle, autumn trees, a little snack basket with biscuits",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-favole-della-nonna.webp",
+      "derivedFrom": "illustrazione-favole-della-nonna.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "storie-in-biblioteca",
+    "title": "Storie in Biblioteca",
+    "source": "https://turismotorino.org/it/visita/eventi/storie-in-biblioteca-2026",
+    "description": "Ultimo appuntamento della rassegna autunnale di letture animate in biblioteca. I bambini vanno accompagnati da un adulto.",
+    "asset": "illustrazione-storie-in-biblioteca.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-561.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A reader with expressive gestures telling a story to children and their parents in a small-town library, books shelves full of colourful picture books, children's drawings on the wall",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-storie-in-biblioteca.webp",
+      "derivedFrom": "illustrazione-storie-in-biblioteca.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "leggere-insieme",
+    "title": "Leggere insieme",
+    "source": "https://turismotorino.org/it/visita/eventi/leggere-insieme-2026",
+    "description": "Letture in biblioteca ogni mercoledì pomeriggio per bambine e bambini dai 3 ai 10 anni.",
+    "asset": "illustrazione-leggere-insieme.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-561.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children aged 3 to 10 sitting in a circle reading picture books together in a mountain-town library with stone walls and a big window showing snowy alpine peaks",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-leggere-insieme.webp",
+      "derivedFrom": "illustrazione-leggere-insieme.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "arriva-babbo-natale",
+    "title": "Arriva Babbo Natale",
+    "source": "https://turismotorino.org/it/visita/eventi/arriva-babbo-natale-2026",
+    "description": "Babbo Natale arriva sotto il porticato dell'ufficio del turismo e consegna i regali lasciati in deposito dalle famiglie.",
+    "asset": "illustrazione-arriva-babbo-natale.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-561.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A jolly bearded man in red with a sack of gifts arriving under the arcades of a snowy alpine village square, children waiting excitedly, wrapped presents stacked",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-arriva-babbo-natale.webp",
+      "derivedFrom": "illustrazione-arriva-babbo-natale.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "mini-torneo-di-carlin",
+    "title": "Mini Torneo di Carlin",
+    "source": "https://comune.caluso.to.it/wp-content/uploads/sites/157/2026/11/PROGRAMMA-NATALE-INSIEME-2026.docx.pdf",
+    "description": "Torneo di carlin sul ghiaccio per i più piccoli (dai 6 anni); il ricavato va in beneficenza.",
+    "asset": "illustrazione-mini-torneo-di-carlin.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-541.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children on an outdoor ice rink in a small-town square playing a curling-like game, sliding round stones on the ice, Christmas lights around the square",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-mini-torneo-di-carlin.webp",
+      "derivedFrom": "illustrazione-mini-torneo-di-carlin.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "natale-dei-bimbi-tutti-a-bordo-del-trenino-magic",
+    "title": "Natale dei bimbi – Tutti a bordo del trenino magico di Natale",
+    "source": "https://comune.giaveno.to.it/it-it/vivere-il-comune/eventi/festival-delle-luci-2026-dal-6-dicembre-2026-al-6-gennaio-2027-133729-1-8864d527c390c9a6978bcaa9cb891928",
+    "description": "Giro sul trenino di Natale per i bambini e, al ritorno, la letterina da imbucare per Babbo Natale, con dolcetti, biscotti e cioccolata calda.",
+    "asset": "illustrazione-natale-dei-bimbi-tutti-a-bordo-del-trenino-magic.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-541.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A small colourful Christmas road train full of happy children passing a giant lit Christmas tree in a town square, a red letterbox for letters to Santa, hot chocolate cups",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-natale-dei-bimbi-tutti-a-bordo-del-trenino-magic.webp",
+      "derivedFrom": "illustrazione-natale-dei-bimbi-tutti-a-bordo-del-trenino-magic.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "la-befana-del-pompiere",
+    "title": "La Befana del Pompiere",
+    "source": "https://comune.giaveno.to.it/it-it/vivere-il-comune/eventi/festival-delle-luci-2026-dal-6-dicembre-2026-al-6-gennaio-2027-133729-1-8864d527c390c9a6978bcaa9cb891928",
+    "description": "La Befana scende dal campanile con i Vigili del fuoco per portare a tutti i bambini dolci, caramelle e carbone.",
+    "asset": "illustrazione-la-befana-del-pompiere.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-541.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A friendly old witch with a broom descending from a church bell tower on a firefighters' ladder at night, red fire truck below, children in the square holding stockings",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-la-befana-del-pompiere.webp",
+      "derivedFrom": "illustrazione-la-befana-del-pompiere.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "un-addobbo-di-natale-speciale",
+    "title": "Un addobbo di Natale speciale",
+    "source": "https://abbonamentomusei.it/evento/un-addobbo-di-natale-speciale/",
+    "description": "Lettura della poesia di Rodari «Il pianeta degli alberi di Natale» e costruzione della stella guariniana da appendere all’albero.",
+    "asset": "illustrazione-un-addobbo-di-natale-speciale.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-541.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children making a many-pointed paper star ornament, inspired by an elaborate baroque dome, in an elegant palace apartment with red damask walls and a Christmas tree",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-un-addobbo-di-natale-speciale.webp",
+      "derivedFrom": "illustrazione-un-addobbo-di-natale-speciale.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "caccia-all-addobbo",
+    "title": "Caccia all’addobbo!",
+    "source": "https://abbonamentomusei.it/evento/caccia-alladdobbo/",
+    "description": "Indovinelli tra le sale del castello per trovare una pallina di Natale da decorare e portare a casa.",
+    "asset": "illustrazione-caccia-all-addobbo.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children with riddle cards exploring the grand rooms of a ducal castle, finding a shiny Christmas bauble hidden behind a velvet curtain, chandeliers and portraits",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-caccia-all-addobbo.webp",
+      "derivedFrom": "illustrazione-caccia-all-addobbo.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "il-mio-futuro-pop-up-laboratorio-per-bambini",
+    "title": "Il mio futuro pop-up – laboratorio per bambini",
+    "source": "https://areax.info/",
+    "description": "Laboratorio creativo pop-up per immaginare, costruire e raccontare il proprio futuro, per bambini dai 5 ai 10 anni.",
+    "asset": "illustrazione-il-mio-futuro-pop-up-laboratorio-per-bambini.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children aged 5 to 10 building pop-up paper scenes of their dream future, houses, rockets, trees and workplaces springing up from opened cards on a bright modern workshop table",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-il-mio-futuro-pop-up-laboratorio-per-bambini.webp",
+      "derivedFrom": "illustrazione-il-mio-futuro-pop-up-laboratorio-per-bambini.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "la-magia-del-natale-in-banca-mediolanum",
+    "title": "La Magia del Natale in Banca Mediolanum",
+    "source": "https://www.eventbrite.com/e/biglietti-la-magia-del-natale-in-banca-mediolanum-2005776000010",
+    "description": "Pomeriggio di Natale per bambini e famiglie: laboratorio di disegno, letterina consegnata a Babbo Natale (presente) e spedita in Lapponia, salvadanaio in regalo.",
+    "asset": "illustrazione-la-magia-del-natale-in-banca-mediolanum.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: Children drawing and writing letters to Santa at a festive table, a jolly bearded man in red receiving the letters, a red postbox to Lapland, little piggy banks as gifts",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-la-magia-del-natale-in-banca-mediolanum.webp",
+      "derivedFrom": "illustrazione-la-magia-del-natale-in-banca-mediolanum.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
+  },
+  {
+    "eventId": "emanuela-loi-la-ragazza-della-scorta-di-borselli",
+    "title": "Emanuela Loi – La ragazza della scorta di Borsellino",
+    "source": "https://casateatroragazzi.it/spettacoli/emanuela-loi/",
+    "description": "Spettacolo della Compagnia Eleonora Frida Mino sulla storia di Emanuela Loi, agente della scorta di Paolo Borsellino.",
+    "asset": "illustrazione-emanuela-loi-la-ragazza-della-scorta-di-borselli.png",
+    "generatedOn": "2026-12-14",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, chosen at random. Scene: A theatre stage lit by a single warm spotlight, a young woman in a dark uniform jacket seen from behind looking at a Sicilian seaside town at dawn, sunflowers and an empty chair, symbolic and hopeful",
+    "note": "Illustrazione originale simbolica generata dalla descrizione verificata (Google Flow, Nano Banana 3, stile estratto a caso dalla cartella EsempiGrafica di Manlio); non fotografia né materiale ufficiale.",
+    "optimizedAsset": {
+      "file": "illustrazione-emanuela-loi-la-ragazza-della-scorta-di-borselli.webp",
+      "derivedFrom": "illustrazione-emanuela-loi-la-ragazza-della-scorta-di-borselli.png",
+      "date": "2026-12-14",
+      "format": "WebP",
+      "quality": 88,
+      "note": "Ritaglio 672x504; controllo visivo delle tessere."
+    }
   }
 ]
