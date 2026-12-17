@@ -92,6 +92,10 @@
   45.09897,
   7.54593
  ],
+ "Biblioteca civica A. Caselle · via D. Folis 9, Pino Torinese": [
+  45.04376,
+  7.76992
+ ],
  "Biblioteca civica Alberto Geisser · corso Casale 5 (Parco Michelotti), Torino": [
   45.06605,
   7.70397
@@ -352,6 +356,10 @@
   44.87241,
   7.30737
  ],
+ "Castello di Rivoli · piazza Mafalda di Savoia, Rivoli": [
+  45.07027,
+  7.51028
+ ],
  "Castello Ducale di Agliè · Agliè": [
   45.36706,
   7.76692
@@ -504,6 +512,10 @@
   45.10386,
   7.69516
  ],
+ "Giardino di Villa Grazia (villaggio di Babbo Natale, laboratori a cura di Cascina Menzio) e piazza del Municipio · Pino Torinese": [
+  45.03955,
+  7.77712
+ ],
  "Habitat · via Le Chiuse 66, Torino": [
   45.08039,
   7.66158
@@ -623,6 +635,10 @@
  "Museo Lavazza · Nuvola Lavazza, via Bologna 32, Torino": [
   45.08036,
   7.69215
+ ],
+ "Museo Nazionale del Cinema, Aula Paideia · Mole Antonelliana, via Montebello 20, Torino": [
+  45.06899,
+  7.69319
  ],
  "Museo Nazionale del Risorgimento Italiano · piazza Carlo Alberto 8, Torino": [
   45.06876,
@@ -909,6 +925,10 @@
   45.07524,
   7.68283
  ],
+ "SpazioPRO · via Asinari di Bernezzo 34, Torino": [
+  45.07939,
+  7.63609
+ ],
  "Teatrino Civico · piazza Generale Carlo Alberto dalla Chiesa 6, Chivasso": [
   45.19046,
   7.88725
@@ -1036,5 +1056,13 @@
  "Via Vittorio Emanuele II (area pedonale) · Chieri": [
   45.01388,
   7.82235
+ ],
+ "ZOOM Torino · strada Piscina 36, Cumiana": [
+  44.93408,
+  7.41751
+ ],
+ "ZOOM Torino, Anfiteatro di Petra · strada Piscina 36, Cumiana": [
+  44.93408,
+  7.41751
  ]
 }
