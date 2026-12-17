@@ -1388,7 +1388,7 @@
       ],
       "verificationMethod": "Agenda mensile «In Biblioteca – Novembre 2026» delle Biblioteche civiche torinesi (PDF ufficiale) letta il 31 ottobre 2026 dal browser di Manlio. Note: A cura del Laboratorio di lettura Pinocchio. Ogni lunedì un tema diverso.",
       "status": "published",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-17",
       "verifiedBy": "Ricerca assistita su fonte originale",
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
@@ -1402,13 +1402,21 @@
         "2026-11-23T10:00:00+01:00",
         "2026-11-30T10:00:00+01:00",
         "2026-12-14T10:00:00+01:00",
-        "2026-12-21T10:00:00+01:00"
+        "2026-12-21T10:00:00+01:00",
+        "2027-01-11T10:00:00+01:00",
+        "2027-01-18T10:00:00+01:00",
+        "2027-01-25T10:00:00+01:00",
+        "2027-02-01T10:00:00+01:00"
       ],
       "occurrenceEnds": {
         "2026-10-19T10:00:00+02:00": "2026-10-19T12:00:00+02:00",
         "2026-10-26T10:00:00+01:00": "2026-10-26T12:00:00+01:00",
         "2026-12-14T10:00:00+01:00": "2026-12-14T12:00:00+01:00",
-        "2026-12-21T10:00:00+01:00": "2026-12-21T12:00:00+01:00"
+        "2026-12-21T10:00:00+01:00": "2026-12-21T12:00:00+01:00",
+        "2027-01-11T10:00:00+01:00": "2027-01-11T12:00:00+01:00",
+        "2027-01-18T10:00:00+01:00": "2027-01-18T12:00:00+01:00",
+        "2027-01-25T10:00:00+01:00": "2027-01-25T12:00:00+01:00",
+        "2027-02-01T10:00:00+01:00": "2027-02-01T12:00:00+01:00"
       },
       "startsAt": "2026-10-19T10:00:00+02:00"
     },
@@ -1531,7 +1539,7 @@
       ],
       "verificationMethod": "Agenda mensile «In Biblioteca – Novembre 2026» delle Biblioteche civiche torinesi (PDF ufficiale) letta il 31 ottobre 2026 dal browser di Manlio.",
       "status": "published",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-17",
       "verifiedBy": "Ricerca assistita su fonte originale",
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
@@ -1545,14 +1553,24 @@
         "2026-11-25T16:30:00+01:00",
         "2026-12-02T16:30:00+01:00",
         "2026-12-09T16:30:00+01:00",
-        "2026-12-16T16:30:00+01:00"
+        "2026-12-16T16:30:00+01:00",
+        "2027-01-13T16:30:00+01:00",
+        "2027-01-20T16:30:00+01:00",
+        "2027-01-27T16:30:00+01:00",
+        "2027-02-03T16:30:00+01:00",
+        "2027-02-10T16:30:00+01:00"
       ],
       "occurrenceEnds": {
         "2026-10-21T16:30:00+02:00": "2026-10-21T18:30:00+02:00",
         "2026-10-28T16:30:00+01:00": "2026-10-28T18:30:00+01:00",
         "2026-12-02T16:30:00+01:00": "2026-12-02T18:30:00+01:00",
         "2026-12-09T16:30:00+01:00": "2026-12-09T18:30:00+01:00",
-        "2026-12-16T16:30:00+01:00": "2026-12-16T18:30:00+01:00"
+        "2026-12-16T16:30:00+01:00": "2026-12-16T18:30:00+01:00",
+        "2027-01-13T16:30:00+01:00": "2027-01-13T18:30:00+01:00",
+        "2027-01-20T16:30:00+01:00": "2027-01-20T18:30:00+01:00",
+        "2027-01-27T16:30:00+01:00": "2027-01-27T18:30:00+01:00",
+        "2027-02-03T16:30:00+01:00": "2027-02-03T18:30:00+01:00",
+        "2027-02-10T16:30:00+01:00": "2027-02-10T18:30:00+01:00"
       },
       "startsAt": "2026-10-21T16:30:00+02:00"
     },
@@ -1577,7 +1595,7 @@
       ],
       "verificationMethod": "Agenda mensile «In Biblioteca – Novembre 2026» delle Biblioteche civiche torinesi (PDF ufficiale) letta il 31 ottobre 2026 dal browser di Manlio. Note: 18/11 consegna della Notte dei Pupazzi; 25/11 «Pinocchio», teatrino di Marco Grilli (Fondazione Marionette Grilli).",
       "status": "published",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-17",
       "verifiedBy": "Ricerca assistita su fonte originale",
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
@@ -1593,7 +1611,10 @@
         "2026-12-09T17:00:00+01:00",
         "2026-12-16T17:00:00+01:00",
         "2026-12-23T17:00:00+01:00",
-        "2026-12-30T17:00:00+01:00"
+        "2026-12-30T17:00:00+01:00",
+        "2027-01-13T17:00:00+01:00",
+        "2027-01-20T17:00:00+01:00",
+        "2027-01-27T17:00:00+01:00"
       ],
       "occurrenceEnds": {
         "2026-10-21T17:00:00+02:00": "2026-10-21T18:00:00+02:00",
@@ -1602,7 +1623,10 @@
         "2026-12-09T17:00:00+01:00": "2026-12-09T18:00:00+01:00",
         "2026-12-16T17:00:00+01:00": "2026-12-16T18:00:00+01:00",
         "2026-12-23T17:00:00+01:00": "2026-12-23T18:00:00+01:00",
-        "2026-12-30T17:00:00+01:00": "2026-12-30T18:00:00+01:00"
+        "2026-12-30T17:00:00+01:00": "2026-12-30T18:00:00+01:00",
+        "2027-01-13T17:00:00+01:00": "2027-01-13T18:00:00+01:00",
+        "2027-01-20T17:00:00+01:00": "2027-01-20T18:00:00+01:00",
+        "2027-01-27T17:00:00+01:00": "2027-01-27T18:00:00+01:00"
       },
       "startsAt": "2026-10-21T17:00:00+02:00"
     },
@@ -1673,7 +1697,7 @@
       ],
       "verificationMethod": "Agenda mensile «In Biblioteca – Novembre 2026» delle Biblioteche civiche torinesi (PDF ufficiale) letta il 31 ottobre 2026 dal browser di Manlio.",
       "status": "published",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-17",
       "verifiedBy": "Ricerca assistita su fonte originale",
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
@@ -1687,7 +1711,12 @@
         "2026-11-26T17:00:00+01:00",
         "2026-12-03T17:00:00+01:00",
         "2026-12-10T17:00:00+01:00",
-        "2026-12-17T17:00:00+01:00"
+        "2026-12-17T17:00:00+01:00",
+        "2027-01-14T17:00:00+01:00",
+        "2027-01-21T17:00:00+01:00",
+        "2027-01-28T17:00:00+01:00",
+        "2027-02-04T17:00:00+01:00",
+        "2027-02-11T17:00:00+01:00"
       ],
       "occurrenceEnds": {
         "2026-10-22T17:00:00+02:00": "2026-10-22T18:00:00+02:00",
@@ -1696,7 +1725,12 @@
         "2026-11-12T17:00:00+01:00": "2026-11-12T18:00:00+01:00",
         "2026-12-03T17:00:00+01:00": "2026-12-03T18:00:00+01:00",
         "2026-12-10T17:00:00+01:00": "2026-12-10T18:00:00+01:00",
-        "2026-12-17T17:00:00+01:00": "2026-12-17T18:00:00+01:00"
+        "2026-12-17T17:00:00+01:00": "2026-12-17T18:00:00+01:00",
+        "2027-01-14T17:00:00+01:00": "2027-01-14T18:00:00+01:00",
+        "2027-01-21T17:00:00+01:00": "2027-01-21T18:00:00+01:00",
+        "2027-01-28T17:00:00+01:00": "2027-01-28T18:00:00+01:00",
+        "2027-02-04T17:00:00+01:00": "2027-02-04T18:00:00+01:00",
+        "2027-02-11T17:00:00+01:00": "2027-02-11T18:00:00+01:00"
       },
       "startsAt": "2026-10-22T17:00:00+02:00"
     },
@@ -7047,7 +7081,7 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-17",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-18T17:00:00+01:00",
@@ -7056,7 +7090,12 @@
         "2026-12-09T17:00:00+01:00",
         "2026-12-16T17:00:00+01:00",
         "2026-12-23T17:00:00+01:00",
-        "2026-12-30T17:00:00+01:00"
+        "2026-12-30T17:00:00+01:00",
+        "2027-01-13T17:00:00+01:00",
+        "2027-01-20T17:00:00+01:00",
+        "2027-01-27T17:00:00+01:00",
+        "2027-02-03T17:00:00+01:00",
+        "2027-02-10T17:00:00+01:00"
       ],
       "startsAt": "2026-11-18T17:00:00+01:00",
       "occurrenceEnds": {
@@ -7064,7 +7103,12 @@
         "2026-12-09T17:00:00+01:00": "2026-12-09T18:00:00+01:00",
         "2026-12-16T17:00:00+01:00": "2026-12-16T18:00:00+01:00",
         "2026-12-23T17:00:00+01:00": "2026-12-23T18:00:00+01:00",
-        "2026-12-30T17:00:00+01:00": "2026-12-30T18:00:00+01:00"
+        "2026-12-30T17:00:00+01:00": "2026-12-30T18:00:00+01:00",
+        "2027-01-13T17:00:00+01:00": "2027-01-13T18:00:00+01:00",
+        "2027-01-20T17:00:00+01:00": "2027-01-20T18:00:00+01:00",
+        "2027-01-27T17:00:00+01:00": "2027-01-27T18:00:00+01:00",
+        "2027-02-03T17:00:00+01:00": "2027-02-03T18:00:00+01:00",
+        "2027-02-10T17:00:00+01:00": "2027-02-10T18:00:00+01:00"
       }
     },
     {
@@ -19145,13 +19189,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-03",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-17",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2026-12-29T15:30:00+01:00"
+        "2026-12-29T15:30:00+01:00",
+        "2027-01-24T15:30:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-12-29T15:30:00+01:00": "2026-12-29T17:00:00+01:00"
+        "2026-12-29T15:30:00+01:00": "2026-12-29T17:00:00+01:00",
+        "2027-01-24T15:30:00+01:00": "2027-01-24T17:00:00+01:00"
       },
       "startsAt": "2026-12-29T15:30:00+01:00"
     },
@@ -23078,6 +23124,224 @@
         "2027-02-05T20:45:00+01:00"
       ],
       "startsAt": "2027-02-05T20:45:00+01:00"
+    },
+    {
+      "id": "gli-omini-rossi-e-babbo-natale-la-serata-dei-bam",
+      "organizationId": "org-star-cultura",
+      "illustration": "icona-teatro.webp",
+      "title": "Gli Omini Rossi e Babbo Natale – La Serata dei Bambini",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "SpazioPRO · via Asinari di Bernezzo 34, Torino",
+      "ageMinMonths": 36,
+      "ageMaxMonths": null,
+      "ageLabel": "dai 3 anni",
+      "costLabel": "6 € adulti e bambini, gratis sotto i 3 anni",
+      "costBand": "low",
+      "booking": "Prevendita online su ticket.it o via WhatsApp 320 2645479 (Satispay); info 346 0719857, valdistorie@culturastar.it",
+      "url": "https://www.spazioprotorino.it/evento/gli-omini-rossi-e-babbo-natale-laseratadeibambini/",
+      "description": "Spettacolo comico e poetico della Compagnia Teatrale Mattioli: la buffa Olga racconta come è nata la leggenda di Babbo Natale, in un paese di neve abitato dagli Omini rossi. Dura circa 50 minuti; prima dello spettacolo ci sono attività gratuite per chi ha il biglietto.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 17 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-17",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-19T20:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-19T20:30:00+01:00": "2026-12-19T21:30:00+01:00"
+      },
+      "startsAt": "2026-12-19T20:30:00+01:00"
+    },
+    {
+      "id": "laboratorio-di-effetti-speciali-ciak-si-gira",
+      "organizationId": "org-2",
+      "illustration": "icona-laboratorio.webp",
+      "title": "Laboratorio di effetti speciali – Ciak, si gira!",
+      "category": "Laboratorio",
+      "municipality": "Torino",
+      "venue": "Museo Nazionale del Cinema, Aula Paideia · Mole Antonelliana, via Montebello 20, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "bambini e ragazzi con un adulto",
+      "costLabel": "prezzo non indicato; biglietto gratuito sotto i 5 anni (da ritirare in biglietteria)",
+      "costBand": "unknown",
+      "booking": "Obbligatoria: online su cinema.museitorino.it (link «Prenota»)",
+      "url": "https://www.museocinema.it/it/attivita/laboratorio-di-effetti-speciali",
+      "description": "Laboratorio per famiglie in cui si provano i trucchi del cinema: volare come Superman, sdoppiarsi, far sparire persone e oggetti. La presenza di un adulto è obbligatoria.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 17 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-17",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2026-12-19T14:00:00+01:00",
+        "2026-12-19T16:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-19T14:00:00+01:00": "2026-12-19T15:30:00+01:00",
+        "2026-12-19T16:00:00+01:00": "2026-12-19T17:30:00+01:00"
+      },
+      "startsAt": "2026-12-19T14:00:00+01:00"
+    },
+    {
+      "id": "lucilla-christmas-show",
+      "organizationId": "new-zoom",
+      "illustration": "icona-musica.webp",
+      "title": "Lucilla Christmas Show",
+      "category": "Musica",
+      "municipality": "Cumiana",
+      "venue": "ZOOM Torino, Anfiteatro di Petra · strada Piscina 36, Cumiana",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Acquisto online dai pulsanti «Acquista show» e «Acquista Meet & Greet» su eventi.zoomtorino.it/natale (Meet & Greet 15:30-16:50; apertura Anfiteatro 14:00)",
+      "url": "https://eventi.zoomtorino.it/natale",
+      "description": "Lucilla porta al parco ZOOM il suo show di Natale e canta dal vivo per la prima volta la nuova canzone «La slitta di Natale non vuole decollare». Dopo lo spettacolo c'è un incontro con l'artista a pagamento.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 17 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-17",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-27T14:30:00+01:00"
+      ],
+      "startsAt": "2026-12-27T14:30:00+01:00"
+    },
+    {
+      "id": "la-magia-del-natale-spettacolo-di-magia",
+      "organizationId": "new-zoom",
+      "illustration": "icona-festa.webp",
+      "title": "La Magia del Natale – spettacolo di magia",
+      "category": "Festa",
+      "municipality": "Cumiana",
+      "venue": "ZOOM Torino · strada Piscina 36, Cumiana",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "famiglie",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Non indicata",
+      "url": "https://eventi.zoomtorino.it/natale",
+      "description": "Spettacolo di magia per famiglie con luci, illusioni e neve, al parco ZOOM durante le feste.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 17 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-17",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-03T14:40:00+01:00",
+        "2027-01-03T16:40:00+01:00",
+        "2027-01-06T14:40:00+01:00",
+        "2027-01-06T16:40:00+01:00"
+      ],
+      "startsAt": "2027-01-03T14:40:00+01:00"
+    },
+    {
+      "id": "un-sabato-da-raccontare-letture-3-6-anni",
+      "organizationId": "org-comune-pino-torinese",
+      "illustration": "icona-lettura.webp",
+      "title": "Un sabato da raccontare – letture 3-6 anni",
+      "category": "Lettura",
+      "municipality": "Pino Torinese",
+      "venue": "Biblioteca civica A. Caselle · via D. Folis 9, Pino Torinese",
+      "ageMinMonths": 36,
+      "ageMaxMonths": 83,
+      "ageLabel": "3-6 anni",
+      "costLabel": "Gratuito, partecipazione libera",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://comune.pinotorinese.to.it/eventi/un-sabato-da-raccontare-17/",
+      "description": "Letture ad alta voce per bambine e bambini dai 3 ai 6 anni in biblioteca.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 17 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-17",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-19T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-19T10:30:00+01:00": "2026-12-19T11:30:00+01:00"
+      },
+      "startsAt": "2026-12-19T10:30:00+01:00"
+    },
+    {
+      "id": "natale-insieme-villaggio-di-babbo-natale-e-labor",
+      "organizationId": "org-pro-loco-pino-torinese",
+      "illustration": "icona-festa.webp",
+      "title": "Natale Insieme – villaggio di Babbo Natale e laboratori a Villa Grazia",
+      "category": "Festa",
+      "municipality": "Pino Torinese",
+      "venue": "Giardino di Villa Grazia (villaggio di Babbo Natale, laboratori a cura di Cascina Menzio) e piazza del Municipio · Pino Torinese",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "per tutte le età",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Non indicata",
+      "url": "https://comune.pinotorinese.to.it/novita/natale-insieme-2026/",
+      "description": "Dalle 15.30 il giardino di Villa Grazia diventa un villaggio di Babbo Natale con gli animali della Natività, laboratori per bambini a cura di Cascina Menzio e gonfiabili; in piazza mercatino, danza e alle 19.15 fiaccolata e falò.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 17 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-17",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-19T15:30:00+01:00"
+      ],
+      "startsAt": "2026-12-19T15:30:00+01:00"
+    },
+    {
+      "id": "weekend-d-arte-per-famiglie-al-castello-di-rivol",
+      "organizationId": "org-5",
+      "illustration": "icona-museo.webp",
+      "title": "Weekend d'Arte per famiglie al Castello di Rivoli",
+      "category": "Museo",
+      "municipality": "Rivoli",
+      "venue": "Castello di Rivoli · piazza Mafalda di Savoia, Rivoli",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Famiglie",
+      "costLabel": "Tariffa agevolata (importo non indicato)",
+      "costBand": "unknown",
+      "booking": "Informazioni: 011 9565213, prenotazioni@castellodirivoli.org",
+      "url": "https://www.castellodirivoli.org/articolo/speciale-villaggio-di-babbo-natale-rivoli-2026/",
+      "description": "Appuntamento mensile del Dipartimento Educazione per vivere il museo in famiglia, durante il periodo del Villaggio di Babbo Natale di Rivoli.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 17 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-17",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2026-12-19T11:00:00+01:00",
+        "2026-12-19T15:00:00+01:00"
+      ],
+      "startsAt": "2026-12-19T11:00:00+01:00"
     }
   ],
   "organizations": [
@@ -26297,6 +26561,32 @@
       "rightsStatus": "da_valutare",
       "acquisitionMethod": "manuale",
       "notes": "Aggiunta con il giro del lunedì 14 dicembre 2026."
+    },
+    {
+      "id": "org-comune-pino-torinese",
+      "name": "Comune di Pino Torinese – Biblioteca civica A. Caselle",
+      "category": "Comuni",
+      "municipality": "Pino Torinese",
+      "url": "https://comune.pinotorinese.to.it/eventi/",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-17",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del giovedì 17 dicembre 2026."
+    },
+    {
+      "id": "org-pro-loco-pino-torinese",
+      "name": "Pro Loco di Pino Torinese",
+      "category": "Comuni",
+      "municipality": "Pino Torinese",
+      "url": "https://comune.pinotorinese.to.it/novita/natale-insieme-2026/",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-17",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del giovedì 17 dicembre 2026."
     }
   ]
 }
