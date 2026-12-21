@@ -6054,14 +6054,16 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-21",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-08T11:00:00+01:00",
-        "2026-12-06T11:00:00+01:00"
+        "2026-12-06T11:00:00+01:00",
+        "2027-01-31T11:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-11-08T11:00:00+01:00": "2026-11-08T12:00:00+01:00"
+        "2026-11-08T11:00:00+01:00": "2026-11-08T12:00:00+01:00",
+        "2027-01-31T11:00:00+01:00": "2027-01-31T12:00:00+01:00"
       },
       "startsAt": "2026-11-08T11:00:00+01:00"
     },
@@ -6089,14 +6091,16 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-21",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-08T16:00:00+01:00",
-        "2026-12-06T16:00:00+01:00"
+        "2026-12-06T16:00:00+01:00",
+        "2027-01-24T16:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-11-08T16:00:00+01:00": "2026-11-08T17:00:00+01:00"
+        "2026-11-08T16:00:00+01:00": "2026-11-08T17:00:00+01:00",
+        "2027-01-24T16:00:00+01:00": "2027-01-24T17:30:00+01:00"
       },
       "startsAt": "2026-11-08T16:00:00+01:00"
     },
@@ -6402,14 +6406,16 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-21",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-15T11:00:00+01:00",
-        "2026-12-13T11:00:00+01:00"
+        "2026-12-13T11:00:00+01:00",
+        "2027-01-24T11:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-11-15T11:00:00+01:00": "2026-11-15T12:00:00+01:00"
+        "2026-11-15T11:00:00+01:00": "2026-11-15T12:00:00+01:00",
+        "2027-01-24T11:00:00+01:00": "2027-01-24T12:00:00+01:00"
       },
       "startsAt": "2026-11-15T11:00:00+01:00"
     },
@@ -6435,14 +6441,16 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-21",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-15T16:00:00+01:00",
-        "2026-12-13T16:00:00+01:00"
+        "2026-12-13T16:00:00+01:00",
+        "2027-01-10T16:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-11-15T16:00:00+01:00": "2026-11-15T17:00:00+01:00"
+        "2026-11-15T16:00:00+01:00": "2026-11-15T17:00:00+01:00",
+        "2027-01-10T16:00:00+01:00": "2027-01-10T17:30:00+01:00"
       },
       "startsAt": "2026-11-15T16:00:00+01:00"
     },
@@ -8193,13 +8201,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-07",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2026-11-22T11:00:00+01:00"
+        "2026-11-22T11:00:00+01:00",
+        "2027-01-10T11:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-11-22T11:00:00+01:00": "2026-11-22T12:00:00+01:00"
+        "2026-11-22T11:00:00+01:00": "2026-11-22T12:00:00+01:00",
+        "2027-01-10T11:00:00+01:00": "2027-01-10T12:00:00+01:00"
       },
       "startsAt": "2026-11-22T11:00:00+01:00"
     },
@@ -8225,13 +8235,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-07",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2026-11-29T11:00:00+01:00"
+        "2026-11-29T11:00:00+01:00",
+        "2027-01-17T11:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-11-29T11:00:00+01:00": "2026-11-29T12:00:00+01:00"
+        "2026-11-29T11:00:00+01:00": "2026-11-29T12:00:00+01:00",
+        "2027-01-17T11:00:00+01:00": "2027-01-17T12:00:00+01:00"
       },
       "startsAt": "2026-11-29T11:00:00+01:00"
     },
@@ -8257,13 +8269,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-07",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2026-11-22T16:00:00+01:00"
+        "2026-11-22T16:00:00+01:00",
+        "2027-01-17T16:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-11-22T16:00:00+01:00": "2026-11-22T17:00:00+01:00"
+        "2026-11-22T16:00:00+01:00": "2026-11-22T17:00:00+01:00",
+        "2027-01-17T16:00:00+01:00": "2027-01-17T17:30:00+01:00"
       },
       "startsAt": "2026-11-22T16:00:00+01:00"
     },
@@ -8321,13 +8335,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-07",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2026-11-28T10:30:00+01:00"
+        "2026-11-28T10:30:00+01:00",
+        "2027-01-30T10:30:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-11-28T10:30:00+01:00": "2026-11-28T12:00:00+01:00"
+        "2026-11-28T10:30:00+01:00": "2026-11-28T12:00:00+01:00",
+        "2027-01-30T10:30:00+01:00": "2027-01-30T12:00:00+01:00"
       },
       "startsAt": "2026-11-28T10:30:00+01:00"
     },
@@ -13638,15 +13654,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-21",
       "scheduleType": "single",
       "occurrences": [
-        "2026-12-26T16:00:00+01:00"
+        "2026-12-26T14:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-12-26T16:00:00+01:00": "2026-12-26T18:00:00+01:00"
+        "2026-12-26T14:00:00+01:00": "2026-12-26T16:00:00+01:00"
       },
-      "startsAt": "2026-12-26T16:00:00+01:00"
+      "startsAt": "2026-12-26T14:00:00+01:00"
     },
     {
       "id": "attesa-quanto-manca-lettura-e-laboratorio-18-mes",
@@ -13831,13 +13847,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-23",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2026-12-19T10:00:00+01:00"
+        "2026-12-19T10:00:00+01:00",
+        "2027-01-16T10:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-12-19T10:00:00+01:00": "2026-12-19T12:00:00+01:00"
+        "2026-12-19T10:00:00+01:00": "2026-12-19T12:00:00+01:00",
+        "2027-01-16T10:00:00+01:00": "2027-01-16T12:00:00+01:00"
       },
       "startsAt": "2026-12-19T10:00:00+01:00"
     },
@@ -14323,11 +14341,13 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-21",
       "scheduleType": "limited_series",
       "occurrences": [
         "2027-01-10T10:00:00+01:00",
-        "2027-01-10T11:30:00+01:00"
+        "2027-01-10T11:30:00+01:00",
+        "2027-02-14T10:00:00+01:00",
+        "2027-02-14T11:30:00+01:00"
       ],
       "startsAt": "2027-01-10T10:00:00+01:00"
     },
@@ -14353,11 +14373,13 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-21",
       "scheduleType": "limited_series",
       "occurrences": [
         "2027-01-17T10:00:00+01:00",
-        "2027-01-17T11:30:00+01:00"
+        "2027-01-17T11:30:00+01:00",
+        "2027-02-28T10:00:00+01:00",
+        "2027-02-28T11:30:00+01:00"
       ],
       "startsAt": "2027-01-17T10:00:00+01:00"
     },
@@ -14698,10 +14720,11 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-26",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2026-12-30T11:00:00+01:00"
+        "2026-12-30T11:00:00+01:00",
+        "2027-02-21T11:00:00+01:00"
       ],
       "startsAt": "2026-12-30T11:00:00+01:00"
     },
@@ -18911,13 +18934,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-03",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2027-01-16T15:00:00+01:00"
+        "2027-01-16T15:00:00+01:00",
+        "2027-02-27T15:00:00+01:00"
       ],
       "occurrenceEnds": {
-        "2027-01-16T15:00:00+01:00": "2027-01-16T18:00:00+01:00"
+        "2027-01-16T15:00:00+01:00": "2027-01-16T18:00:00+01:00",
+        "2027-02-27T15:00:00+01:00": "2027-02-27T18:00:00+01:00"
       },
       "startsAt": "2027-01-16T15:00:00+01:00"
     },
@@ -23342,6 +23367,1191 @@
         "2026-12-19T15:00:00+01:00"
       ],
       "startsAt": "2026-12-19T11:00:00+01:00"
+    },
+    {
+      "id": "nascondigli-sono-solo-storie-18-mesi-3-anni",
+      "organizationId": "org-34",
+      "illustration": "icona-lettura.webp",
+      "title": "Nascondigli – Sono solo storie (18 mesi-3 anni)",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Libreria Therese · corso Belgio 49 bis/A, Torino",
+      "ageMinMonths": 18,
+      "ageMaxMonths": 47,
+      "ageLabel": "18 mesi–3 anni",
+      "costLabel": "10 €",
+      "costBand": "medium",
+      "booking": "Obbligatoria dalla pagina (pulsante «Parteciperò»), 15 posti, pagamento in libreria",
+      "url": "https://www.libreriatherese.it/event/nascondigli-se-non-mi-vedi-non-ci-sono-lo-stesso-18-mesi-3-anni/",
+      "description": "Laboratorio di storie per i più piccoli sul tema del nascondersi. L'adulto accompagna e può partecipare.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-14T16:45:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-14T16:45:00+01:00": "2027-01-14T17:45:00+01:00"
+      },
+      "startsAt": "2027-01-14T16:45:00+01:00"
+    },
+    {
+      "id": "errori-sono-solo-storie-3-6-anni",
+      "organizationId": "org-34",
+      "illustration": "icona-lettura.webp",
+      "title": "Errori – Sono solo storie (3-6 anni)",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Libreria Therese · corso Belgio 49 bis/A, Torino",
+      "ageMinMonths": 36,
+      "ageMaxMonths": 83,
+      "ageLabel": "3–6 anni",
+      "costLabel": "10 €",
+      "costBand": "medium",
+      "booking": "Obbligatoria dalla pagina, 15 posti, pagamento in libreria",
+      "url": "https://www.libreriatherese.it/event/errori-e-adesso-come-si-aggiusta-3-6-anni/",
+      "description": "Laboratorio di storie per bambini sugli errori e su come rimediare. Gli adulti possono restare accanto ai bambini.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-28T16:45:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-28T16:45:00+01:00": "2027-01-28T17:45:00+01:00"
+      },
+      "startsAt": "2027-01-28T16:45:00+01:00"
+    },
+    {
+      "id": "facce-sono-solo-storie-18-mesi-3-anni",
+      "organizationId": "org-34",
+      "illustration": "icona-lettura.webp",
+      "title": "Facce – Sono solo storie (18 mesi-3 anni)",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Libreria Therese · corso Belgio 49 bis/A, Torino",
+      "ageMinMonths": 18,
+      "ageMaxMonths": 47,
+      "ageLabel": "18 mesi–3 anni",
+      "costLabel": "10 €",
+      "costBand": "medium",
+      "booking": "Obbligatoria dalla pagina, 15 posti, pagamento in libreria",
+      "url": "https://www.libreriatherese.it/event/facce-che-faccia-fa-la-mia-faccia-18-mesi-3-anni/",
+      "description": "Laboratorio di storie per i più piccoli sulle espressioni del viso. Con un adulto accompagnatore.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-02-11T16:45:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-02-11T16:45:00+01:00": "2027-02-11T17:45:00+01:00"
+      },
+      "startsAt": "2027-02-11T16:45:00+01:00"
+    },
+    {
+      "id": "trasformazioni-sono-solo-storie-3-6-anni",
+      "organizationId": "org-34",
+      "illustration": "icona-lettura.webp",
+      "title": "Trasformazioni – Sono solo storie (3-6 anni)",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Libreria Therese · corso Belgio 49 bis/A, Torino",
+      "ageMinMonths": 36,
+      "ageMaxMonths": 83,
+      "ageLabel": "3–6 anni",
+      "costLabel": "10 €",
+      "costBand": "medium",
+      "booking": "Obbligatoria dalla pagina, 15 posti, pagamento in libreria",
+      "url": "https://www.libreriatherese.it/event/trasformazioni-cosa-divento-oggi/",
+      "description": "Laboratorio di storie per bambini sul tema del trasformarsi. Gli adulti possono partecipare o restare accanto.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-02-18T16:45:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-02-18T16:45:00+01:00": "2027-02-18T17:45:00+01:00"
+      },
+      "startsAt": "2027-02-18T16:45:00+01:00"
+    },
+    {
+      "id": "incontro-con-gli-avengers-alla-pista-di-pattinag",
+      "organizationId": "org-le-serre",
+      "illustration": "icona-festa.webp",
+      "title": "Incontro con gli Avengers alla pista di pattinaggio",
+      "category": "Festa",
+      "municipality": "Grugliasco",
+      "venue": "Pista di pattinaggio, Parco culturale Le Serre · via Tiziano Lanza 31, Grugliasco",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Per tutti",
+      "costLabel": "Ingresso libero all'evento (pista: 10 € con noleggio pattini, 8 € con pattini propri)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://www.leserre.org/eventi/406/eventi-speciali-alla-pista-di-pattinaggio",
+      "description": "Pomeriggio con i supereroi Avengers alla pista sul ghiaccio del Parco Le Serre. Uno dei quattro appuntamenti speciali a ingresso libero della pista.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-27T14:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-27T14:30:00+01:00": "2026-12-27T17:00:00+01:00"
+      },
+      "startsAt": "2026-12-27T14:30:00+01:00"
+    },
+    {
+      "id": "spettacolo-di-pattinaggio-artistico-alla-pista-d",
+      "organizationId": "org-le-serre",
+      "illustration": "icona-sport.webp",
+      "title": "Spettacolo di pattinaggio artistico alla pista delle Serre",
+      "category": "Sport",
+      "municipality": "Grugliasco",
+      "venue": "Pista di pattinaggio, Parco culturale Le Serre · via Tiziano Lanza 31, Grugliasco",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Per tutti",
+      "costLabel": "Ingresso libero",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://www.leserre.org/eventi/406/eventi-speciali-alla-pista-di-pattinaggio",
+      "description": "Esibizione di pattinaggio artistico sul ghiaccio alla pista del Parco Le Serre. Appuntamento speciale a ingresso libero, per tutti.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-09T14:30:00+01:00"
+      ],
+      "startsAt": "2027-01-09T14:30:00+01:00"
+    },
+    {
+      "id": "sfida-nell-arena-gonfiabile-alla-pista-delle-ser",
+      "organizationId": "org-le-serre",
+      "illustration": "icona-gioco.webp",
+      "title": "Sfida nell'arena gonfiabile alla pista delle Serre",
+      "category": "Gioco e parchi",
+      "municipality": "Grugliasco",
+      "venue": "Pista di pattinaggio, Parco culturale Le Serre · via Tiziano Lanza 31, Grugliasco",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Per tutti",
+      "costLabel": "Ingresso libero",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://www.leserre.org/eventi/406/eventi-speciali-alla-pista-di-pattinaggio",
+      "description": "Pomeriggio di sfide in un'arena gonfiabile accanto alla pista sul ghiaccio, con opere esposte a bordo pista dalla Sezione Aurea APS.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-16T15:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-16T15:00:00+01:00": "2027-01-16T17:00:00+01:00"
+      },
+      "startsAt": "2027-01-16T15:00:00+01:00"
+    },
+    {
+      "id": "stoffe-in-festa-attivita-per-famiglie",
+      "organizationId": "org-palazzo-madama",
+      "illustration": "icona-laboratorio.webp",
+      "title": "Stoffe in festa – attività per famiglie",
+      "category": "Laboratorio",
+      "municipality": "Torino",
+      "venue": "Palazzo Madama · piazza Castello, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Famiglie",
+      "costLabel": "10 € a partecipante più biglietto della mostra (gratuita con Abbonamento Musei)",
+      "costBand": "medium",
+      "booking": "Obbligatoria: tel. 011 19560449, ftm.prenotazioni@coopculture.it o online su tickets.fondazionetorinomusei.it",
+      "url": "https://www.palazzomadamatorino.it/it/evento/stoffe-in-festa/",
+      "description": "Partendo dalla mostra «Il Corpo della Città», le famiglie osservano forme urbane e accostano tessuti per creare un manifesto di paesaggio cittadino.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-24T11:00:00+01:00"
+      ],
+      "startsAt": "2027-01-24T11:00:00+01:00"
+    },
+    {
+      "id": "la-foresta-incantata-teatro-in-fasce",
+      "organizationId": "org-teatro-in-fasce",
+      "illustration": "icona-teatro.webp",
+      "title": "La foresta incantata – Teatro in Fasce",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Casa del Quartiere di San Salvario · via Morgari 14, Torino",
+      "ageMinMonths": 0,
+      "ageMaxMonths": 83,
+      "ageLabel": "0–3 anni (10, 11, 17) e 3–6 anni (16)",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Biglietto obbligatorio anche per i neonati, su shop.teatroinfasce.it",
+      "url": "https://www.teatroinfasce.it/",
+      "description": "Spettacolo pensato per i piccolissimi, con repliche per 0-3 anni e una per 3-6 anni.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-17T10:00:00+01:00",
+        "2027-01-17T11:00:00+01:00",
+        "2027-01-17T16:00:00+01:00",
+        "2027-01-17T17:00:00+01:00"
+      ],
+      "startsAt": "2027-01-17T10:00:00+01:00"
+    },
+    {
+      "id": "da-grande-saro-io-teatro-in-fasce",
+      "organizationId": "org-teatro-in-fasce",
+      "illustration": "icona-teatro.webp",
+      "title": "Da grande sarò io – Teatro in Fasce",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Casa del Quartiere di San Salvario · via Morgari 14, Torino",
+      "ageMinMonths": 0,
+      "ageMaxMonths": 83,
+      "ageLabel": "0–3 anni (10, 11, 17) e 3–6 anni (16)",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Biglietto obbligatorio anche per i neonati, su shop.teatroinfasce.it",
+      "url": "https://www.teatroinfasce.it/",
+      "description": "Spettacolo per i piccolissimi sul diventare grandi, con repliche per 0-3 anni e una per 3-6 anni.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-02-14T10:00:00+01:00",
+        "2027-02-14T11:00:00+01:00",
+        "2027-02-14T16:00:00+01:00",
+        "2027-02-14T17:00:00+01:00"
+      ],
+      "startsAt": "2027-02-14T10:00:00+01:00"
+    },
+    {
+      "id": "il-gatto-con-gli-stivali-domenicamattinateatro",
+      "organizationId": "assemblea-teatro",
+      "illustration": "icona-teatro.webp",
+      "title": "Il Gatto con gli stivali – Domenicamattinateatro",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Teatro Agnelli · via Paolo Sarpi 111, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Non indicata",
+      "url": "https://www.assembleateatro.com/pagina-vuota",
+      "description": "Spettacolo della domenica mattina al Teatro Agnelli tratto dalla fiaba del Gatto con gli stivali.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-10T11:00:00+01:00"
+      ],
+      "startsAt": "2027-01-10T11:00:00+01:00"
+    },
+    {
+      "id": "il-piccolo-principe-2-0-domenicamattinateatro",
+      "organizationId": "assemblea-teatro",
+      "illustration": "icona-teatro.webp",
+      "title": "Il Piccolo Principe 2.0 – Domenicamattinateatro",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Teatro Agnelli · via Paolo Sarpi 111, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Non indicata",
+      "url": "https://www.assembleateatro.com/pagina-vuota",
+      "description": "Spettacolo della domenica mattina al Teatro Agnelli ispirato al Piccolo Principe.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-17T11:00:00+01:00"
+      ],
+      "startsAt": "2027-01-17T11:00:00+01:00"
+    },
+    {
+      "id": "re-artu-e-i-cavalieri-della-tavola-rotonda-domen",
+      "organizationId": "assemblea-teatro",
+      "illustration": "icona-teatro.webp",
+      "title": "Re Artù e i Cavalieri della Tavola Rotonda – Domenicamattinateatro",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Teatro Agnelli · via Paolo Sarpi 111, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Non indicata",
+      "url": "https://www.assembleateatro.com/pagina-vuota",
+      "description": "Spettacolo della domenica mattina al Teatro Agnelli sulle avventure di Re Artù e dei suoi cavalieri.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-24T11:00:00+01:00"
+      ],
+      "startsAt": "2027-01-24T11:00:00+01:00"
+    },
+    {
+      "id": "un-pianeta-da-salvare-show-scientifico-e-laborat",
+      "organizationId": "org-area-x",
+      "illustration": "icona-laboratorio.webp",
+      "title": "Un pianeta da salvare – show scientifico e laboratorio con Focus Junior",
+      "category": "Laboratorio",
+      "municipality": "Torino",
+      "venue": "Area X · via San Francesco d'Assisi 12, Torino",
+      "ageMinMonths": 60,
+      "ageMaxMonths": 155,
+      "ageLabel": "5–12 anni",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Iscrizione online su areax.madeticket.it",
+      "url": "https://www.focusjunior.it/news/focus-junior-torna-ad-area-x-il-23-gennaio-pronti-a-salvare-il-pianeta/",
+      "description": "Nuovo appuntamento di Focus Junior ad Area X: uno show scientifico con laboratorio dedicato alla tutela del pianeta, per bambini dai 5 ai 12 anni.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-23T15:00:00+01:00",
+        "2027-01-23T17:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-23T15:00:00+01:00": "2027-01-23T16:30:00+01:00",
+        "2027-01-23T17:00:00+01:00": "2027-01-23T18:30:00+01:00"
+      },
+      "startsAt": "2027-01-23T15:00:00+01:00"
+    },
+    {
+      "id": "festa-dell-epifania-con-spettacolo-di-magia-e-ca",
+      "organizationId": "org-proloco-alpignano",
+      "illustration": "icona-festa.webp",
+      "title": "Festa dell'Epifania con spettacolo di magia e calze per i bambini",
+      "category": "Festa",
+      "municipality": "Alpignano",
+      "venue": "Palasport · via Migliarone 26, Alpignano",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "famiglie e bambini",
+      "costLabel": "Ingresso libero e gratuito",
+      "costBand": "free",
+      "booking": "Non prevista: all'ingresso si ritira un numero per la calza della Befana",
+      "url": "https://www.comune.alpignano.to.it/it-it/vivere-il-comune/eventi/festa-dell-epifania-2027-spettacolo-di-magia-premiazione-del-concorso-presepi-e-calze-per-tutti-134487-1-1c3a01024ea8bb7dde108a51ab89e619",
+      "description": "Pomeriggio per famiglie con lo spettacolo di magia e sand art di Beppe Brondino & Madame Zorà e la premiazione del concorso presepi. Alla fine la Befana distribuisce le calze a tutti i bambini presenti.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-06T16:00:00+01:00"
+      ],
+      "startsAt": "2027-01-06T16:00:00+01:00"
+    },
+    {
+      "id": "bandon-una-favola-di-hansel-e-gretel",
+      "organizationId": "org-comune-di-chivasso",
+      "illustration": "icona-teatro.webp",
+      "title": "Bandon – Una favola di Hansel e Gretel",
+      "category": "Teatro",
+      "municipality": "Chivasso",
+      "venue": "Teatrino Civico · piazza Generale Carlo Alberto dalla Chiesa 6, Chivasso",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Teatro per famiglie",
+      "costLabel": "Intero 5 €, ridotto 1 € (bambini fino a 5 anni)",
+      "costBand": "low",
+      "booking": "Biglietti all'Ufficio Cultura (mar e gio 10-12 e 15-17, tel. 334 6455553) o nel foyer prima dello spettacolo",
+      "url": "https://www.comune.chivasso.to.it/it/eventi/stagione-teatrale-2026-2027-2519423-2519427-2519428-2519432-2519433-2519434-2519435",
+      "description": "La storia di Hansel e Gretel raccontata dal punto di vista della strega, con due attori e un musicista dal vivo attorno a un grande albero che cambia forma. Dopo lo spettacolo i bambini ricevono una merenda in una pasticceria della città.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-02-28T16:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-02-28T16:00:00+01:00": "2027-02-28T17:30:00+01:00"
+      },
+      "startsAt": "2027-02-28T16:00:00+01:00"
+    },
+    {
+      "id": "cinema-di-natale-film-d-animazione-con-merenda",
+      "organizationId": "org-comune-pino-torinese",
+      "illustration": "icona-cinema.webp",
+      "title": "Cinema di Natale – film d'animazione con merenda",
+      "category": "Cinema",
+      "municipality": "Pino Torinese",
+      "venue": "Auditorium del Centro Polifunzionale · piazza M. Montessori (già via Folis 9), Pino Torinese",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Aperto a tutti",
+      "costLabel": "Gratuito (ingresso libero)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://comune.pinotorinese.to.it/eventi/cinema-di-natale-8/",
+      "description": "Tre pomeriggi di cinema gratuito in Auditorium durante le vacanze: «Zootropolis 2» il 28/12, «Elio» il 30/12 e «Il robot selvaggio» il 4/1. Durante la proiezione c'è una merenda offerta.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2026-12-28T15:30:00+01:00",
+        "2026-12-30T15:30:00+01:00",
+        "2027-01-04T15:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-28T15:30:00+01:00": "2026-12-28T17:30:00+01:00",
+        "2026-12-30T15:30:00+01:00": "2026-12-30T17:30:00+01:00",
+        "2027-01-04T15:30:00+01:00": "2027-01-04T17:30:00+01:00"
+      },
+      "startsAt": "2026-12-28T15:30:00+01:00"
+    },
+    {
+      "id": "kids-in-the-kitchen-cucina-per-bambini-in-ingles",
+      "organizationId": "org-eataly-lingotto",
+      "illustration": "icona-laboratorio.webp",
+      "title": "Kids in the Kitchen – cucina per bambini in inglese",
+      "category": "Laboratorio",
+      "municipality": "Torino",
+      "venue": "Eataly Torino Lingotto · via Nizza 230/14, Torino",
+      "ageMinMonths": 60,
+      "ageMaxMonths": 131,
+      "ageLabel": "5–11 anni",
+      "costLabel": "40 €",
+      "costBand": "high",
+      "booking": "Acquisto online dalla pagina del corso; info corsi.lingotto@eataly.com",
+      "url": "https://www.eataly.it/p/kids-in-the-kitchen-%7C-corso-di-cucina-per-bambini-in-lingua-inglese-2004471386877.html",
+      "description": "Lezione pratica di cucina tra italiano e inglese con un'insegnante, in cui i bambini preparano ricette da portare a casa. Un solo incontro di due ore la domenica mattina.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-02-28T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-02-28T10:30:00+01:00": "2027-02-28T12:30:00+01:00"
+      },
+      "startsAt": "2027-02-28T10:30:00+01:00"
+    },
+    {
+      "id": "volti-che-affiorano-visita-e-laboratorio-per-fam",
+      "organizationId": "org-gam-torino",
+      "illustration": "icona-museo.webp",
+      "title": "Volti che affiorano – visita e laboratorio per famiglie alla mostra di Marisa Merz",
+      "category": "Museo",
+      "municipality": "Torino",
+      "venue": "GAM – Galleria Civica d'Arte Moderna e Contemporanea · via Magenta 31, Torino",
+      "ageMinMonths": 72,
+      "ageMaxMonths": 155,
+      "ageLabel": "6–12 anni",
+      "costLabel": "10 € l'attività + biglietto della mostra (6 € 6-12 anni)",
+      "costBand": "medium",
+      "booking": "Obbligatoria: biglietteria online Fondazione Torino Musei, ftm.prenotazioni@coopculture.it o 011 19560449",
+      "url": "https://www.coopculture.it/it/prodotti/volti-che-affiorano/",
+      "description": "Visita alla mostra «Marisa Merz. La danza delle ore» e attività creativa di gruppo ispirata al modo di lavorare dell'artista, fatto di gesti ripetuti e ascolto.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-10T15:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-10T15:30:00+01:00": "2027-01-10T16:30:00+01:00"
+      },
+      "startsAt": "2027-01-10T15:30:00+01:00"
+    },
+    {
+      "id": "un-nido-tra-le-mani-laboratorio-per-famiglie-con",
+      "organizationId": "org-gam-torino",
+      "illustration": "icona-museo.webp",
+      "title": "Un nido tra le mani – laboratorio per famiglie con bimbi 3-5 anni alla mostra di Marisa Merz",
+      "category": "Museo",
+      "municipality": "Torino",
+      "venue": "GAM – Galleria Civica d'Arte Moderna e Contemporanea · via Magenta 31, Torino",
+      "ageMinMonths": 36,
+      "ageMaxMonths": 71,
+      "ageLabel": "3–5 anni",
+      "costLabel": "10 € l'attività + biglietto della mostra per gli adulti",
+      "costBand": "medium",
+      "booking": "Obbligatoria: biglietteria online Fondazione Torino Musei, ftm.prenotazioni@coopculture.it o 011 19560449",
+      "url": "https://www.coopculture.it/it/prodotti/un-nido-tra-le-mani/",
+      "description": "Breve visita alla mostra di Marisa Merz e laboratorio in cui bambini e genitori costruiscono un piccolo rifugio con fili, carta, argilla ed elementi naturali.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-24T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-24T10:30:00+01:00": "2027-01-24T12:00:00+01:00"
+      },
+      "startsAt": "2027-01-24T10:30:00+01:00"
+    },
+    {
+      "id": "la-fame-di-arlecchino-le-figure-dell-inverno",
+      "organizationId": "org-la-bottega-teatrale",
+      "illustration": "icona-teatro.webp",
+      "title": "La Fame di Arlecchino – Le figure dell'inverno",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Teatro Educatorio della Provvidenza · corso Govone 16, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Adatto a tutti",
+      "costLabel": "8 € adulti, 6 € bambini e ragazzi, gratis sotto i 3 anni",
+      "costBand": "low",
+      "booking": "Telefono 347 7627706 (Giuseppe) o 346 3524547 (Salvo), oppure e-mail",
+      "url": "https://www.labottegateatrale.it/calendario-spettacoli-le-figure-dellinverno-2026-2027.html",
+      "description": "Spettacolo interattivo di Kirby Teatro con la maschera di Arlecchino, nella rassegna domenicale di teatro di figura per famiglie.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-02-28T17:00:00+01:00"
+      ],
+      "startsAt": "2027-02-28T17:00:00+01:00"
+    },
+    {
+      "id": "la-scatola-dei-sogni-attivita-per-famiglie-al-ca",
+      "organizationId": "org-5",
+      "illustration": "icona-museo.webp",
+      "title": "La scatola dei sogni – attività per famiglie al Castello di Rivoli",
+      "category": "Museo",
+      "municipality": "Rivoli",
+      "venue": "Castello di Rivoli · piazza Mafalda di Savoia, Rivoli (TO)",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Info e prenotazioni: prenotazioni@castellodirivoli.org, 011 9565213 (la pagina non dice se è obbligatoria)",
+      "url": "https://www.castellodirivoli.org/articolo/speciale-villaggio-di-babbo-natale-rivoli-2026/",
+      "description": "Percorso e laboratorio per famiglie nel «Castello incantato», ispirato all'opera Dream.lab di Rivane Neuenschwander, in occasione del Villaggio di Babbo Natale di Rivoli. Si partecipa nelle fasce orarie indicate.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2026-12-21T15:00:00+01:00",
+        "2026-12-22T15:00:00+01:00",
+        "2026-12-23T15:00:00+01:00",
+        "2026-12-27T10:00:00+01:00",
+        "2026-12-27T15:00:00+01:00",
+        "2026-12-28T15:00:00+01:00",
+        "2026-12-29T15:00:00+01:00",
+        "2026-12-30T15:00:00+01:00",
+        "2027-01-04T15:00:00+01:00",
+        "2027-01-05T15:00:00+01:00",
+        "2027-01-06T10:00:00+01:00",
+        "2027-01-06T15:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-21T15:00:00+01:00": "2026-12-21T18:30:00+01:00",
+        "2026-12-22T15:00:00+01:00": "2026-12-22T18:30:00+01:00",
+        "2026-12-23T15:00:00+01:00": "2026-12-23T18:30:00+01:00",
+        "2026-12-27T10:00:00+01:00": "2026-12-27T13:00:00+01:00",
+        "2026-12-27T15:00:00+01:00": "2026-12-27T18:30:00+01:00",
+        "2026-12-28T15:00:00+01:00": "2026-12-28T18:30:00+01:00",
+        "2026-12-29T15:00:00+01:00": "2026-12-29T18:30:00+01:00",
+        "2026-12-30T15:00:00+01:00": "2026-12-30T18:30:00+01:00",
+        "2027-01-04T15:00:00+01:00": "2027-01-04T18:30:00+01:00",
+        "2027-01-05T15:00:00+01:00": "2027-01-05T18:30:00+01:00",
+        "2027-01-06T10:00:00+01:00": "2027-01-06T13:00:00+01:00",
+        "2027-01-06T15:00:00+01:00": "2027-01-06T18:30:00+01:00"
+      },
+      "startsAt": "2026-12-21T15:00:00+01:00"
+    },
+    {
+      "id": "laboratori-invernali-in-famiglia-graffiti-e-pitt",
+      "organizationId": "org-museo-laboratorio-della-preistoria-di-va",
+      "illustration": "icona-museo.webp",
+      "title": "Laboratori invernali in famiglia: Graffiti e pitture parietali",
+      "category": "Museo",
+      "municipality": "Vaie",
+      "venue": "Museo Laboratorio della Preistoria · via San Pancrazio 4, Vaie (TO)",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Famiglie",
+      "costLabel": "6 € a partecipante",
+      "costBand": "low",
+      "booking": "Non indicata",
+      "url": "https://www.museopreistoriavaie.it/laboratori-invernali-2026-2027/",
+      "description": "Domenica per famiglie al museo della preistoria: visita al museo e alla collezione tattile, poi un laboratorio sulle pitture rupestri fatto con tecniche preistoriche.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2026-12-27T10:00:00+01:00",
+        "2026-12-27T15:00:00+01:00"
+      ],
+      "startsAt": "2026-12-27T10:00:00+01:00"
+    },
+    {
+      "id": "laboratori-invernali-in-famiglia-monili",
+      "organizationId": "org-museo-laboratorio-della-preistoria-di-va",
+      "illustration": "icona-museo.webp",
+      "title": "Laboratori invernali in famiglia: Monili",
+      "category": "Museo",
+      "municipality": "Vaie",
+      "venue": "Museo Laboratorio della Preistoria · via San Pancrazio 4, Vaie (TO)",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Famiglie",
+      "costLabel": "6 € a partecipante",
+      "costBand": "low",
+      "booking": "Non indicata",
+      "url": "https://www.museopreistoriavaie.it/laboratori-invernali-2026-2027/",
+      "description": "Visita al museo con oggetti da toccare e laboratorio per famiglie dedicato ai gioielli e ornamenti della preistoria.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-31T10:00:00+01:00",
+        "2027-01-31T15:00:00+01:00"
+      ],
+      "startsAt": "2027-01-31T10:00:00+01:00"
+    },
+    {
+      "id": "epifania-in-pinacoteca-fantastici-personaggi-0-3",
+      "organizationId": "org-6",
+      "illustration": "illustrazione-piccole-domeniche-sulle-tracce-di.webp",
+      "title": "Epifania in Pinacoteca: Fantastici personaggi (0-3 anni)",
+      "category": "Museo",
+      "municipality": "Torino",
+      "venue": "Pinacoteca Agnelli · Lingotto, via Nizza 262/103, Torino",
+      "ageMinMonths": 0,
+      "ageMaxMonths": 47,
+      "ageLabel": "0–3 anni con adulti",
+      "costLabel": "5 € a bambino + biglietto ridotto per l'adulto accompagnatore",
+      "costBand": "low",
+      "booking": "Obbligatoria: modulo sul sito, con conferma (info educa@pinacoteca-agnelli.it)",
+      "url": "https://www.pinacoteca-agnelli.it/eventi/epifania-in-pinacoteca-3/",
+      "description": "Il giorno della Befana i più piccoli esplorano con gioco, racconto e attività sensoriali i personaggi fantastici dei quadri di Alberto Savinio.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-06T11:00:00+01:00"
+      ],
+      "startsAt": "2027-01-06T11:00:00+01:00"
+    },
+    {
+      "id": "epifania-in-pinacoteca-indimenticabile-family-la",
+      "organizationId": "org-6",
+      "illustration": "illustrazione-family-afternoons-all-opera.webp",
+      "title": "Epifania in Pinacoteca: Indimenticabile! (Family Lab dai 4 anni)",
+      "category": "Laboratorio",
+      "municipality": "Torino",
+      "venue": "Pinacoteca Agnelli · Lingotto, via Nizza 262/103, Torino",
+      "ageMinMonths": 48,
+      "ageMaxMonths": null,
+      "ageLabel": "dai 4 anni",
+      "costLabel": "5 € a bambino + biglietto ridotto per l'adulto accompagnatore",
+      "costBand": "low",
+      "booking": "Obbligatoria: modulo sul sito, con conferma (info educa@pinacoteca-agnelli.it)",
+      "url": "https://www.pinacoteca-agnelli.it/eventi/epifania-in-pinacoteca-3/",
+      "description": "Family Lab sul tema dei ricordi: visita interattiva tra Savinio, Canaletto e Bellotto e poi laboratorio in cui i bambini creano il loro souvenir.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-06T16:00:00+01:00"
+      ],
+      "startsAt": "2027-01-06T16:00:00+01:00"
+    },
+    {
+      "id": "piccoli-passi-in-publifoto",
+      "organizationId": "org-gallerie-italia-torino",
+      "illustration": "illustrazione-piccoli-passi-in-publifoto-edizione-di-natale.webp",
+      "title": "Piccoli passi in Publifoto",
+      "category": "Museo",
+      "municipality": "Torino",
+      "venue": "Gallerie d'Italia · piazza San Carlo 156, Torino",
+      "ageMinMonths": 12,
+      "ageMaxMonths": 47,
+      "ageLabel": "1–3 anni",
+      "costLabel": "5 € a persona, ingresso gratuito",
+      "costBand": "low",
+      "booking": "Obbligatoria entro le 16 del giorno prima: torino@gallerieditalia.com",
+      "url": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/iniziative/2027/01/piccoli-passi-in-publifoto/",
+      "description": "Una visita sensoriale tra le fotografie dell'Archivio Publifoto: i più piccoli toccano superfici, attraversano luci e percorsi insieme ai genitori.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-02T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-02T10:30:00+01:00": "2027-01-02T11:30:00+01:00"
+      },
+      "startsAt": "2027-01-02T10:30:00+01:00"
+    },
+    {
+      "id": "flash-alla-scoperta-del-mondo",
+      "organizationId": "org-gallerie-italia-torino",
+      "illustration": "icona-museo.webp",
+      "title": "Flash alla scoperta del mondo",
+      "category": "Museo",
+      "municipality": "Torino",
+      "venue": "Gallerie d'Italia · piazza San Carlo 156, Torino",
+      "ageMinMonths": 36,
+      "ageMaxMonths": 71,
+      "ageLabel": "3–5 anni",
+      "costLabel": "5 € a persona, ingresso gratuito",
+      "costBand": "low",
+      "booking": "Obbligatoria entro le 16 del giorno prima: torino@gallerieditalia.com",
+      "url": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/iniziative/2027/01/flash-alla-scoperta-del-mondo/",
+      "description": "Per l'Epifania le famiglie seguono le avventure di Flash, una piccola macchina fotografica in viaggio, raccontate con il kamishibai, il teatrino di carta giapponese. Alla fine ogni bambino porta a casa una calza con un ricordo.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-06T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-06T10:30:00+01:00": "2027-01-06T11:30:00+01:00"
+      },
+      "startsAt": "2027-01-06T10:30:00+01:00"
+    },
+    {
+      "id": "il-trenino-magico",
+      "organizationId": "org-gallerie-italia-torino",
+      "illustration": "icona-museo.webp",
+      "title": "Il trenino magico",
+      "category": "Museo",
+      "municipality": "Torino",
+      "venue": "Gallerie d'Italia · piazza San Carlo 156, Torino",
+      "ageMinMonths": 12,
+      "ageMaxMonths": 47,
+      "ageLabel": "1–3 anni",
+      "costLabel": "5 € a persona, ingresso gratuito",
+      "costBand": "low",
+      "booking": "Obbligatoria entro le 16 del giorno prima: torino@gallerieditalia.com",
+      "url": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/iniziative/2027/01/il-trenino-magico/",
+      "description": "Un viaggio in trenino immaginario tra le sale del piano Nobile, alla scoperta di suoni e meraviglie nascoste, per i più piccoli con i genitori.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-09T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-09T10:30:00+01:00": "2027-01-09T11:30:00+01:00"
+      },
+      "startsAt": "2027-01-09T10:30:00+01:00"
+    },
+    {
+      "id": "family-afternoons-corpi-di-tutti-i-tipi",
+      "organizationId": "org-6",
+      "illustration": "illustrazione-family-afternoons-all-opera.webp",
+      "title": "Family Afternoons. Corpi di tutti i tipi",
+      "category": "Museo",
+      "municipality": "Torino",
+      "venue": "Pinacoteca Agnelli · Lingotto, via Nizza 262/103, Torino",
+      "ageMinMonths": 48,
+      "ageMaxMonths": null,
+      "ageLabel": "dai 4 anni",
+      "costLabel": "5 € a bambino + biglietto ridotto per l'adulto accompagnatore",
+      "costBand": "low",
+      "booking": "Obbligatoria: scrivere a educa@pinacoteca-agnelli.it e attendere conferma",
+      "url": "https://www.pinacoteca-agnelli.it/eventi/family-afternoons-corpi-di-tutti-i-tipi/",
+      "description": "Family Afternoon: bambini dai 4 anni con i genitori esplorano le sale e poi fanno un'attività pratica. Tema: come gli artisti rappresentano i corpi, da Savinio a Picasso e Modigliani, anche con il movimento.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-31T16:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-31T16:00:00+01:00": "2027-01-31T17:30:00+01:00"
+      },
+      "startsAt": "2027-01-31T16:00:00+01:00"
+    },
+    {
+      "id": "con-i-nonni-al-museo-giocattolo-o-monumento",
+      "organizationId": "org-6",
+      "illustration": "illustrazione-con-i-nonni-al-museo.webp",
+      "title": "Con i nonni al museo. Giocattolo o monumento?",
+      "category": "Museo",
+      "municipality": "Torino",
+      "venue": "Pinacoteca Agnelli · Lingotto, via Nizza 262/103, Torino",
+      "ageMinMonths": 48,
+      "ageMaxMonths": null,
+      "ageLabel": "dai 4 anni, con i nonni",
+      "costLabel": "5 € a bambino + biglietto ridotto per l'adulto accompagnatore",
+      "costBand": "low",
+      "booking": "Obbligatoria: scrivere a educa@pinacoteca-agnelli.it e attendere conferma",
+      "url": "https://www.pinacoteca-agnelli.it/eventi/con-i-nonni-al-museo-indimenticabile-2/",
+      "description": "Con i nonni al museo: una mattinata d'arte per nonni e nipoti dai 4 anni. Si immaginano costruzioni fantastiche partendo dai 'giocattoli' dipinti da Savinio.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-16T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-16T10:30:00+01:00": "2027-01-16T12:00:00+01:00"
+      },
+      "startsAt": "2027-01-16T10:30:00+01:00"
+    },
+    {
+      "id": "hansel-e-gretel-e-la-strega-pasticciera",
+      "organizationId": "org-teatro-della-concordia",
+      "illustration": "icona-teatro.webp",
+      "title": "Hansel e Gretel (e la strega pasticciera)",
+      "category": "Teatro",
+      "municipality": "Venaria Reale",
+      "venue": "Teatro della Concordia · corso Puccini, Venaria Reale",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Biglietti su Vivaticket",
+      "url": "https://www.vivaticket.com/it/ticket/hansel-e-gretel/309786",
+      "description": "La fiaba dei fratelli Grimm raccontata da Fantateatro, con una strega pasticciera e pasticciona che combina equivoci e gag. Spettacolo di circa 50 minuti della rassegna domenicale per famiglie.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-02-21T16:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-02-21T16:00:00+01:00": "2027-02-21T16:50:00+01:00"
+      },
+      "startsAt": "2027-02-21T16:00:00+01:00"
+    },
+    {
+      "id": "mercorti-li-un-amore-senza-condizioni",
+      "organizationId": "fondazione-omi",
+      "illustration": "icona-lettura.webp",
+      "title": "Mercorti.Lì – «Un amore senza condizioni»",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Punto Lettura Corti.Lì · via delle Rosine 14, Torino",
+      "ageMinMonths": 0,
+      "ageMaxMonths": 83,
+      "ageLabel": "0–6 anni",
+      "costLabel": "Gratuito",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://www.operamunificaistruzione.it/evento/mercorti-li-un-amore-senza-condizioni-0-6/",
+      "description": "Pomeriggio di lettura per bambini da 0 a 6 anni con i loro grandi: un'educatrice legge «Ti voglio bene anche se…» di Debi Gliori, poi le famiglie leggono liberamente dagli scaffali.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-02-24T16:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-02-24T16:30:00+01:00": "2027-02-24T17:45:00+01:00"
+      },
+      "startsAt": "2027-02-24T16:30:00+01:00"
+    },
+    {
+      "id": "scambiarci-gli-auguri-di-natale",
+      "organizationId": "org-comune-collegno",
+      "illustration": "icona-festa.webp",
+      "title": "Scambiarci gli auguri di Natale",
+      "category": "Festa",
+      "municipality": "Collegno",
+      "venue": "Portineria di quartiere Villaggio Dora · piazza Europa Unita 1, Collegno",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Per tutti",
+      "costLabel": "Gratuito",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://www.comune.collegno.to.it/vivere-il-comune/eventi/scambiarci-gli-auguri-di-natale/",
+      "description": "Pomeriggio di festa di quartiere per gli auguri di Natale, con panettone per tutti. I bambini possono creare un addobbo natalizio da portare a casa.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-23T15:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-23T15:30:00+01:00": "2026-12-23T17:30:00+01:00"
+      },
+      "startsAt": "2026-12-23T15:30:00+01:00"
+    },
+    {
+      "id": "storie-che-incanto-laboratori-di-lettura-inclusi",
+      "organizationId": "org-centro-paideia",
+      "illustration": "icona-lettura.webp",
+      "title": "Storie, che incanto! – laboratori di lettura inclusiva",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Centro Paideia – biblioteca · via Moncalvo 1, Torino",
+      "ageMinMonths": 36,
+      "ageMaxMonths": 107,
+      "ageLabel": "3–8 anni",
+      "costLabel": "Gratuito",
+      "costBand": "free",
+      "booking": "Obbligatoria per ogni incontro, con il modulo sul sito",
+      "url": "https://centropaideia.org/un-mondo-di-storie-ti-aspetta/",
+      "description": "Laboratori di lettura inclusiva per bambini da 3 a 8 anni, il martedì pomeriggio: «Quante storie!» (19/1), «Lily Taschelunghe» con Benedetta Giaufret (2/2), lo story sack «Ciao lupo!» (16/2).",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-19T17:00:00+01:00",
+        "2027-02-02T17:00:00+01:00",
+        "2027-02-16T17:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-19T17:00:00+01:00": "2027-01-19T18:00:00+01:00",
+        "2027-02-02T17:00:00+01:00": "2027-02-02T18:00:00+01:00",
+        "2027-02-16T17:00:00+01:00": "2027-02-16T18:00:00+01:00"
+      },
+      "startsAt": "2027-01-19T17:00:00+01:00"
+    },
+    {
+      "id": "nico-il-postino-di-babbo-natale",
+      "organizationId": "org-uilt-sipari-torrazza",
+      "illustration": "icona-teatro.webp",
+      "title": "Nico, il postino di Babbo Natale",
+      "category": "Teatro",
+      "municipality": "Torrazza Piemonte",
+      "venue": "Salone Comunale · piazza del Municipio 2, Torrazza Piemonte",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Spettacolo natalizio per famiglie",
+      "costLabel": "Intero 10 €, ridotto 8 €",
+      "costBand": "low",
+      "booking": "WhatsApp o SMS 333 4249498 o 366 7261067",
+      "url": "https://www.uiltpiemonte.it/evento/nico-il-postino-di-babbo-natale/",
+      "description": "Il postino del Polo Nord rompe per errore la macchina dei regali poche ore prima di Natale: i bambini partecipano all'avventura per salvare la festa.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-21T17:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-21T17:00:00+01:00": "2026-12-21T19:00:00+01:00"
+      },
+      "startsAt": "2026-12-21T17:00:00+01:00"
+    },
+    {
+      "id": "laboratorio-di-natale-alla-ludoteca-amica",
+      "organizationId": "org-comune-volpiano",
+      "illustration": "icona-laboratorio.webp",
+      "title": "Laboratorio di Natale alla Ludoteca Amica",
+      "category": "Laboratorio",
+      "municipality": "Volpiano",
+      "venue": "Ludoteca Amica, Centro Famiglia · via Giorgio Basta 28, Volpiano",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Per i più piccoli",
+      "costLabel": "Gratuito",
+      "costBand": "free",
+      "booking": "Info: 337 1407113, 338 9408815",
+      "url": "https://www.comune.volpiano.to.it/it-it/vivere-il-comune/eventi/laboratorio-di-natale-per-bambini-alla-ludoteca-amica-134183-1-65f66ba07797b93ded37dadee93456ab",
+      "description": "Laboratorio natalizio per bambini nello spazio Ludoteca Amica del Centro Famiglia di Volpiano.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 21 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-21",
+      "scheduleType": "single",
+      "occurrences": [
+        "2026-12-22T10:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-22T10:00:00+01:00": "2026-12-22T11:30:00+01:00"
+      },
+      "startsAt": "2026-12-22T10:00:00+01:00"
     }
   ],
   "organizations": [
@@ -26587,6 +27797,58 @@
       "rightsStatus": "da_valutare",
       "acquisitionMethod": "manuale",
       "notes": "Aggiunta con il giro del giovedì 17 dicembre 2026."
+    },
+    {
+      "id": "org-uilt-sipari-torrazza",
+      "name": "L'Officina Culturale APS – Sipari su Torrazza (UILT Piemonte)",
+      "category": "Teatro",
+      "municipality": "Torrazza Piemonte",
+      "url": "https://www.uiltpiemonte.it/evento/nico-il-postino-di-babbo-natale/",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-21",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del lunedì 21 dicembre 2026."
+    },
+    {
+      "id": "org-comune-volpiano",
+      "name": "Comune di Volpiano – Centro Famiglia, Ludoteca Amica",
+      "category": "Comuni",
+      "municipality": "Volpiano",
+      "url": "https://www.comune.volpiano.to.it/it-it/vivere-il-comune/eventi/?c=551",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-21",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del lunedì 21 dicembre 2026."
+    },
+    {
+      "id": "org-le-serre",
+      "name": "Parco culturale Le Serre – pista di pattinaggio",
+      "category": "Comuni",
+      "municipality": "Grugliasco",
+      "url": "https://www.leserre.org/eventi/406/eventi-speciali-alla-pista-di-pattinaggio",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-21",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del lunedì 21 dicembre 2026."
+    },
+    {
+      "id": "org-comune-collegno",
+      "name": "Città di Collegno – Portineria di Quartiere Villaggio Dora",
+      "category": "Comuni",
+      "municipality": "Collegno",
+      "url": "https://www.comune.collegno.to.it/",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-21",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del lunedì 21 dicembre 2026."
     }
   ]
 }
