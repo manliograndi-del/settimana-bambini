@@ -23371,7 +23371,7 @@
     {
       "id": "nascondigli-sono-solo-storie-18-mesi-3-anni",
       "organizationId": "org-34",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-nascondigli-sono-solo-storie-18-mesi-3-anni.webp",
       "title": "Nascondigli – Sono solo storie (18 mesi-3 anni)",
       "category": "Lettura",
       "municipality": "Torino",
@@ -23403,7 +23403,7 @@
     {
       "id": "errori-sono-solo-storie-3-6-anni",
       "organizationId": "org-34",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-errori-sono-solo-storie-3-6-anni.webp",
       "title": "Errori – Sono solo storie (3-6 anni)",
       "category": "Lettura",
       "municipality": "Torino",
@@ -23435,7 +23435,7 @@
     {
       "id": "facce-sono-solo-storie-18-mesi-3-anni",
       "organizationId": "org-34",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-facce-sono-solo-storie-18-mesi-3-anni.webp",
       "title": "Facce – Sono solo storie (18 mesi-3 anni)",
       "category": "Lettura",
       "municipality": "Torino",
@@ -23467,7 +23467,7 @@
     {
       "id": "trasformazioni-sono-solo-storie-3-6-anni",
       "organizationId": "org-34",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-trasformazioni-sono-solo-storie-3-6-anni.webp",
       "title": "Trasformazioni – Sono solo storie (3-6 anni)",
       "category": "Lettura",
       "municipality": "Torino",
@@ -23499,7 +23499,7 @@
     {
       "id": "incontro-con-gli-avengers-alla-pista-di-pattinag",
       "organizationId": "org-le-serre",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-incontro-con-gli-avengers-alla-pista-di-pattinag.webp",
       "title": "Incontro con gli Avengers alla pista di pattinaggio",
       "category": "Festa",
       "municipality": "Grugliasco",
@@ -23531,7 +23531,7 @@
     {
       "id": "spettacolo-di-pattinaggio-artistico-alla-pista-d",
       "organizationId": "org-le-serre",
-      "illustration": "icona-sport.webp",
+      "illustration": "illustrazione-spettacolo-di-pattinaggio-artistico-alla-pista-d.webp",
       "title": "Spettacolo di pattinaggio artistico alla pista delle Serre",
       "category": "Sport",
       "municipality": "Grugliasco",
@@ -23560,7 +23560,7 @@
     {
       "id": "sfida-nell-arena-gonfiabile-alla-pista-delle-ser",
       "organizationId": "org-le-serre",
-      "illustration": "icona-gioco.webp",
+      "illustration": "illustrazione-sfida-nell-arena-gonfiabile-alla-pista-delle-ser.webp",
       "title": "Sfida nell'arena gonfiabile alla pista delle Serre",
       "category": "Gioco e parchi",
       "municipality": "Grugliasco",
@@ -23592,7 +23592,7 @@
     {
       "id": "stoffe-in-festa-attivita-per-famiglie",
       "organizationId": "org-palazzo-madama",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-stoffe-in-festa-attivita-per-famiglie.webp",
       "title": "Stoffe in festa – attività per famiglie",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -23621,7 +23621,7 @@
     {
       "id": "la-foresta-incantata-teatro-in-fasce",
       "organizationId": "org-teatro-in-fasce",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-la-foresta-incantata-teatro-in-fasce.webp",
       "title": "La foresta incantata – Teatro in Fasce",
       "category": "Teatro",
       "municipality": "Torino",
@@ -23653,7 +23653,7 @@
     {
       "id": "da-grande-saro-io-teatro-in-fasce",
       "organizationId": "org-teatro-in-fasce",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-da-grande-saro-io-teatro-in-fasce.webp",
       "title": "Da grande sarò io – Teatro in Fasce",
       "category": "Teatro",
       "municipality": "Torino",
@@ -23685,7 +23685,7 @@
     {
       "id": "il-gatto-con-gli-stivali-domenicamattinateatro",
       "organizationId": "assemblea-teatro",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-il-gatto-con-gli-stivali-domenicamattinateatro.webp",
       "title": "Il Gatto con gli stivali – Domenicamattinateatro",
       "category": "Teatro",
       "municipality": "Torino",
@@ -23714,7 +23714,7 @@
     {
       "id": "il-piccolo-principe-2-0-domenicamattinateatro",
       "organizationId": "assemblea-teatro",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-il-piccolo-principe-2-0-domenicamattinateatro.webp",
       "title": "Il Piccolo Principe 2.0 – Domenicamattinateatro",
       "category": "Teatro",
       "municipality": "Torino",
@@ -23743,7 +23743,7 @@
     {
       "id": "re-artu-e-i-cavalieri-della-tavola-rotonda-domen",
       "organizationId": "assemblea-teatro",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-re-artu-e-i-cavalieri-della-tavola-rotonda-domen.webp",
       "title": "Re Artù e i Cavalieri della Tavola Rotonda – Domenicamattinateatro",
       "category": "Teatro",
       "municipality": "Torino",
@@ -23772,7 +23772,7 @@
     {
       "id": "un-pianeta-da-salvare-show-scientifico-e-laborat",
       "organizationId": "org-area-x",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-un-pianeta-da-salvare-show-scientifico-e-laborat.webp",
       "title": "Un pianeta da salvare – show scientifico e laboratorio con Focus Junior",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -23806,7 +23806,7 @@
     {
       "id": "festa-dell-epifania-con-spettacolo-di-magia-e-ca",
       "organizationId": "org-proloco-alpignano",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-festa-dell-epifania-con-spettacolo-di-magia-e-ca.webp",
       "title": "Festa dell'Epifania con spettacolo di magia e calze per i bambini",
       "category": "Festa",
       "municipality": "Alpignano",
@@ -23835,7 +23835,7 @@
     {
       "id": "bandon-una-favola-di-hansel-e-gretel",
       "organizationId": "org-comune-di-chivasso",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-bandon-una-favola-di-hansel-e-gretel.webp",
       "title": "Bandon – Una favola di Hansel e Gretel",
       "category": "Teatro",
       "municipality": "Chivasso",
@@ -23867,7 +23867,7 @@
     {
       "id": "cinema-di-natale-film-d-animazione-con-merenda",
       "organizationId": "org-comune-pino-torinese",
-      "illustration": "icona-cinema.webp",
+      "illustration": "illustrazione-cinema-di-natale-film-d-animazione-con-merenda.webp",
       "title": "Cinema di Natale – film d'animazione con merenda",
       "category": "Cinema",
       "municipality": "Pino Torinese",
@@ -23903,7 +23903,7 @@
     {
       "id": "kids-in-the-kitchen-cucina-per-bambini-in-ingles",
       "organizationId": "org-eataly-lingotto",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-kids-in-the-kitchen-cucina-per-bambini-in-ingles.webp",
       "title": "Kids in the Kitchen – cucina per bambini in inglese",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -23935,7 +23935,7 @@
     {
       "id": "volti-che-affiorano-visita-e-laboratorio-per-fam",
       "organizationId": "org-gam-torino",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-volti-che-affiorano-visita-e-laboratorio-per-fam.webp",
       "title": "Volti che affiorano – visita e laboratorio per famiglie alla mostra di Marisa Merz",
       "category": "Museo",
       "municipality": "Torino",
@@ -23967,7 +23967,7 @@
     {
       "id": "un-nido-tra-le-mani-laboratorio-per-famiglie-con",
       "organizationId": "org-gam-torino",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-un-nido-tra-le-mani-laboratorio-per-famiglie-con.webp",
       "title": "Un nido tra le mani – laboratorio per famiglie con bimbi 3-5 anni alla mostra di Marisa Merz",
       "category": "Museo",
       "municipality": "Torino",
@@ -23999,7 +23999,7 @@
     {
       "id": "la-fame-di-arlecchino-le-figure-dell-inverno",
       "organizationId": "org-la-bottega-teatrale",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-la-fame-di-arlecchino-le-figure-dell-inverno.webp",
       "title": "La Fame di Arlecchino – Le figure dell'inverno",
       "category": "Teatro",
       "municipality": "Torino",
@@ -24028,7 +24028,7 @@
     {
       "id": "la-scatola-dei-sogni-attivita-per-famiglie-al-ca",
       "organizationId": "org-5",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-la-scatola-dei-sogni-attivita-per-famiglie-al-ca.webp",
       "title": "La scatola dei sogni – attività per famiglie al Castello di Rivoli",
       "category": "Museo",
       "municipality": "Rivoli",
@@ -24082,7 +24082,7 @@
     {
       "id": "laboratori-invernali-in-famiglia-graffiti-e-pitt",
       "organizationId": "org-museo-laboratorio-della-preistoria-di-va",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-laboratori-invernali-in-famiglia-graffiti-e-pitt.webp",
       "title": "Laboratori invernali in famiglia: Graffiti e pitture parietali",
       "category": "Museo",
       "municipality": "Vaie",
@@ -24112,7 +24112,7 @@
     {
       "id": "laboratori-invernali-in-famiglia-monili",
       "organizationId": "org-museo-laboratorio-della-preistoria-di-va",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-laboratori-invernali-in-famiglia-monili.webp",
       "title": "Laboratori invernali in famiglia: Monili",
       "category": "Museo",
       "municipality": "Vaie",
@@ -24232,7 +24232,7 @@
     {
       "id": "flash-alla-scoperta-del-mondo",
       "organizationId": "org-gallerie-italia-torino",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-flash-alla-scoperta-del-mondo.webp",
       "title": "Flash alla scoperta del mondo",
       "category": "Museo",
       "municipality": "Torino",
@@ -24264,7 +24264,7 @@
     {
       "id": "il-trenino-magico",
       "organizationId": "org-gallerie-italia-torino",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-il-trenino-magico.webp",
       "title": "Il trenino magico",
       "category": "Museo",
       "municipality": "Torino",
@@ -24360,7 +24360,7 @@
     {
       "id": "hansel-e-gretel-e-la-strega-pasticciera",
       "organizationId": "org-teatro-della-concordia",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-hansel-e-gretel-e-la-strega-pasticciera.webp",
       "title": "Hansel e Gretel (e la strega pasticciera)",
       "category": "Teatro",
       "municipality": "Venaria Reale",
@@ -24392,7 +24392,7 @@
     {
       "id": "mercorti-li-un-amore-senza-condizioni",
       "organizationId": "fondazione-omi",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-mercorti-li-un-amore-senza-condizioni.webp",
       "title": "Mercorti.Lì – «Un amore senza condizioni»",
       "category": "Lettura",
       "municipality": "Torino",
@@ -24424,7 +24424,7 @@
     {
       "id": "scambiarci-gli-auguri-di-natale",
       "organizationId": "org-comune-collegno",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-scambiarci-gli-auguri-di-natale.webp",
       "title": "Scambiarci gli auguri di Natale",
       "category": "Festa",
       "municipality": "Collegno",
@@ -24456,7 +24456,7 @@
     {
       "id": "storie-che-incanto-laboratori-di-lettura-inclusi",
       "organizationId": "org-centro-paideia",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-storie-che-incanto-laboratori-di-lettura-inclusi.webp",
       "title": "Storie, che incanto! – laboratori di lettura inclusiva",
       "category": "Lettura",
       "municipality": "Torino",
@@ -24492,7 +24492,7 @@
     {
       "id": "nico-il-postino-di-babbo-natale",
       "organizationId": "org-uilt-sipari-torrazza",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-nico-il-postino-di-babbo-natale.webp",
       "title": "Nico, il postino di Babbo Natale",
       "category": "Teatro",
       "municipality": "Torrazza Piemonte",
@@ -24524,7 +24524,7 @@
     {
       "id": "laboratorio-di-natale-alla-ludoteca-amica",
       "organizationId": "org-comune-volpiano",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-laboratorio-di-natale-alla-ludoteca-amica.webp",
       "title": "Laboratorio di Natale alla Ludoteca Amica",
       "category": "Laboratorio",
       "municipality": "Volpiano",
@@ -24556,7 +24556,7 @@
     {
       "id": "la-tela-di-carlotta-film-per-tutte-le-eta",
       "organizationId": "org-comune-di-chivasso",
-      "illustration": "icona-cinema.webp",
+      "illustration": "illustrazione-la-tela-di-carlotta-film-per-tutte-le-eta.webp",
       "title": "La tela di Carlotta – film per tutte le età",
       "category": "Cinema",
       "municipality": "Chivasso",
