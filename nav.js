@@ -74,12 +74,14 @@ const CAT = {
   'Danza, equitazione, pattinaggio, squadra':'danza','Nuoto':'nuoto','Abbigliamento e usato':'vestiti','Giocattoli e librerie':'giocattoli','Feste di compleanno':'feste'};
 const GLOSS = ['var(--c1)','var(--c2)','var(--c3)','var(--c4)','var(--c5)','var(--c6)','var(--c7)','var(--c8)','var(--c9)'];
 const AIUTI_IC = {scuola:'a-scuola',salute:'a-salute',disabilita:'a-disabilita',bonus:'a-bonus',famiglia:'a-famiglia',ragazzi:'a-ragazzi',quotidiani:'a-quotidiani'};
-// giorni mostrati: questa settimana (state.wk=0) o le seguenti, con la freccia accanto ai giorni
+// giorni mostrati: questa settimana (state.wk=0) o la seguente (state.wk=1), con la freccia accanto ai giorni.
+// Più in là no (Manlio 22/12: le settimane lontane sono quasi vuote); quegli eventi compaiono da soli quando si avvicinano.
 const dayRow = id => {const d=new Date(id+'T12:00:00Z');return [d.toLocaleDateString('it-IT',{weekday:'short',timeZone:'UTC'}).replace('.','').toUpperCase(),String(d.getUTCDate()),id];};
 const winDates = () => { if(!state.wk) return WEEK; const d=new Date(WEEK[0]+'T12:00:00Z'); d.setUTCDate(d.getUTCDate()+7*state.wk); return weekDates(d); };
 const days = () => winDates().map(dayRow);
 const LAST = NAV.later.reduce((m,e)=>e.occ.reduce((x,o)=>o.slice(0,10)>x?o.slice(0,10):x,m),'');
 const wkOf = id => Math.max(0,Math.floor((Date.parse(id+'T12:00:00Z')-Date.parse(WEEK[0]+'T12:00:00Z'))/6048e5));
+const WKMAX = LAST ? Math.min(1,wkOf(LAST)) : 0;
 // eventi della settimana mostrata, con le sole date di quei giorni
 const winEvents = () => { if(!state.wk) return NAV.events; const w=winDates();
   return NAV.later.map(e=>({...e,occ:e.occ.filter(o=>w.includes(o.slice(0,10)))})).filter(e=>e.occ.length); };
@@ -148,7 +150,7 @@ function daysHTML(){
     if(we(id)) g += b; else { if(g){ h += `<div class="wg">${g}</div>`; g=''; } h += b; } });
   if(g) h += `<div class="wg">${g}</div>`;
   const prev = state.wk ? `<button class="wkb" data-wk="-1" aria-label="Settimana prima">${SVG.back}</button>` : '';
-  const next = W[6][2] < LAST ? `<button class="wkb" data-wk="1" aria-label="Settimana dopo">${SVG.arrow}</button>` : '';
+  const next = state.wk < WKMAX ? `<button class="wkb" data-wk="1" aria-label="Settimana dopo">${SVG.arrow}</button>` : '';
   return `<div class="days ${state.day?'picked':''}">${prev}${h}${next}</div>`;
 }
 function filtersHTML(){
@@ -366,7 +368,7 @@ document.addEventListener('click',ev=>{
   const t = ev.target.closest('button'); if(!t) return;
     if(t.dataset.open) go(index[t.dataset.open]);
   else if(t.dataset.go) go(index[t.dataset.go]);
-  else if(t.dataset.wk){ state.wk=Math.max(0,state.wk+(+t.dataset.wk)); state.day=null; render(); saveState(); }
+  else if(t.dataset.wk){ state.wk=Math.min(WKMAX,Math.max(0,state.wk+(+t.dataset.wk))); state.day=null; render(); saveState(); }
   else if(t.dataset.share){ shareEv(t.dataset.share,t); }
   else if(t.dataset.cal){ const e=evFull(t.dataset.cal), w=t.closest('div[role=dialog]')?.querySelector('.when'); if(w) w.hidden=!w.hidden; else addToCal(e,evOcc(e)[0]); }
   else if(t.dataset.calo){ addToCal(evFull(t.dataset.calev),t.dataset.calo); }
@@ -386,9 +388,9 @@ document.addEventListener('click',ev=>{
   else if(t.dataset.voce){ const n=index['v-'+t.dataset.voce]; if(n) go(n); }
 });
 addEventListener('popstate',e=>{
-  const s = e.state||{}; document.querySelector('.sheet')?.remove(); evPushed = false;
-  if(index[s.id]===cur && (s.day||null)===state.day && (s.wk||0)===state.wk){ if(s.ev){ evPushed=true; showEvent(s.ev,false); } return; }
-  state.day=s.day||null; state.wk=s.wk||0; go(index[s.id]||root,false,true);
+  const s = e.state||{}, sw = Math.min(WKMAX,s.wk||0), sd = (s.wk||0)>WKMAX ? null : (s.day||null); document.querySelector('.sheet')?.remove(); evPushed = false;
+  if(index[s.id]===cur && sd===state.day && sw===state.wk){ if(s.ev){ evPushed=true; showEvent(s.ev,false); } return; }
+  state.day=sd; state.wk=sw; go(index[s.id]||root,false,true);
   if(s.ev){ evPushed=true; showEvent(s.ev,false); }
 });
 addEventListener('keydown',e=>{ if(e.key==='Escape') closeSheet(); });
@@ -428,11 +430,12 @@ function addToCal(e, o){
 
 const start = index[location.hash.slice(1)]; if(start) cur=start;
 // link diretto a un giorno: index.html#giorno-2026-11-28
-{ const m = location.hash.match(/^#giorno-(\d{4}-\d{2}-\d{2})$/); if(m){ cur = index.settimana; if(m[1]>=WEEK[0]&&m[1]<=LAST){ state.wk = wkOf(m[1]); state.day = m[1]; } } }
-// link diretto a un evento: index.html#evento-<id> apre la pagina Eventi della sua settimana con la scheda sopra
+{ const m = location.hash.match(/^#giorno-(\d{4}-\d{2}-\d{2})$/); if(m){ cur = index.settimana; if(m[1]>=WEEK[0]&&wkOf(m[1])<=WKMAX){ state.wk = wkOf(m[1]); state.day = m[1]; } } }
+// link diretto a un evento: index.html#evento-<id> apre la pagina Eventi della sua settimana con la scheda sopra;
+// se l'evento è più in là della settimana seguente, la scheda si apre sopra questa settimana (il link condiviso funziona sempre)
 const startEv = (location.hash.match(/^#evento-(.+)$/)||[])[1];
 let openEv = null;
-if(startEv){ const e = evFull(decodeURIComponent(startEv)); cur = index.settimana; if(e){ state.wk = wkOf(e.occ[0].slice(0,10)); openEv = e.id; } }
+if(startEv){ const e = evFull(decodeURIComponent(startEv)); cur = index.settimana; if(e){ const w = wkOf(e.occ[0].slice(0,10)); state.wk = w<=WKMAX ? w : 0; openEv = e.id; } }
 try{ history.replaceState({id:cur.id,day:state.day,wk:state.wk},'',openEv?'#settimana':(location.hash||location.pathname)); }catch(e){}
 render(false);
 if(openEv) showEvent(openEv);
