@@ -338,17 +338,50 @@ const evOcc = e => { const w=winDates(), o=e.occ.filter(o=>w.includes(o.slice(0,
 const evUrl = id => location.origin+location.pathname+'#evento-'+encodeURIComponent(id);
 const ICO = {
   share:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="currentColor"/><circle cx="6" cy="12" r="3" fill="currentColor"/><circle cx="18" cy="19" r="3" fill="currentColor"/><path d="M8.6 13.4l6.8 4M15.4 6.6l-6.8 4" stroke="currentColor" stroke-width="2.2"/></svg>',
-  cal:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'};
+  cal:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  q:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
+  d:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7.2 7-12.5A7 7 0 0 0 5 9.5C5 14.8 12 22 12 22z" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="12" cy="9.5" r="2.6" fill="currentColor"/></svg>',
+  e:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3.4" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M5 21c.6-4.4 3.3-7 7-7s6.4 2.6 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
+  p:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="7.5" cy="8.5" r="1.6" fill="currentColor"/></svg>'};
+// scheda evento: giorni raggruppati (stesso giorno = orari insieme), luogo senza comune ripetuto, prezzo con avvertenza a parte
+const linkOk = u => { try{ return ['https:','http:'].includes(new URL(u).protocol); }catch(e){ return false; } };
+function evGiorni(occ){
+  const by = {}; for(const o of occ){ const d=o.slice(0,10); (by[d]=by[d]||[]); if(o.length>10) by[d].push(o.slice(11,16)); }
+  return Object.entries(by).map(([d,h])=>({g:new Date(d+'T12:00').toLocaleDateString('it-IT',{weekday:'short',day:'numeric'}), h:h.join(' e ')}));
+}
+const evNomeLuogo = e => (e.venue||'').split('·')[0].trim() || e.com;
+const evIndirizzo = e => { let a=((e.venue||'').split('·')[1]||'').trim(); if(a && e.com && !norm(a).includes(norm(e.com))) a+=', '+e.com; return a||e.com||''; };
+function evPrezzo(e){
+  let c = (e.cost||'').trim(); if(!c) return ['Non indicato',''];
+  if(e.free && /^(gratuit|gratis|ingresso (libero|gratuito))/i.test(c) && c.length<20) return ['Gratis',''];
+  const m = c.match(/^(.*?)[.;]?\s*(Da verificare.*)$/i); let a=c, b='';
+  if(m && m[1]){ a=m[1]; b=m[2].replace(/\.?$/,'.'); }
+  a = a.replace(/^Prezzo non indicato/i,'Non indicato');
+  return [a,b];
+}
+function evPrenota(b){ // un indirizzo web diventa un link corto «Prenota online»
+  const m = b.match(/https?:\/\/[^\s)]+/); if(!m || !linkOk(m[0])) return esc(b);
+  const t = b.replace(m[0],'').replace(/[\s:·,]+$/,'').trim();
+  return `${esc(t)} <a href="${esc(m[0])}" target="_blank" rel="noopener noreferrer">Prenota online ↗</a>`;
+}
 function showEvent(id, push=true){
   const e = evFull(id); if(!e) return; const pl = e.place!=null ? NAV.places[e.place] : null;
   const occ = evOcc(e);
   if(push){ try{ history.pushState({...(history.state||{}),ev:id},'','#evento-'+encodeURIComponent(id)); evPushed=true; }catch(err){} }
-  sheet(`${evArt(e,'hero')}<h3>${esc(e.t)}</h3>
-    <p><strong>${occ.map(dayLabel).join(' · ')}</strong></p>
+  const gs = evGiorni(occ), wide = gs.length>2 ? ' wide' : '', pz = evPrezzo(e);
+  sheet(`${evArt(e,'hero')}<h3>${esc(e.t)}</h3>${e.d?`<p class="desc">${esc(e.d)}</p>`:''}
+    <div class="rb">
+      <div class="q${wide}"><b>${ICO.q}Quando</b><span>${gs.map(g=>esc(g.g+(g.h?' · '+g.h:''))).join('<br>')}</span></div>
+      <div class="d${wide}"><b>${ICO.d}Dove</b><span>${esc(evNomeLuogo(e))}</span><small>${esc(evIndirizzo(e))} · <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(evNomeLuogo(e)+', '+evIndirizzo(e))}" target="_blank" rel="noopener noreferrer">Mappa ↗</a></small></div>
+      <div class="e"><b>${ICO.e}Età</b><span>${esc(/non indicat/i.test(e.age||'')||!e.age?'Non indicata':e.age)}</span></div>
+      <div class="p"><b>${ICO.p}Prezzo</b><span>${esc(pz[0])}</span>${pz[1]?`<em class="avv">${esc(pz[1])}</em>`:''}</div>
+    </div>
+    ${e.booking&&!/^non indicat/i.test(e.booking)?`<div class="bk"><b>Prenotazione:</b> ${evPrenota(e.booking)}</div>`:''}
     <div class="acts"><button class="act" data-share="${esc(e.id)}">${ICO.share}<span>Condividi</span></button><button class="act" data-cal="${esc(e.id)}">${ICO.cal}<span>Aggiungi al calendario</span></button></div>
-    ${occ.length>1?`<div class="when" hidden>${occ.map(o=>`<button data-calo="${esc(o)}" data-calev="${esc(e.id)}" aria-current="${!!state.day&&o.startsWith(state.day)}">${esc(dayLabel(o))}</button>`).join('')}</div>`:''}<p>${esc(e.venue)} · ${esc(e.com)}</p><p>${esc(e.d)}</p>
-    <p><strong>${esc(e.age)} · ${esc(e.cost)}</strong></p>${e.booking?`<p>${esc(e.booking)}</p>`:''}<p>${link(e.url,'Sito di chi lo organizza')}</p><p class="src">${esc(e.org)}${e.checked?` · informazioni controllate il ${esc(e.checked.split('-').reverse().join('/'))}`:''}. Variazioni da controllare alla fonte.</p>
-    ${pl?`<button class="go" data-pl="${pl.id}">Scopri questo posto: ${esc(pl.n)} →</button>`:''}`);
+    ${occ.length>1?`<div class="when" hidden>${occ.map(o=>`<button data-calo="${esc(o)}" data-calev="${esc(e.id)}" aria-current="${!!state.day&&o.startsWith(state.day)}">${esc(dayLabel(o))}</button>`).join('')}</div>`:''}
+    ${linkOk(e.url)?`<a class="orgb" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Sito di chi lo organizza ↗</a>`:''}
+    ${pl?`<button class="go" data-pl="${pl.id}">Scopri questo posto: ${esc(pl.n)} →</button>`:''}
+    <p class="src">${esc(e.org)}${e.checked?` · controllato il ${esc(e.checked.split('-').reverse().join('/'))}`:''}</p>`);
 }
 const mapHTML = p => `<div class="pmap"><img src="img/mappe/${p.id}.webp" alt="Mappa: ${esc(p.n)}" loading="lazy"><i class="dot"></i><img class="mico" src="ico/giochi-parco.webp" alt=""><small>© OpenStreetMap</small></div><a class="howto" href="https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}" target="_blank" rel="noopener noreferrer">Come arrivare</a>`;
 function showPlace(id){
