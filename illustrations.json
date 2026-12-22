@@ -11591,5 +11591,140 @@
       "quality": 88,
       "note": "Ritaglio 672x504; controllo visivo delle tessere."
     }
+  },
+  {
+    "eventId": "circo-wow-romina-orfei-pellerina",
+    "title": "Circo WOW di Romina Orfei",
+    "source": "https://www.circuswow.it/speciale-torino",
+    "description": "«WOW – Un’emozione spettacolare», il circo di Natale presentato da Romina Orfei: acrobazie aeree, equilibrismo, giocoleria, illusionismo e comicità sotto il tendone.",
+    "asset": "illustrazione-circo-wow-romina-orfei-pellerina.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-563.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 663"
+  },
+  {
+    "eventId": "winter-magic-laboratorio-effetti-speciali",
+    "title": "Winter Magic – laboratorio di effetti speciali",
+    "source": "https://www.museocinema.it/it/attivita/winter-magic-laboratorio-effetti-speciali",
+    "description": "Laboratorio di effetti speciali a tema invernale al Museo del Cinema, per bambini con un adulto. Dura un’ora e mezza.",
+    "asset": "illustrazione-winter-magic-laboratorio-effetti-speciali.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-563.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 664"
+  },
+  {
+    "eventId": "castello-svelato-castello-di-adelaide",
+    "title": "Castello svelato – avventura per bambini e famiglie",
+    "source": "https://visitasusa.it/it-it/vivi/appuntamenti/castello-svelato-un-avventura-per-bambini-e-famiglie-al-castello-di-adelaide-134217-1-12a1cc594ba3429e809b83038efd3b48",
+    "description": "Visita-avventura per famiglie al Castello di Adelaide, con l’Associazione Revejo e il Bosco delle Meraviglie. Dura circa un’ora e mezza; prenotazione obbligatoria, 35 posti per turno.",
+    "asset": "illustrazione-castello-svelato-castello-di-adelaide.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-563.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 665"
+  },
+  {
+    "eventId": "la-gabbianella-e-il-gatto-bardonecchia",
+    "title": "La gabbianella e il gatto che le insegnò a volare",
+    "source": "https://bardonecchia.it/eventi/la-gabbianella-e-il-gatto/",
+    "description": "Assemblea Teatro porta a Bardonecchia la storia della gabbianella Fortunata e del gatto Zorba che le insegna a volare, dal romanzo di Luis Sepúlveda.",
+    "asset": "illustrazione-la-gabbianella-e-il-gatto-bardonecchia.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-563.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 666"
+  },
+  {
+    "eventId": "il-valzer-dei-fiori-stupinigi",
+    "title": "Il valzer dei fiori",
+    "source": "https://www.ordinemauriziano.it/palazzina-stupinigi/eventi/il-valzer-dei-fiori/",
+    "description": "Pomeriggio dell’Epifania per famiglie alla Palazzina di Caccia di Stupinigi, a cura dei Servizi Educativi dell’Ordine Mauriziano.",
+    "asset": "illustrazione-il-valzer-dei-fiori-stupinigi.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 667"
+  },
+  {
+    "eventId": "paesaggi-immaginari-gam-6-gennaio",
+    "title": "Paesaggi immaginari",
+    "source": "https://www.gamtorino.it/it/evento/paesaggi-immaginari-gennaio27/",
+    "description": "Attività per adulti e bambini alla GAM, tra le opere della collezione e il laboratorio.",
+    "asset": "illustrazione-paesaggi-immaginari-gam-6-gennaio.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 668"
+  },
+  {
+    "eventId": "vola-vola-la-befana-museo-cinema",
+    "title": "Vola vola la Befana!",
+    "source": "https://www.museocinema.it/it/attivita/vola-vola-la-befana",
+    "description": "Laboratorio dell’Epifania al Museo del Cinema, per bambini con un adulto. Dura un’ora e mezza.",
+    "asset": "illustrazione-vola-vola-la-befana-museo-cinema.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 669"
+  },
+  {
+    "eventId": "caccia-al-tesoro-della-befana-almese",
+    "title": "Caccia al tesoro della Befana al forno comunale",
+    "source": "https://comune.almese.to.it/novita/natale-ad-almese-2026",
+    "description": "Caccia al tesoro della Befana per i bambini al forno comunale, con merenda (il forno si accende dalle 10). All’aperto: si annulla con il maltempo.",
+    "asset": "illustrazione-caccia-al-tesoro-della-befana-almese.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 670"
+  },
+  {
+    "eventId": "i-brutti-anatroccoli-cirie",
+    "title": "I brutti anatroccoli",
+    "source": "https://comune.cirie.to.it/it/news/cirieauditorium-presentata-la-stagione-teatrale-2026-2027-otto-spettacoli-e-una-ricca-proposta-per-bambini-e-famiglie",
+    "description": "Spettacolo per famiglie della Compagnia Teatrale Stilema, nella rassegna Scenainfanzia al Teatro Magnetti.",
+    "asset": "illustrazione-i-brutti-anatroccoli-cirie.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-556.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 671"
+  },
+  {
+    "eventId": "a-caccia-di-storie-camera-gallerie",
+    "title": "A caccia di storie: da vicino e da lontano",
+    "source": "https://camera.to/didattica/i-pomeriggi-della-fotografia/",
+    "description": "Pomeriggio della fotografia per bambini: si parte da CAMERA e si finisce alle Gallerie d’Italia.",
+    "asset": "illustrazione-a-caccia-di-storie-camera-gallerie.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-556.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 672"
+  },
+  {
+    "eventId": "sciopero-il-lupo-smise-di-lavorare-cirie",
+    "title": "Sciopero! Ovvero quella volta che il lupo smise di lavorare",
+    "source": "https://comune.cirie.to.it/it/news/cirieauditorium-presentata-la-stagione-teatrale-2026-2027-otto-spettacoli-e-una-ricca-proposta-per-bambini-e-famiglie",
+    "description": "Spettacolo per famiglie di Schedìa Teatro, nella rassegna Scenainfanzia al Teatro Magnetti.",
+    "asset": "illustrazione-sciopero-il-lupo-smise-di-lavorare-cirie.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-556.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 673"
+  },
+  {
+    "eventId": "piume-code-e-pellicce-sotto-la-neve",
+    "title": "Piume, code e pellicce sotto la neve",
+    "source": "https://bct.comune.torino.it/eventi-attivita/piume-code-e-pellicce-sotto-la-neve",
+    "description": "Appuntamento per bambini alla biblioteca Cognasso, con le volontarie e i volontari del Servizio Civile.",
+    "asset": "illustrazione-piume-code-e-pellicce-sotto-la-neve.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-556.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 674"
+  },
+  {
+    "eventId": "bergamotto-show-piossasco",
+    "title": "Bergamotto Show",
+    "source": "https://teatroilmulino.it/bergamotto-show-31-gennaio/",
+    "description": "Spettacolo della compagnia Bergamotto & Co. per le famiglie, nella rassegna «Famiglie a Teatro».",
+    "asset": "illustrazione-bergamotto-show-piossasco.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 675"
+  },
+  {
+    "eventId": "winter-lego-school-a-te-la-scelta",
+    "title": "Winter LEGO School – «A te la scelta»",
+    "source": "https://www.bibliotecarchimede.it/winter-lego-school-a-te-la-scelta/",
+    "description": "Laboratorio di robotica e coding con LEGO Education alla Biblioteca Archimede. Senza prenotazione, fino a esaurimento posti.",
+    "asset": "illustrazione-winter-lego-school-a-te-la-scelta.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 676"
+  },
+  {
+    "eventId": "winter-lego-school-makey-makey-christmas",
+    "title": "Winter LEGO School – «Makey Makey Christmas»",
+    "source": "https://www.bibliotecarchimede.it/winter-lego-school-makey-makey-christmas/",
+    "description": "Laboratorio natalizio di coding con Makey Makey alla Biblioteca Archimede. Senza prenotazione, fino a esaurimento posti.",
+    "asset": "illustrazione-winter-lego-school-makey-makey-christmas.png",
+    "generatedOn": "2026-12-22",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 677"
   }
 ]

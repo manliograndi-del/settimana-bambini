@@ -24596,7 +24596,7 @@
     {
       "id": "circo-wow-romina-orfei-pellerina",
       "organizationId": "org-circus-wow",
-      "illustration": "icona-circo.webp",
+      "illustration": "illustrazione-circo-wow-romina-orfei-pellerina.webp",
       "title": "Circo WOW di Romina Orfei",
       "category": "Circo",
       "municipality": "Torino",
@@ -24659,7 +24659,7 @@
     {
       "id": "winter-magic-laboratorio-effetti-speciali",
       "organizationId": "org-2",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-winter-magic-laboratorio-effetti-speciali.webp",
       "title": "Winter Magic – laboratorio di effetti speciali",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -24693,7 +24693,7 @@
     {
       "id": "castello-svelato-castello-di-adelaide",
       "organizationId": "org-revejo-castello-adelaide",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-castello-svelato-castello-di-adelaide.webp",
       "title": "Castello svelato – avventura per bambini e famiglie",
       "category": "Museo",
       "municipality": "Susa",
@@ -24731,7 +24731,7 @@
     {
       "id": "la-gabbianella-e-il-gatto-bardonecchia",
       "organizationId": "org-bardonecchia-scena-1312",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-la-gabbianella-e-il-gatto-bardonecchia.webp",
       "title": "La gabbianella e il gatto che le insegnò a volare",
       "category": "Teatro",
       "municipality": "Bardonecchia",
@@ -24760,7 +24760,7 @@
     {
       "id": "il-valzer-dei-fiori-stupinigi",
       "organizationId": "org-fondazione-ordine-mauriziano-palazzina-d",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-il-valzer-dei-fiori-stupinigi.webp",
       "title": "Il valzer dei fiori",
       "category": "Museo",
       "municipality": "Nichelino",
@@ -24792,7 +24792,7 @@
     {
       "id": "paesaggi-immaginari-gam-6-gennaio",
       "organizationId": "org-gam-torino",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-paesaggi-immaginari-gam-6-gennaio.webp",
       "title": "Paesaggi immaginari",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -24821,7 +24821,7 @@
     {
       "id": "vola-vola-la-befana-museo-cinema",
       "organizationId": "org-2",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-vola-vola-la-befana-museo-cinema.webp",
       "title": "Vola vola la Befana!",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -24855,7 +24855,7 @@
     {
       "id": "caccia-al-tesoro-della-befana-almese",
       "organizationId": "org-comune-almese",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-caccia-al-tesoro-della-befana-almese.webp",
       "title": "Caccia al tesoro della Befana al forno comunale",
       "category": "Festa",
       "municipality": "Almese",
@@ -24884,7 +24884,7 @@
     {
       "id": "i-brutti-anatroccoli-cirie",
       "organizationId": "org-piemonte-dal-vivo-cirie",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-i-brutti-anatroccoli-cirie.webp",
       "title": "I brutti anatroccoli",
       "category": "Teatro",
       "municipality": "Ciriè",
@@ -24913,7 +24913,7 @@
     {
       "id": "a-caccia-di-storie-camera-gallerie",
       "organizationId": "org-camera",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-a-caccia-di-storie-camera-gallerie.webp",
       "title": "A caccia di storie: da vicino e da lontano",
       "category": "Museo",
       "municipality": "Torino",
@@ -24945,7 +24945,7 @@
     {
       "id": "sciopero-il-lupo-smise-di-lavorare-cirie",
       "organizationId": "org-piemonte-dal-vivo-cirie",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-sciopero-il-lupo-smise-di-lavorare-cirie.webp",
       "title": "Sciopero! Ovvero quella volta che il lupo smise di lavorare",
       "category": "Teatro",
       "municipality": "Ciriè",
@@ -24974,7 +24974,7 @@
     {
       "id": "piume-code-e-pellicce-sotto-la-neve",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-piume-code-e-pellicce-sotto-la-neve.webp",
       "title": "Piume, code e pellicce sotto la neve",
       "category": "Lettura",
       "municipality": "Torino",
@@ -25006,7 +25006,7 @@
     {
       "id": "bergamotto-show-piossasco",
       "organizationId": "org-teatro-il-mulino-piossasco",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-bergamotto-show-piossasco.webp",
       "title": "Bergamotto Show",
       "category": "Teatro",
       "municipality": "Piossasco",
@@ -25035,7 +25035,7 @@
     {
       "id": "winter-lego-school-a-te-la-scelta",
       "organizationId": "org-biblioteca-archimede",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-winter-lego-school-a-te-la-scelta.webp",
       "title": "Winter LEGO School – «A te la scelta»",
       "category": "Laboratorio",
       "municipality": "Settimo Torinese",
@@ -25067,7 +25067,7 @@
     {
       "id": "winter-lego-school-makey-makey-christmas",
       "organizationId": "org-biblioteca-archimede",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-winter-lego-school-makey-makey-christmas.webp",
       "title": "Winter LEGO School – «Makey Makey Christmas»",
       "category": "Laboratorio",
       "municipality": "Settimo Torinese",
