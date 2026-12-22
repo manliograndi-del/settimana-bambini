@@ -210,10 +210,10 @@ function showPin(i){
 }
 const note = () => `<p class="note">Torino e dintorni. Date, orari e prezzi degli eventi sono controllati sui siti di chi li organizza: le fonti sono nelle schede. Orari e aperture dei posti possono cambiare, controllate sul loro sito prima di andare. Loghi dei rispettivi proprietari. <a href="calendario.html">Calendario della settimana con l’orologio delle età</a></p>`;
 function evCard(e){
-  return `<button class="card" data-ev="${e.id}"><span class="pic">${e.img?`${evArt(e,'ph')}`:''}<span class="age">${esc(shortAge(e))}</span>${e.free?'<span class="age free">gratis</span>':''}</span>
+  return `<button class="card" data-ev="${e.id}"><span class="pic">${e.img?`${evArt(e,'ph')}`:''}${shortAge(e)?`<span class="age">${esc(shortAge(e))}</span>`:''}${e.free?'<span class="age free">gratis</span>':''}</span>
     <span class="t">${esc(e.t)}</span><span class="m">${esc(dayLabel(state.day?e.occ.find(o=>o.startsWith(state.day)):e.occ[0]))} · ${esc(e.com)}</span><span class="play">${SVG.play} Scopri</span></button>`;
 }
-function shortAge(e){ if(e.a0==null&&e.a1==null) return 'tutti'; const a=e.a0!=null?Math.floor(e.a0/12):0, b=e.a1!=null?Math.ceil(e.a1/12):null; return b!=null?`${a}–${b}`:`${a}+`; }
+function shortAge(e){ if(e.a0==null&&e.a1==null) return /tutt|tout/i.test(e.age||'')?'tutti':''; const a=e.a0!=null?Math.floor(e.a0/12):0, b=e.a1!=null?Math.ceil(e.a1/12):null; return b!=null?`${a}–${b}`:`${a}+`; }
 function homeHTML(){
   const soon = NAV.events.slice().sort((a,b)=>a.occ[0]<b.occ[0]?-1:1);
   const pick = soon.find(e=>e.img&&!Number.isInteger(e.cell)) || soon[0];
