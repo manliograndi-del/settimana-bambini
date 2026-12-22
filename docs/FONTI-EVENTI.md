@@ -298,6 +298,22 @@ Ricerca fatta apposta per trovare organizzatori **che non avevamo** (Natale e al
 
 Anche nuovo, da un organizzatore che c'era già: «Metamorfosi» al Teatro Astra (TPE), 8 date dal 28/11 al 20/12. Buona pista per scoprire: **MenteLocale Torino** (mentelocale.it/torino/natale e /bambini), solo per scoprire.
 
+### Organizzatori nuovi del 22/12/2026 (segnalati dal progetto Torino)
+
+Un controllo fatto da un altro progetto di Manlio ha trovato 14 eventi che ci mancavano. Il verificatore li ha riaperti sulle pagine degli organizzatori: 15 schede pubblicate (Winter LEGO School divisa in due) più 4 date in più di visite Somewhere già sul sito.
+
+| Fonte | Sito | Come la leggiamo | Note per chi cerca |
+|---|---|---|---|
+| Teatro Il Mulino (Piossasco) | [teatroilmulino.it](https://teatroilmulino.it/) | attiva | Rassegna «Famiglie a Teatro», domenica 16:00. Pubblicato «Bergamotto Show» 31/1; poi 7/2, 14/2, 21/2. Prezzi su /abbonamenti-stagione-teatrale. |
+| Piemonte dal Vivo – Teatro Magnetti (Ciriè) | [cartellone Ciriè](https://piemontedalvivo.it/cartellone/?&season=Ciri%C3%A8&type=stagione) | attiva | Rassegna Scenainfanzia, sabato 21:00. Pubblicati 9/1 e 23/1; poi 13/2, 6/3, 20/3. Il prezzo (6 €) è solo nei comunicati. |
+| Città di Bardonecchia – Scena 1312 | [bardonecchia.it/eventi](https://bardonecchia.it/eventi/) | attiva | Pubblicato «La gabbianella e il gatto» 2/1. Stagione fino a maggio, non tutta per bambini. |
+| Visita Susa – appuntamenti | [visitasusa.it](https://visitasusa.it/it-it/vivi/appuntamenti) | attiva | Pubblicato «Castello svelato» 27/12 (Associazione Revejo). Si legge con Exa. |
+| Comune di Almese | [comune.almese.to.it](https://comune.almese.to.it/novita) | attiva | Pubblicata la Caccia al tesoro della Befana 6/1. |
+| Circus WOW – Romina Orfei | [circuswow.it](https://www.circuswow.it/speciale-torino) | attiva | Circo di Natale alla Pellerina, 22/12-10/1. Il sito non scrive il luogo (lo dicono i giornali). |
+| Centro commerciale To Dream | [todream.it](https://www.todream.it/) | tranquilla | Animazione della Befana 6/1 senza orario sul sito: decide Manlio. |
+
+Fonti che avevamo già e che vanno lette meglio: **Museo del Cinema** (laboratori ogni sabato e festivo alle 14 e 16, calendario con ?page=N), **CAMERA** (sezione Didattica), **Teatro Colosseo** (il giorno sulla scheda può essere sbagliato: controllare PDF del programma o TicketOne), **Somewhere** (elenco completo date su somewhere.it/search.php).
+
 ### Comuni, giornali locali e altro (0 eventi)
 
 | Fonte | Sito | Eventi presi | Come la leggiamo | Note per chi cerca |
