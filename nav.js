@@ -9,11 +9,12 @@ const norm = s => String(s||'').normalize('NFKD').replace(/[̀-ͯ]/g,'').toLower
 function buildEvents(all){
   const orgs = Object.fromEntries(DATA.organizations.map(o=>[o.id,o.name]));
   return DATA.verifiedEvents.filter(e=>e.status==='published'&&!e.isExample).map(e=>{
-    const occ = e.occurrences.filter(o=>(all||WEEK.includes(occurrenceDate(o)))&&upcoming(o,e)).sort()
-      .map(o=>o.length===10||e.timeUnknown ? occurrenceDate(o) : occurrenceDate(o)+'T'+romeTime(o));
+    const raw = e.occurrences.filter(o=>(all||WEEK.includes(occurrenceDate(o)))&&upcoming(o,e)).sort();
+    const lab = o => o.length===10||e.timeUnknown ? occurrenceDate(o) : occurrenceDate(o)+'T'+romeTime(o);
+    const occ = raw.map(lab);
     const c = (typeof GRUPPI!=='undefined'&&GRUPPI[e.id]) || (EV_CATS.find(([,from])=>from.includes(e.category))||['varie'])[0];
     return {id:e.id,t:e.title,c,img:e.illustration,cell:e.illustrationCell,age:e.ageLabel,a0:e.ageMinMonths,a1:e.ageMaxMonths,free:e.costBand==='free',
-      com:e.municipality,venue:e.venue,occ,url:e.url,oid:e.organizationId,org:orgs[e.organizationId]||'',d:e.description||'',cost:e.costLabel||'',booking:e.booking||'',checked:e.verifiedAt||''};
+      com:e.municipality,venue:e.venue,occ,raw:Object.fromEntries(raw.map(o=>[lab(o),o])),url:e.url,oid:e.organizationId,org:orgs[e.organizationId]||'',d:e.description||'',cost:e.costLabel||'',booking:e.booking||'',checked:e.verifiedAt||''};
   }).filter(e=>e.occ.length);
 }
 const NAV = {events:buildEvents(), later:buildEvents(true), places:LUOGHI.places};
@@ -47,7 +48,7 @@ const HAT = '<svg viewBox="0 0 32 28" aria-hidden="true"><path d="M5 22C6 12 11 
 const ic = k => `<img class="pi" src="ico/${k}.webp" alt="">`;
 const scene = k => `<img class="scene" src="scene/${k}.webp" alt="">`;
 
-const state = {free:false, to:false, map:false, day:null, cat:null, cs:'c'};
+const state = {free:false, to:false, map:false, day:null, cat:null, cs:'c', wk:0};
 const resetFilters = () => { state.free=false; state.to=false; state.map=false; };
 // Gratuito: solo se la fonte dice gratis (prezzo sconosciuto non conta). Torino: solo eventi nel Comune di Torino.
 const evOK = e => (!state.free||e.free) && (!state.to||e.com==='Torino');
@@ -73,7 +74,16 @@ const CAT = {
   'Danza, equitazione, pattinaggio, squadra':'danza','Nuoto':'nuoto','Abbigliamento e usato':'vestiti','Giocattoli e librerie':'giocattoli','Feste di compleanno':'feste'};
 const GLOSS = ['var(--c1)','var(--c2)','var(--c3)','var(--c4)','var(--c5)','var(--c6)','var(--c7)','var(--c8)','var(--c9)'];
 const AIUTI_IC = {scuola:'a-scuola',salute:'a-salute',disabilita:'a-disabilita',bonus:'a-bonus',famiglia:'a-famiglia',ragazzi:'a-ragazzi',quotidiani:'a-quotidiani'};
-const DAYS = WEEK.map(id=>{const d=new Date(id+'T12:00:00Z');return [d.toLocaleDateString('it-IT',{weekday:'short',timeZone:'UTC'}).replace('.','').toUpperCase(),String(d.getUTCDate()),id];});
+// giorni mostrati: questa settimana (state.wk=0) o le seguenti, con la freccia accanto ai giorni
+const dayRow = id => {const d=new Date(id+'T12:00:00Z');return [d.toLocaleDateString('it-IT',{weekday:'short',timeZone:'UTC'}).replace('.','').toUpperCase(),String(d.getUTCDate()),id];};
+const winDates = () => { if(!state.wk) return WEEK; const d=new Date(WEEK[0]+'T12:00:00Z'); d.setUTCDate(d.getUTCDate()+7*state.wk); return weekDates(d); };
+const days = () => winDates().map(dayRow);
+const LAST = NAV.later.reduce((m,e)=>e.occ.reduce((x,o)=>o.slice(0,10)>x?o.slice(0,10):x,m),'');
+const wkOf = id => Math.max(0,Math.floor((Date.parse(id+'T12:00:00Z')-Date.parse(WEEK[0]+'T12:00:00Z'))/6048e5));
+// eventi della settimana mostrata, con le sole date di quei giorni
+const winEvents = () => { if(!state.wk) return NAV.events; const w=winDates();
+  return NAV.later.map(e=>({...e,occ:e.occ.filter(o=>w.includes(o.slice(0,10)))})).filter(e=>e.occ.length); };
+const wkTitle = () => { const w=winDates(), f=id=>new Date(id+'T12:00').toLocaleDateString('it-IT',{day:'numeric',month:'long'}); return `${f(w[0])} – ${f(w[6])}`; };
 const dayName = (id,o) => new Date(id+'T12:00:00Z').toLocaleDateString('it-IT',{timeZone:'UTC',...o});
 const DC = ['#5ac6e8','#f2d14d','#4ccd73','#ff8b51','#c79bff','#9adf6c','#ff8fb0'];
 
@@ -126,17 +136,20 @@ function topHTML(){
   let h = `<header class="top"><div class="in">${logo}<nav class="nav" aria-label="Sezioni">${nav}</nav></div>`;
   if(cur!==root){
     const p = pathOf(cur);
-    h += `<div class="back"><div class="in"><span class="path">${p.slice(0,-1).map(n=>`<button data-go="${n.id}">${esc(n===root?'Prima pagina':n.t)}</button><i>›</i>`).join('')}<b>${esc(cur.t)}</b></span></div></div>`;
+    h += `<div class="back"><div class="in"><span class="path">${p.slice(0,-1).map(n=>`<button data-go="${n.id}">${esc(n===root?'Prima pagina':n.t)}</button><i>›</i>`).join('')}<b>${esc(cur.kind==='week'&&state.wk?wkTitle():cur.t)}</b></span></div></div>`;
   }
   return h + '</header>';
 }
 function daysHTML(){
   const we = id => [0,6].includes(new Date(id+'T12:00').getDay());
   let h = '', g = '';
-  DAYS.forEach((d,i)=>{ const id=d[2], b=`<button class="day" data-day="${id}" aria-pressed="${state.day===id}" style="--dc:${DC[i]}"><span>${d[0]}</span><b>${d[1]}</b></button>`;
+  const W = days();
+  W.forEach((d,i)=>{ const id=d[2], b=`<button class="day" data-day="${id}" aria-pressed="${state.day===id}" style="--dc:${DC[i]}"><span>${d[0]}</span><b>${d[1]}</b></button>`;
     if(we(id)) g += b; else { if(g){ h += `<div class="wg">${g}</div>`; g=''; } h += b; } });
   if(g) h += `<div class="wg">${g}</div>`;
-  return `<div class="days ${state.day?'picked':''}">${h}</div>`;
+  const prev = state.wk ? `<button class="wkb" data-wk="-1" aria-label="Settimana prima">${SVG.back}</button>` : '';
+  const next = W[6][2] < LAST ? `<button class="wkb" data-wk="1" aria-label="Settimana dopo">${SVG.arrow}</button>` : '';
+  return `<div class="days ${state.day?'picked':''}">${prev}${h}${next}</div>`;
 }
 function filtersHTML(){
   if(cur.kind==='aiuti'||cur.kind==='voce') return '';
@@ -149,7 +162,7 @@ function render(anim){
     h += `<main class="panel"><div class="in ${anim?'enter':''}">${homeHTML()}${note()}</div></main>`;
   } else {
     const sub = cur.kind==='voce' ? esc(cur.v.sub) : '';
-    if(cur.kind==='week') h += `<section class="strip wk"><div class="in"><h1 class="vh">${esc(cur.t)}</h1>${weekTopHTML()}<div style="height:10px"></div>${daysHTML()}${togHTML()}</div></section>`;
+    if(cur.kind==='week') h += `<section class="strip wk"><div class="in"><h1 class="vh">${esc(state.wk?wkTitle():cur.t)}</h1>${weekTopHTML()}<div style="height:10px"></div>${daysHTML()}${togHTML()}</div></section>`;
     else h += `<section class="strip"><div class="in">${scene(cur.icon)}<div class="head" style="--g:${cur.g}"><span class="hi">${ic(cur.icon)}</span><h1 class="big-t">${esc(cur.t)}${sub?`<small>${sub}</small>`:''}</h1></div></div></section>`;
     h += `<main class="panel"><div class="in ${anim?'enter':''}">${cur.kind==='week'?weekHTML():cur.kind==='voce'?voceHTML(cur):nodeHTML(cur)}${note()}</div></main>`;
   }
@@ -254,10 +267,10 @@ function togHTML(){
 function weekHTML(){
   let h = '';
   if(state.day) h += `<div class="allrow"><button class="go-arrow sm" data-allev>Tutti <i>${SVG.arrow}</i></button></div>`;
-  const v = NAV.events.filter(e=>!state.cat||e.c===state.cat).filter(evOK);
+  const v = winEvents().filter(e=>!state.cat||e.c===state.cat).filter(evOK);
   if(state.map){ const vd = v.filter(e=>!state.day||e.occ.some(o=>o.startsWith(state.day))); if(vd.some(e=>COORD[e.venue])) h += evMapHTML(vd); }
   let any = false;
-  for(const [,,day] of DAYS){
+  for(const [,,day] of days()){
     if(state.day && state.day!==day) continue;
     const of = v.filter(e=>e.occ.some(o=>o.startsWith(day))).sort((a,b)=>(a.occ.find(o=>o.startsWith(day))>b.occ.find(o=>o.startsWith(day))?1:-1));
     if(!of.length) continue; any = true;
@@ -308,17 +321,30 @@ function voceHTML(n){
 function dayLabel(o){ if(!o) return ''; const d=new Date(o.slice(0,10)+'T12:00'); const t=o.slice(11,16); return d.toLocaleDateString('it-IT',{weekday:'short',day:'numeric'})+(t?' · '+t:''); }
 
 /* ---- schede ---- */
+// una scheda evento ha il suo indirizzo (#evento-...): chiuderla torna indietro nella cronologia
+let evPushed = false;
+function closeSheet(){ if(!document.querySelector('.sheet')) return; if(evPushed){ evPushed=false; history.back(); } else document.querySelector('.sheet')?.remove(); }
 function sheet(html){
   const d=document.createElement('div'); d.className='sheet'; d.innerHTML=`<div role="dialog" aria-modal="true"><button class="close" data-x>${SVG.back.replace('<svg','<svg width="16" height="16"')} Torna all’elenco</button>${html}</div>`;
-  d.addEventListener('click',ev=>{ if(ev.target===d||ev.target.closest('[data-x]')) d.remove(); });
+  d.addEventListener('click',ev=>{ if(ev.target===d||ev.target.closest('[data-x]')) closeSheet(); });
   document.body.appendChild(d); d.querySelector('.close').focus();
 }
 const link = (url,label) => { try{ if(!['https:','http:'].includes(new URL(url).protocol)) return ''; }catch(e){ return ''; } return `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`; };
 const evById = id => NAV.events.find(e=>e.id===id) || NAV.later.find(e=>e.id===id);
-function showEvent(id){
-  const e = evById(id); const pl = e.place!=null ? NAV.places[e.place] : null;
+const evFull = id => NAV.later.find(e=>e.id===id) || NAV.events.find(e=>e.id===id);
+const evOcc = e => { const w=winDates(), o=e.occ.filter(o=>w.includes(o.slice(0,10))); return o.length?o:e.occ; };
+const evUrl = id => location.origin+location.pathname+'#evento-'+encodeURIComponent(id);
+const ICO = {
+  share:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="currentColor"/><circle cx="6" cy="12" r="3" fill="currentColor"/><circle cx="18" cy="19" r="3" fill="currentColor"/><path d="M8.6 13.4l6.8 4M15.4 6.6l-6.8 4" stroke="currentColor" stroke-width="2.2"/></svg>',
+  cal:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'};
+function showEvent(id, push=true){
+  const e = evFull(id); if(!e) return; const pl = e.place!=null ? NAV.places[e.place] : null;
+  const occ = evOcc(e);
+  if(push){ try{ history.pushState({...(history.state||{}),ev:id},'','#evento-'+encodeURIComponent(id)); evPushed=true; }catch(err){} }
   sheet(`${evArt(e,'hero')}<h3>${esc(e.t)}</h3>
-    <p><strong>${e.occ.map(dayLabel).join(' · ')}</strong></p><p>${esc(e.venue)} · ${esc(e.com)}</p><p>${esc(e.d)}</p>
+    <p><strong>${occ.map(dayLabel).join(' · ')}</strong></p>
+    <div class="acts"><button class="act" data-share="${esc(e.id)}">${ICO.share}<span>Condividi</span></button><button class="act" data-cal="${esc(e.id)}">${ICO.cal}<span>Aggiungi al calendario</span></button></div>
+    ${occ.length>1?`<div class="when" hidden>${occ.map(o=>`<button data-calo="${esc(o)}" data-calev="${esc(e.id)}" aria-current="${!!state.day&&o.startsWith(state.day)}">${esc(dayLabel(o))}</button>`).join('')}</div>`:''}<p>${esc(e.venue)} · ${esc(e.com)}</p><p>${esc(e.d)}</p>
     <p><strong>${esc(e.age)} · ${esc(e.cost)}</strong></p>${e.booking?`<p>${esc(e.booking)}</p>`:''}<p>${link(e.url,'Sito di chi lo organizza')}</p><p class="src">${esc(e.org)}${e.checked?` · informazioni controllate il ${esc(e.checked.split('-').reverse().join('/'))}`:''}. Variazioni da controllare alla fonte.</p>
     ${pl?`<button class="go" data-pl="${pl.id}">Scopri questo posto: ${esc(pl.n)} →</button>`:''}`);
 }
@@ -331,20 +357,25 @@ function showPlace(id){
 }
 
 function go(n, push=true, keepDay=false){
-  typeSel = null; resetFilters(); state.cat = null; if(!keepDay) state.day = null;
+  typeSel = null; resetFilters(); state.cat = null; if(!keepDay){ state.day = null; state.wk = 0; }
   cur = n; render(true); window.scrollTo(0,0);
-  if(push) try{ history.pushState({id:n.id,day:state.day},'',n===root?location.pathname:'#'+n.id); }catch(e){}
+  evPushed = false;
+  if(push) try{ history.pushState({id:n.id,day:state.day,wk:state.wk},'',n===root?location.pathname:'#'+n.id); }catch(e){}
 }
 document.addEventListener('click',ev=>{
   const t = ev.target.closest('button'); if(!t) return;
     if(t.dataset.open) go(index[t.dataset.open]);
   else if(t.dataset.go) go(index[t.dataset.go]);
+  else if(t.dataset.wk){ state.wk=Math.max(0,state.wk+(+t.dataset.wk)); state.day=null; render(); saveState(); }
+  else if(t.dataset.share){ shareEv(t.dataset.share,t); }
+  else if(t.dataset.cal){ const e=evFull(t.dataset.cal), w=t.closest('div[role=dialog]')?.querySelector('.when'); if(w) w.hidden=!w.hidden; else addToCal(e,evOcc(e)[0]); }
+  else if(t.dataset.calo){ addToCal(evFull(t.dataset.calev),t.dataset.calo); }
   else if(t.dataset.day){
     if(cur===root){ state.day=t.dataset.day; t.parentElement.classList.add('picked'); t.setAttribute('aria-pressed','true'); setTimeout(()=>go(index.settimana,true,true),260); }
-    else { state.day = state.day===t.dataset.day?null:t.dataset.day; render(); }
+    else { state.day = state.day===t.dataset.day?null:t.dataset.day; render(); saveState(); }
   }
   else if(t.dataset.cat){ state.cat = state.cat===t.dataset.cat?null:t.dataset.cat; render(); }
-  else if(t.dataset.allev!==undefined){ state.cat=null; state.day=null; render(); }
+  else if(t.dataset.allev!==undefined){ state.cat=null; state.day=null; render(); saveState(); }
   else if(t.dataset.free!==undefined){ state.free=!state.free; render(); }
   else if(t.dataset.to!==undefined){ state.to=!state.to; render(); }
   else if(t.dataset.map!==undefined){ state.map=!state.map; render(); }
@@ -354,14 +385,57 @@ document.addEventListener('click',ev=>{
   else if(t.dataset.pl){ document.querySelector('.sheet')?.remove(); showPlace(+t.dataset.pl); }
   else if(t.dataset.voce){ const n=index['v-'+t.dataset.voce]; if(n) go(n); }
 });
-addEventListener('popstate',e=>{ document.querySelector('.sheet')?.remove(); state.day=e.state?.day||null; go(index[e.state?.id]||root,false,true); });
-addEventListener('keydown',e=>{ if(e.key==='Escape') document.querySelector('.sheet')?.remove(); });
+addEventListener('popstate',e=>{
+  const s = e.state||{}; document.querySelector('.sheet')?.remove(); evPushed = false;
+  if(index[s.id]===cur && (s.day||null)===state.day && (s.wk||0)===state.wk){ if(s.ev){ evPushed=true; showEvent(s.ev,false); } return; }
+  state.day=s.day||null; state.wk=s.wk||0; go(index[s.id]||root,false,true);
+  if(s.ev){ evPushed=true; showEvent(s.ev,false); }
+});
+addEventListener('keydown',e=>{ if(e.key==='Escape') closeSheet(); });
+function saveState(){ try{ history.replaceState({id:cur.id,day:state.day,wk:state.wk},''); }catch(e){} }
+/* ---- condividere un evento e metterlo nel calendario del telefono ---- */
+async function shareEv(id, btn){
+  const e = evFull(id); if(!e) return; const url = evUrl(id), o = evOcc(e)[0];
+  if(navigator.share){ try{ await navigator.share({title:e.t, text:`${e.t} · ${dayLabel(o)} · ${e.com}`, url}); }catch(err){} return; }
+  const sp = btn.querySelector('span'), old = sp.textContent;
+  try{ await navigator.clipboard.writeText(url); sp.textContent = 'Indirizzo copiato'; }catch(err){ sp.textContent = url; }
+  setTimeout(()=>{ sp.textContent = old; }, 2500);
+}
+const icsEsc = v => String(v||'').replace(/\\/g,'\\\\').replace(/[,;]/g,m=>'\\'+m).replace(/\r?\n/g,'\\n');
+const icsFold = l => { const enc=new TextEncoder(); let out='', line='', n=0; for(const ch of l){ const k=enc.encode(ch).length; if(n+k>73){ out+=line+'\r\n '; line=''; n=1; } line+=ch; n+=k; } return out+line; };
+function addToCal(e, o){
+  if(!e||!o) return;
+  const raw = e.raw?.[o] || o, allDay = o.length===10;
+  const ymd = id => id.slice(0,10).replace(/-/g,'');
+  const next = id => { const d=new Date(id.slice(0,10)+'T12:00:00Z'); d.setUTCDate(d.getUTCDate()+1); return d.toISOString().slice(0,10).replace(/-/g,''); };
+  const where = [e.venue, e.com].filter(Boolean).join(' · ');
+  const info = [e.d, e.url?'Sito di chi lo organizza: '+e.url:'', 'La settimana dei bambini: '+evUrl(e.id)].filter(Boolean).join('\n\n');
+  if(/Android/i.test(navigator.userAgent)){
+    const hm = o.slice(11,13)+o.slice(14,16)+'00';
+    const t = allDay ? `${ymd(o)}/${next(o)}` : `${ymd(o)}T${hm}/${ymd(o)}T${hm}`;
+    const q = new URLSearchParams({action:'TEMPLATE',text:e.t,dates:t,details:info,location:where,ctz:'Europe/Rome'});
+    window.open('https://calendar.google.com/calendar/render?'+q.toString(),'_blank','noopener'); return;
+  }
+  const utc = d => d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+  const L = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//La settimana dei bambini//IT','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT',
+    'UID:'+e.id+'-'+ymd(o)+'@settimana-bambini','DTSTAMP:'+utc(new Date()),
+    ...(allDay ? ['DTSTART;VALUE=DATE:'+ymd(o),'DTEND;VALUE=DATE:'+next(o)] : ['DTSTART:'+utc(new Date(raw))]),
+    'SUMMARY:'+icsEsc(e.t),'LOCATION:'+icsEsc(where),'DESCRIPTION:'+icsEsc(info),'URL:'+evUrl(e.id),'END:VEVENT','END:VCALENDAR'];
+  const blob = new Blob([L.map(icsFold).join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = e.id+'.ics';
+  document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },1500);
+}
 
 const start = index[location.hash.slice(1)]; if(start) cur=start;
 // link diretto a un giorno: index.html#giorno-2026-11-28
-{ const m = location.hash.match(/^#giorno-(\d{4}-\d{2}-\d{2})$/); if(m){ cur = index.settimana; if(WEEK.includes(m[1])) state.day = m[1]; } }
-try{ history.replaceState({id:cur.id},''); }catch(e){}
+{ const m = location.hash.match(/^#giorno-(\d{4}-\d{2}-\d{2})$/); if(m){ cur = index.settimana; if(m[1]>=WEEK[0]&&m[1]<=LAST){ state.wk = wkOf(m[1]); state.day = m[1]; } } }
+// link diretto a un evento: index.html#evento-<id> apre la pagina Eventi della sua settimana con la scheda sopra
+const startEv = (location.hash.match(/^#evento-(.+)$/)||[])[1];
+let openEv = null;
+if(startEv){ const e = evFull(decodeURIComponent(startEv)); cur = index.settimana; if(e){ state.wk = wkOf(e.occ[0].slice(0,10)); openEv = e.id; } }
+try{ history.replaceState({id:cur.id,day:state.day,wk:state.wk},'',openEv?'#settimana':(location.hash||location.pathname)); }catch(e){}
 render(false);
+if(openEv) showEvent(openEv);
 
 /* ---- scritta animata «5per1000ci»: parte enorme e velocissima, si posa in basso a destra, sotto compare la pillola nera; resta 5 secondi. Una volta al giorno, solo in prima pagina. ---- */
 document.fonts.ready.then(function intro(){
