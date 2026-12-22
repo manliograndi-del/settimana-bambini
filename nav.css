@@ -305,3 +305,19 @@ span.art{display:block;background-repeat:no-repeat}
 .sheet .when[hidden]{display:none}
 .sheet .when button{background:var(--ink);color:#fff;border-radius:16px;padding:7px 12px;font:700 14px var(--logo)}
 .sheet .when button[aria-current=true]{background:var(--teal);color:var(--ink)}
+/* scheda evento: descrizione, poi quattro riquadri Quando / Dove / Età / Prezzo (dicembre 2026) */
+.sheet .desc{font-size:16px;margin:8px 0 10px}
+.sheet .rb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin:10px 0}
+.sheet .rb>div{border-radius:14px;padding:10px 12px;color:var(--ink)}
+.sheet .rb b{display:flex;align-items:center;gap:6px;font:700 13px var(--logo);letter-spacing:.05em;text-transform:uppercase}
+.sheet .rb svg{width:18px;height:18px;flex:none}
+.sheet .rb span{display:block;font:700 16px/1.3 var(--body);margin-top:4px;overflow-wrap:anywhere}
+.sheet .rb small{display:block;font-size:14px;font-weight:600;margin-top:2px}
+.sheet .rb a{color:var(--ink);font-weight:800}
+.sheet .rb .q{background:#bfe9e5}.sheet .rb .d{background:#fde7a6}.sheet .rb .e{background:#d8e4ff}.sheet .rb .p{background:#c9f0c8}
+.sheet .rb .wide{grid-column:1/-1}
+.sheet .avv{display:block;font-style:normal;font-weight:600;color:#7a4f00;background:#fff4cc;border-radius:8px;padding:4px 8px;margin-top:6px;font-size:14px}
+.sheet .bk{background:#fff;border-radius:12px;padding:10px 12px;margin:8px 0;box-shadow:0 2px 0 var(--line);font-size:15px;overflow-wrap:anywhere}
+.sheet .bk b{font:700 14px var(--logo)}
+.sheet .bk a{color:var(--teal-d);font-weight:700}
+.sheet .orgb{display:block;text-align:center;margin:14px 0 4px;background:var(--ink);color:#fff;border-radius:30px;padding:12px;font:700 16px var(--logo);text-decoration:none}
