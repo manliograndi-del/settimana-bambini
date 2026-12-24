@@ -11809,17 +11809,19 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-24",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-25T17:00:00+01:00",
         "2026-12-23T17:00:00+01:00",
-        "2027-01-20T17:00:00+01:00"
+        "2027-01-20T17:00:00+01:00",
+        "2027-02-17T17:00:00+01:00"
       ],
       "occurrenceEnds": {
         "2026-11-25T17:00:00+01:00": "2026-11-25T18:15:00+01:00",
         "2026-12-23T17:00:00+01:00": "2026-12-23T18:15:00+01:00",
-        "2027-01-20T17:00:00+01:00": "2027-01-20T18:15:00+01:00"
+        "2027-01-20T17:00:00+01:00": "2027-01-20T18:15:00+01:00",
+        "2027-02-17T17:00:00+01:00": "2027-02-17T18:15:00+01:00"
       },
       "startsAt": "2026-11-25T17:00:00+01:00"
     },
@@ -21335,19 +21337,19 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-22",
+      "verifiedAt": "2026-12-24",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-12-08T15:00:00+01:00",
-        "2026-12-27T15:30:00+01:00",
+        "2026-12-27T15:00:00+01:00",
         "2027-01-02T16:30:00+01:00"
       ],
       "occurrenceEnds": {
         "2026-12-08T15:00:00+01:00": "2026-12-08T16:30:00+01:00",
-        "2026-12-27T15:30:00+01:00": "2026-12-27T17:00:00+01:00",
-        "2027-01-02T16:30:00+01:00": "2027-01-02T18:00:00+01:00"
+        "2027-01-02T16:30:00+01:00": "2027-01-02T18:00:00+01:00",
+        "2026-12-27T15:00:00+01:00": "2026-12-27T16:30:00+01:00"
       },
-      "startsAt": "2026-12-27T15:30:00+01:00"
+      "startsAt": "2026-12-27T15:00:00+01:00"
     },
     {
       "id": "setu-ritagli-e-incolli-laboratorio-creativo",
@@ -25095,6 +25097,167 @@
         "2026-12-29T10:30:00+01:00": "2026-12-29T12:00:00+01:00"
       },
       "startsAt": "2026-12-29T10:30:00+01:00"
+    },
+    {
+      "id": "parole-in-volo-con-bombettabook-aspettando-la-be",
+      "organizationId": "org-fondazione-tancredi-di-barolo-musli",
+      "illustration": "icona-lettura.webp",
+      "title": "Parole in volo con BombettaBook – Aspettando la Befana",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Palazzo Barolo, Salone d'Onore · via Corte d'Appello 20/F, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Famiglie con bambini di ogni età",
+      "costLabel": "10 € intero, 7 € ridotto (bambini fino a 10 anni e Abbonamento Musei); include l'ingresso al Pop-App Museum",
+      "costBand": "medium",
+      "booking": "Prenotazione con il modulo online indicato nella pagina della Fondazione",
+      "url": "https://www.fondazionetancredidibarolo.com/project/natale_2026/",
+      "description": "Incontro-spettacolo di lettura animata per famiglie nel Salone d'Onore di Palazzo Barolo, in attesa della Befana. Con il biglietto si visita anche il Pop-App Museum.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 24 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-24",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-04T16:30:00+01:00"
+      ],
+      "startsAt": "2027-01-04T16:30:00+01:00"
+    },
+    {
+      "id": "winter-lego-school-mestieri-in-costruzione",
+      "organizationId": "org-biblioteca-archimede",
+      "illustration": "illustrazione-winter-lego-school-a-te-la-scelta.webp",
+      "title": "Winter LEGO School – «Mestieri in costruzione»",
+      "category": "Laboratorio",
+      "municipality": "Settimo Torinese",
+      "venue": "Ecomuseo del Freidano · via Ariosto 36 bis, Settimo Torinese",
+      "ageMinMonths": 60,
+      "ageMaxMonths": 83,
+      "ageLabel": "5–6 anni",
+      "costLabel": "7 € a partecipante (contanti o Satispay)",
+      "costBand": "low",
+      "booking": "Non necessaria, fino a esaurimento posti",
+      "url": "https://sites.google.com/view/settimoinfesta/4-gennaio-27_winterlegoschool_mestieri",
+      "description": "Laboratorio con LEGO Education e robotica: si parte dagli oggetti del museo etnografico per scoprire gli antichi mestieri di Settimo. Finale con un quiz a squadre programmando un'ape robot.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 24 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-24",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-04T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-04T10:30:00+01:00": "2027-01-04T12:00:00+01:00"
+      },
+      "startsAt": "2027-01-04T10:30:00+01:00"
+    },
+    {
+      "id": "winter-lego-school-piante-in-scena",
+      "organizationId": "org-biblioteca-archimede",
+      "illustration": "illustrazione-winter-lego-school-a-te-la-scelta.webp",
+      "title": "Winter LEGO School – «Piante in scena»",
+      "category": "Laboratorio",
+      "municipality": "Settimo Torinese",
+      "venue": "Ecomuseo del Freidano · via Ariosto 36 bis, Settimo Torinese",
+      "ageMinMonths": 84,
+      "ageMaxMonths": 131,
+      "ageLabel": "7–10 anni",
+      "costLabel": "7 € a partecipante (contanti o Satispay)",
+      "costBand": "low",
+      "booking": "Non necessaria, fino a esaurimento posti",
+      "url": "https://sites.google.com/view/settimoinfesta/5-gennaio-27_winterlegoschool_piante",
+      "description": "Dopo la mostra 'Piante Guerriere' i bambini costruiscono piante con i mattoncini LEGO e le animano in brevi storie in stop motion.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 24 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-24",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-05T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-05T10:30:00+01:00": "2027-01-05T12:00:00+01:00"
+      },
+      "startsAt": "2027-01-05T10:30:00+01:00"
+    },
+    {
+      "id": "leggere-le-stelle-giornata-spaziale-in-bibliotec",
+      "organizationId": "org-35",
+      "illustration": "icona-laboratorio.webp",
+      "title": "Leggere le stelle – giornata spaziale in Biblioteca Centrale",
+      "category": "Laboratorio",
+      "municipality": "Torino",
+      "venue": "Biblioteca Centrale Torino · corso Massimo d'Azeglio 15, Torino",
+      "ageMinMonths": 60,
+      "ageMaxMonths": 155,
+      "ageLabel": "5–12 anni e famiglie",
+      "costLabel": "Gratuito (ingresso libero)",
+      "costBand": "free",
+      "booking": "Mission Arcade (8-12 anni) e Hello World! (5-8 anni): iscrizione dal tasto «Partecipa» su valetorino.it (modalità e posti non indicati); Science Corner ad accesso libero",
+      "url": "https://bct.comune.torino.it/eventi-attivita/leggere-le-stelle",
+      "description": "Giornata a tema spazio: alle 10:30 'Mission Arcade' (8-12 anni, con il MU-CH), alle 11 'Hello World! Robot in missione' con gli mBot (5-8 anni), dalle 14:30 alle 17:30 postazioni scientifiche per tutta la famiglia. Ci sono anche visite guidate all'edificio e incontri per adulti.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 24 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-24",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2026-12-27T10:30:00+01:00",
+        "2026-12-27T11:00:00+01:00",
+        "2026-12-27T14:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2026-12-27T10:30:00+01:00": "2026-12-27T12:00:00+01:00",
+        "2026-12-27T11:00:00+01:00": "2026-12-27T12:00:00+01:00",
+        "2026-12-27T14:30:00+01:00": "2026-12-27T17:30:00+01:00"
+      },
+      "startsAt": "2026-12-27T10:30:00+01:00"
+    },
+    {
+      "id": "la-fenice-on-tour-viaggio-ludico-tra-i-libri",
+      "organizationId": "org-compagnia-della-fenice",
+      "illustration": "illustrazione-la-fenice-on-tour-in-viaggio-tra-i-giochi.webp",
+      "title": "La fenice on tour – viaggio ludico tra i libri",
+      "category": "Gioco e parchi",
+      "municipality": "Torino",
+      "venue": "Biblioteca civica Primo Levi · via Ruggero Leoncavallo 17, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Per tutte le età (adulti, bambini, ragazzi, famiglie)",
+      "costLabel": "Gratuito (partecipazione gratuita)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://bct.comune.torino.it/eventi-attivita/la-fenice-on-tour-viaggio-ludico-tra-i-libri-4",
+      "description": "Per una giornata la biblioteca diventa una ludoteca con giochi di società e di ruolo. Gli esperti della Compagnia della Fenice spiegano le regole e guidano partite introduttive.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 24 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-24",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-23T09:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-23T09:00:00+01:00": "2027-01-23T15:00:00+01:00"
+      },
+      "startsAt": "2027-01-23T09:00:00+01:00"
     }
   ],
   "organizations": [
@@ -28470,6 +28633,19 @@
       "rightsStatus": "da_valutare",
       "acquisitionMethod": "manuale",
       "notes": "Aggiunta il 22 dicembre 2026 (eventi segnalati dal progetto Torino)."
+    },
+    {
+      "id": "org-compagnia-della-fenice",
+      "name": "La Compagnia della Fenice OdV",
+      "category": "Associazioni",
+      "municipality": "Torino",
+      "url": "https://bct.comune.torino.it/eventi-attivita/la-fenice-on-tour-viaggio-ludico-tra-i-libri-4",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-24",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del giovedì 24 dicembre 2026."
     }
   ]
 }
