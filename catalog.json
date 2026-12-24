@@ -25258,6 +25258,68 @@
         "2027-01-23T09:00:00+01:00": "2027-01-23T15:00:00+01:00"
       },
       "startsAt": "2027-01-23T09:00:00+01:00"
+    },
+    {
+      "id": "la-befana-del-vigile",
+      "organizationId": "org-comune-ivrea",
+      "illustration": "icona-festa.webp",
+      "title": "La Befana del Vigile",
+      "category": "Festa",
+      "municipality": "Ivrea",
+      "venue": "Piazza di Città · Ivrea",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Prezzo non indicato, probabilmente gratuito. Da verificare con l'organizzatore",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://www.comune.ivrea.to.it/it/notizia/2026/natale-a-ivrea",
+      "description": "Pomeriggio di festa per l'Epifania dedicato ai più piccoli, con la Polizia Locale, Ivrea Soccorso, il gruppo storico dei Credendari e il Coro per Caso. Si raccolgono alimenti e giocattoli per le famiglie in difficoltà.",
+      "discoverySources": [],
+      "verificationMethod": "Programma «Natale a Ivrea» del Comune (giro 24/12, pagina 403 oggi); ora 15-18 letta sulla scheda ufficiale di Turismo Torino e Provincia il 24 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-24",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-03T15:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-03T15:00:00+01:00": "2027-01-03T18:00:00+01:00"
+      },
+      "startsAt": "2027-01-03T15:00:00+01:00"
+    },
+    {
+      "id": "la-favola-di-natale-in-famiglia-al-regio",
+      "organizationId": "org-teatro-regio",
+      "illustration": "illustrazione-il-piccolo-spazzacamino-in-famiglia-al-regio.webp",
+      "title": "La favola di Natale – In famiglia al Regio",
+      "category": "Musica",
+      "municipality": "Torino",
+      "venue": "Piccolo Regio Puccini · piazza Castello 215, Torino",
+      "ageMinMonths": 132,
+      "ageMaxMonths": 216,
+      "ageLabel": "11–18 anni",
+      "costLabel": "Under 16 10 €, adulto 20 € (biglietteria Teatro Regio, cartellone In famiglia)",
+      "costBand": "medium",
+      "booking": "Biglietti su Vivaticket o in biglietteria",
+      "url": "https://www.teatroregio.torino.it/famiglia-2026-2027/la-favola-di-natale",
+      "description": "Spettacolo per il Giorno della Memoria dalla favola che Giovannino Guareschi scrisse nel lager nel 1944: il piccolo Albertino cerca il papà in un bosco fantastico. Con l'Orchestra e il Coro di voci bianche del Regio.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale letta il 24 dicembre 2026 (ricerca web al posto di Exa).",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-24",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-23T16:00:00+01:00",
+        "2027-01-30T18:00:00+01:00"
+      ],
+      "startsAt": "2027-01-23T16:00:00+01:00"
     }
   ],
   "organizations": [
