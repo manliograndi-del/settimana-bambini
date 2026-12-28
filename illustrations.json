@@ -11726,5 +11726,419 @@
     "asset": "illustrazione-winter-lego-school-makey-makey-christmas.png",
     "generatedOn": "2026-12-22",
     "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 677"
+  },
+  {
+    "eventId": "una-fiaba-da-re-a-palazzo-reale",
+    "title": "Una Fiaba da Re a Palazzo Reale",
+    "source": "https://www.somewhere.it/prodotto/palazzo-reale/",
+    "description": "Visita guidata a Palazzo Reale per tutta la famiglia, raccontata attraverso storie di principesse, regine, dame e cavalieri. Ogni bambino riceve un piccolo ricordo.",
+    "asset": "illustrazione-una-fiaba-da-re-a-palazzo-reale.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 679"
+  },
+  {
+    "eventId": "parole-in-volo-con-bombettabook-aspettando-la-be",
+    "title": "Parole in volo con BombettaBook – Aspettando la Befana",
+    "source": "https://www.fondazionetancredidibarolo.com/project/natale_2026/",
+    "description": "Incontro-spettacolo di lettura animata per famiglie nel Salone d'Onore di Palazzo Barolo, in attesa della Befana. Con il biglietto si visita anche il Pop-App Museum.",
+    "asset": "illustrazione-parole-in-volo-con-bombettabook-aspettando-la-be.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 680"
+  },
+  {
+    "eventId": "la-befana-del-vigile",
+    "title": "La Befana del Vigile",
+    "source": "https://www.comune.ivrea.to.it/it/notizia/2026/natale-a-ivrea",
+    "description": "Pomeriggio di festa per l'Epifania dedicato ai più piccoli, con la Polizia Locale, Ivrea Soccorso, il gruppo storico dei Credendari e il Coro per Caso. Si raccolgono alimenti e giocattoli per le famiglie in difficoltà.",
+    "asset": "illustrazione-la-befana-del-vigile.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 681"
+  },
+  {
+    "eventId": "la-befana-nel-camino",
+    "title": "La Befana nel camino",
+    "source": "https://bct.comune.torino.it/eventi-attivita/la-befana-nel-camino",
+    "description": "Dal camino della sala ragazzi scende la Befana: i bambini vanno a cercare insieme le calze che ha lasciato in biblioteca.",
+    "asset": "illustrazione-la-befana-nel-camino.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 682"
+  },
+  {
+    "eventId": "mercoledi-da-fiaba-letture-ad-alta-voce-in-bibli",
+    "title": "Mercoledì da fiaba – letture ad alta voce in biblioteca",
+    "source": "https://bct.comune.torino.it/eventi-attivita/mercoledi-da-fiaba-racconti-dinverno",
+    "description": "Ogni secondo mercoledì del mese letture ad alta voce per bambini e famiglie: il 13 gennaio «Racconti d'inverno», il 10 febbraio «Un posticino morbido nel tuo cuore».",
+    "asset": "illustrazione-mercoledi-da-fiaba-letture-ad-alta-voce-in-bibli.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 683"
+  },
+  {
+    "eventId": "biblioplay-giochi-da-tavolo-in-biblioteca",
+    "title": "BiblioPlay – giochi da tavolo in biblioteca",
+    "source": "https://bct.comune.torino.it/eventi-attivita/biblioplay-giochi-in-biblioteca-7",
+    "description": "Laboratorio mensile di giochi da tavolo in biblioteca per ragazze e ragazzi dagli 8 ai 14 anni, guidato dalle volontarie del Servizio Civile.",
+    "asset": "illustrazione-biblioplay-giochi-da-tavolo-in-biblioteca.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 684"
+  },
+  {
+    "eventId": "cavalcando-l-inesistente",
+    "title": "Cavalcando l'inesistente",
+    "source": "https://www.casafools.it/evento/cavalcando-linesistente/",
+    "description": "Teatro fisico, di narrazione e d'oggetti: Lia e Teo si annoiano finché un libro di avventure non li porta a scoprire la forza dell'immaginazione, in omaggio a Italo Calvino. Colazione alle 10 prima della replica delle 11, merenda alle 16 prima di quella delle 17.",
+    "asset": "illustrazione-cavalcando-l-inesistente.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 685"
+  },
+  {
+    "eventId": "ballando-con-i-robot-laboratorio-lego-education",
+    "title": "Ballando con i robot – laboratorio LEGO Education",
+    "source": "https://www.bibliotecarchimede.it/ballando-con-i-robot/",
+    "description": "I bambini costruiscono un robot ballerino con i mattoncini LEGO Education SPIKE Prime e poi programmano musica e passi di danza per inventare una coreografia.",
+    "asset": "illustrazione-ballando-con-i-robot-laboratorio-lego-education.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 686"
+  },
+  {
+    "eventId": "ogni-parola-e-illuminata-laboratorio-di-calligra",
+    "title": "Ogni parola è illuminata – laboratorio di calligrafia per famiglie",
+    "source": "https://www.maotorino.it/it/evento/ogni-parola-e-illuminata/",
+    "description": "Laboratorio di calligrafia espressiva con Cristiana Erbetta: bambini e genitori scelgono parole ispirate alla mostra e le trasformano in immagini con strumenti comuni e insoliti. Alla fine le parole finiscono su una lanterna di carta che si illumina.",
+    "asset": "illustrazione-ogni-parola-e-illuminata-laboratorio-di-calligra.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-542.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 687"
+  },
+  {
+    "eventId": "la-storia-della-befana-lettura-e-laboratorio-d-a",
+    "title": "La Storia della Befana – lettura e laboratorio d'argilla",
+    "source": "https://www.munlabtorino.it/2026/12/23/gennaio-racconti-dinverno-al-munlab/",
+    "description": "Pomeriggio per famiglie con la lettura della leggenda della Befana, seguita da un laboratorio libero con l'argilla per creare un oggetto ispirato alla storia da portare a casa.",
+    "asset": "illustrazione-la-storia-della-befana-lettura-e-laboratorio-d-a.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-542.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 688"
+  },
+  {
+    "eventId": "la-regina-delle-nevi-lettura-e-laboratorio-d-arg",
+    "title": "La Regina delle Nevi – lettura e laboratorio d'argilla",
+    "source": "https://www.munlabtorino.it/2026/12/23/gennaio-racconti-dinverno-al-munlab/",
+    "description": "Lettura della fiaba di Andersen «La Regina delle Nevi» e poi laboratorio libero con l'argilla per modellare un oggetto legato al racconto.",
+    "asset": "illustrazione-la-regina-delle-nevi-lettura-e-laboratorio-d-arg.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-542.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 689"
+  },
+  {
+    "eventId": "un-mondo-di-giganti-visita-e-laboratorio-per-fam",
+    "title": "Un mondo di giganti – visita e laboratorio per famiglie",
+    "source": "https://mrsntorino.it/it/eventi/un-mondo-di-giganti-30-gennaio/",
+    "description": "Visita guidata con attività in aula per scoprire perché essere grandi è una strategia dell'evoluzione, tra elefanti, rinoceronti, orsi e balene. Per famiglie con bambini dai 5 ai 10 anni.",
+    "asset": "illustrazione-un-mondo-di-giganti-visita-e-laboratorio-per-fam.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-542.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 690"
+  },
+  {
+    "eventId": "le-voci-del-museo-un-viaggio-tra-versi-canti-e-g",
+    "title": "Le voci del museo – un viaggio tra versi, canti e gesti",
+    "source": "https://mrsntorino.it/it/eventi/le-voci-del-museo-un-viaggio-tra-versi-canti-e-gesti/",
+    "description": "Visita guidata nelle sale del museo per scoprire come comunicano gli animali, tra versi, canti e gesti. Pensata per pubblico generico e famiglie con bambini dai 10 anni.",
+    "asset": "illustrazione-le-voci-del-museo-un-viaggio-tra-versi-canti-e-g.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-548.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 691"
+  },
+  {
+    "eventId": "merenda-col-mago-natale-bestiale",
+    "title": "Merenda col mago – Natale Bestiale",
+    "source": "https://www.zoomtorino.it/wp-content/uploads/pdf/eventi/Programma%20Natale%20Bestiale%202026%20ZOOM_2.pdf",
+    "description": "Appuntamento con il mago durante il Natale Bestiale del parco ZOOM, con due spettacoli al pomeriggio. Si partecipa con l'ingresso al parco.",
+    "asset": "illustrazione-merenda-col-mago-natale-bestiale.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-548.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 692"
+  },
+  {
+    "eventId": "happy-new-year-dance-music",
+    "title": "Happy New Year – Dance & Music",
+    "source": "https://eventi.zoomtorino.it/natale",
+    "description": "Per festeggiare l'anno nuovo il parco ZOOM propone uno spettacolo di danza con una street band dal vivo, più volte al pomeriggio. Si assiste con l'ingresso al parco.",
+    "asset": "illustrazione-happy-new-year-dance-music.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-548.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 693"
+  },
+  {
+    "eventId": "andy-magic-spettacolo-di-magia",
+    "title": "Andy Magic – spettacolo di magia",
+    "source": "https://bardonecchia.it/eventi/andy-magic/",
+    "description": "Il mago Andrea Tedesco porta a Bardonecchia uno spettacolo di magia pensato per adulti e bambini insieme. Fa parte della stagione invernale Bardonecchia Scena 1312.",
+    "asset": "illustrazione-andy-magic-spettacolo-di-magia.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-548.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 694"
+  },
+  {
+    "eventId": "la-calza-della-gentilezza-spettacolo-in-bibliote",
+    "title": "La calza della gentilezza – spettacolo in biblioteca",
+    "source": "https://bardonecchia.it/eventi/la-calza-della-gentilezza/",
+    "description": "Spettacolo per il giorno della Befana che racconta come un piccolo gesto gentile possa valere più di un regalo. In biblioteca, per bambini dai 3 anni.",
+    "asset": "illustrazione-la-calza-della-gentilezza-spettacolo-in-bibliote.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 695"
+  },
+  {
+    "eventId": "sabati-favolosi-gli-alieni-sono-tra-noi-alla-sco",
+    "title": "Sabati favolosi – Gli alieni sono tra noi. Alla scoperta del pesce siluro",
+    "source": "https://avigliananotizie.it/gli-eventi-di-gennaio-alla-primo-levi/",
+    "description": "Lettura animata e gioco per scoprire le specie aliene invasive, partendo dal pesce siluro. A cura di Elena Bianco Chinto e Chiara Bellando (progetto Life Predator).",
+    "asset": "illustrazione-sabati-favolosi-gli-alieni-sono-tra-noi-alla-sco.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 696"
+  },
+  {
+    "eventId": "sabati-favolosi-storie-d-inverno",
+    "title": "Sabati favolosi – Storie d'inverno",
+    "source": "https://avigliananotizie.it/gli-eventi-di-gennaio-alla-primo-levi/",
+    "description": "Letture animate dedicate alla stagione fredda, a cura di Stephania Fiorentino.",
+    "asset": "illustrazione-sabati-favolosi-storie-d-inverno.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 697"
+  },
+  {
+    "eventId": "sabati-favolosi-amici",
+    "title": "Sabati favolosi – Amici!",
+    "source": "https://avigliananotizie.it/gli-eventi-di-gennaio-alla-primo-levi/",
+    "description": "Letture animate sull'amicizia e sulla condivisione, a cura di Daria Borra.",
+    "asset": "illustrazione-sabati-favolosi-amici.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-558.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 698"
+  },
+  {
+    "eventId": "laboratori-invernali-in-famiglia-suoni-dalla-pre",
+    "title": "Laboratori invernali in famiglia: Suoni dalla preistoria",
+    "source": "https://www.museopreistoriavaie.it/laboratori-invernali-2026-2027/",
+    "description": "Domenica per famiglie al museo di Vaie: visita alla collezione da toccare e poi laboratorio sui suoni della preistoria, fatto con le tecniche antiche.",
+    "asset": "illustrazione-laboratori-invernali-in-famiglia-suoni-dalla-pre.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-552.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 699"
+  },
+  {
+    "eventId": "lullaby-valdistorie",
+    "title": "Lullaby – VALdiSTORIE",
+    "source": "https://www.valdistorie.it/famiglie/lullaby",
+    "description": "Kosmocomico Teatro porta in scena una chitarra che diventa teatrino: la storia di un bambino che ascolta la musica del mondo attraverso le stagioni, tra canzoni e risate. Dura 45 minuti.",
+    "asset": "illustrazione-lullaby-valdistorie.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-552.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 700"
+  },
+  {
+    "eventId": "pigiami-valdistorie",
+    "title": "Pigiami – VALdiSTORIE",
+    "source": "https://www.valdistorie.it/famiglie/pigiami",
+    "description": "Il classico della Fondazione TRG: due adulti in pigiama tornano bambini giocando con scarpe e vestiti nella stanza da letto, fino a diventare amici. Dura 45 minuti.",
+    "asset": "illustrazione-pigiami-valdistorie.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-552.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 701"
+  },
+  {
+    "eventId": "cenerentola-301-valdistorie",
+    "title": "Cenerentola 301 – VALdiSTORIE",
+    "source": "https://www.valdistorie.it/famiglie/cenerentola-301",
+    "description": "Due burattinai di Burambò provano a raccontare Cenerentola, ma i pupazzi hanno idee proprie e la fiaba prende una piega tutta nuova. Dura 50 minuti.",
+    "asset": "illustrazione-cenerentola-301-valdistorie.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-552.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 702"
+  },
+  {
+    "eventId": "l-elefante-smemorato-e-la-papera-ficcanaso-valdi",
+    "title": "L'elefante smemorato e la papera ficcanaso – VALdiSTORIE",
+    "source": "https://www.valdistorie.it/famiglie/lelefante-smemorato-e-la-papera-ficcanaso",
+    "description": "Un vecchio elefante perde i ricordi e una papera curiosa lo spinge all'avventura: scoprirà che anche i ricordi brutti servono. Spettacolo di Burambò, 50 minuti.",
+    "asset": "illustrazione-l-elefante-smemorato-e-la-papera-ficcanaso-valdi.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-555.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 703"
+  },
+  {
+    "eventId": "fa-natale-fantasy-2026-al-mufant",
+    "title": "Fa' Natale Fantasy 2026 al MUFANT",
+    "source": "https://www.mufant.it/2026/12/12/fa-natale-fantasy-2026/",
+    "description": "Due pomeriggi di festival fantasy al museo, con giochi da tavolo e di ruolo, laboratori, pittura dal vivo e un mercatino tra le sale. C'è anche una parte con incontri e libri pensata per adulti.",
+    "asset": "illustrazione-fa-natale-fantasy-2026-al-mufant.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-555.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 704"
+  },
+  {
+    "eventId": "befana-labs-laboratori-creativi-aspettando-la-be",
+    "title": "Befana Labs – laboratori creativi aspettando la Befana",
+    "source": "https://www.instagram.com/casa.zoe.micro/p/DhQTSlpCVV8/",
+    "description": "Due giornate di laboratori creativi nelle ludoteche Casa Zoe e MicroZoe per aspettare insieme l'arrivo della Befana. La mattina si fa a Casa Zoe, il pomeriggio a MicroZoe.",
+    "asset": "illustrazione-befana-labs-laboratori-creativi-aspettando-la-be.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-555.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 705"
+  },
+  {
+    "eventId": "ciao-pimpa-leggiamo-storie-con-giorgio-scaramuzz",
+    "title": "Ciao, Pimpa! Leggiamo storie con Giorgio Scaramuzzino",
+    "source": "https://www.binariagruppoabele.org/events/pimpa_scaramuzzino/",
+    "description": "Giorgio Scaramuzzino, voce di Armando nel cartone della Pimpa, legge storie della cagnolina a pois. Segue un piccolo laboratorio a cura di Genitori&Figli.",
+    "asset": "illustrazione-ciao-pimpa-leggiamo-storie-con-giorgio-scaramuzz.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-555.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 706"
+  },
+  {
+    "eventId": "ladro-di-uova-day-festa-con-scoiattolo-e-uccello",
+    "title": "Ladro di uova day! Festa con Scoiattolo e Uccello",
+    "source": "https://www.binariagruppoabele.org/events/ladrodiuovaday/",
+    "description": "Una giornata dedicata a Scoiattolo e Uccello per l'uscita del nuovo albo di Alice Hemming e Nicola Slater. Al mattino letture animate e gioco-laboratorio, al pomeriggio tre punti lettura e merenda.",
+    "asset": "illustrazione-ladro-di-uova-day-festa-con-scoiattolo-e-uccello.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-556.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 707"
+  },
+  {
+    "eventId": "pav-kids-strumenti-dal-bosco-pennelli-selvatici",
+    "title": "PAV Kids – Strumenti dal bosco: pennelli selvatici",
+    "source": "https://parcoartevivente.it/pav-kids/",
+    "description": "Laboratorio nel parco del PAV: i bambini raccolgono rametti, erba, foglie e piume e costruiscono pennelli e pennini naturali, poi li provano con colori e pigmenti naturali.",
+    "asset": "illustrazione-pav-kids-strumenti-dal-bosco-pennelli-selvatici.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-556.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 708"
+  },
+  {
+    "eventId": "pav-kids-special-luci-d-artista-il-teatro-delle",
+    "title": "PAV Kids Special – Luci d'Artista: Il Teatro delle Ombre",
+    "source": "https://parcoartevivente.it/pav-kids/",
+    "description": "Laboratorio per grandi e piccoli ispirato al teatro delle ombre di Piero Gilardi: si creano sagome di rami, nervature e reti naturali e le si anima in un racconto di luci e ombre.",
+    "asset": "illustrazione-pav-kids-special-luci-d-artista-il-teatro-delle.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-556.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 709"
+  },
+  {
+    "eventId": "mani-che-giocano-letture-e-laboratorio-con-donat",
+    "title": "Mani che giocano – letture e laboratorio con Donatella Tuberga",
+    "source": "https://www.binariagruppoabele.org/events/tuberga/",
+    "description": "Sabato mattina di letture e gioco con la scrittrice Donatella Tuberga intorno al libro «Abitare un mondo», con un laboratorio artistico sulle mani dedicato alla fratellanza tra i popoli. Serve un adulto accompagnatore.",
+    "asset": "illustrazione-mani-che-giocano-letture-e-laboratorio-con-donat.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-556.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 710"
+  },
+  {
+    "eventId": "festeggia-il-carnevale-in-libreria-letture-e-lab",
+    "title": "Festeggia il Carnevale in libreria – letture e laboratorio di maschere",
+    "source": "https://www.binariagruppoabele.org/events/carnevale_in_libreria/",
+    "description": "Pomeriggio di martedì grasso con l'associazione Semilleros: leggende peruviane, letture a tema e laboratorio di maschere di carta della tradizione. Si viene in maschera.",
+    "asset": "illustrazione-festeggia-il-carnevale-in-libreria-letture-e-lab.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-545.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 711"
+  },
+  {
+    "eventId": "pollicino-show",
+    "title": "Pollicino show",
+    "source": "https://www.teatropinelli.it/event/pollicino-show/",
+    "description": "Pollicino tra boschi e imprevisti, con danza, video e illustrazioni animate (Compagnia Artemis Danza).",
+    "asset": "illustrazione-pollicino-show.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-545.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 712"
+  },
+  {
+    "eventId": "pierino-e-il-lupo",
+    "title": "Pierino e il lupo",
+    "source": "https://www.teatropinelli.it/event/pierino-e-il-lupo/",
+    "description": "Spettacolo della stagione per famiglie del Teatro Pinelli.",
+    "asset": "illustrazione-pierino-e-il-lupo.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-545.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 713"
+  },
+  {
+    "eventId": "aspettando-la-befana-pattinaggio-gratuito-al-pal",
+    "title": "Aspettando la Befana – pattinaggio gratuito al PalaTazzoli",
+    "source": "https://decentramento.comune.torino.it/circoscrizione2/vivere-circoscrizione/eventi/aspettando-befana",
+    "description": "Pattinaggio gratuito sul ghiaccio con istruttori che accolgono famiglie e principianti.",
+    "asset": "illustrazione-aspettando-la-befana-pattinaggio-gratuito-al-pal.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-545.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 714"
+  },
+  {
+    "eventId": "arriva-la-befana-festa-alla-casetta-di-babbo-nat",
+    "title": "Arriva la Befana – festa alla Casetta di Babbo Natale",
+    "source": "https://comune.venariareale.to.it/it/news/immaginaria-2026-il-natale-si-accende-tra-arte-cultura-luci-e-solidarieta?type=1",
+    "description": "La casetta di Babbo Natale passa alla Befana: festa per bambini e famiglie.",
+    "asset": "illustrazione-arriva-la-befana-festa-alla-casetta-di-babbo-nat.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-553.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 715"
+  },
+  {
+    "eventId": "evento-eccezionale-a-binaria-arriva-kristien-aer",
+    "title": "Evento eccezionale! A Binaria arriva Kristien Aertssen",
+    "source": "https://www.binariagruppoabele.org/events/aertssen/",
+    "description": "Incontro con l'illustratrice belga Kristien Aertssen alla libreria per bambini Binaria.",
+    "asset": "illustrazione-evento-eccezionale-a-binaria-arriva-kristien-aer.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-553.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 716"
+  },
+  {
+    "eventId": "siamo-ecosistema-piccolo-laboratorio-ecologista",
+    "title": "Siamo ecosistema – piccolo laboratorio ecologista",
+    "source": "https://www.binariagruppoabele.org/events/balmamion/",
+    "description": "Laboratorio ecologista per «persone piccine e grandi» alla libreria Binaria.",
+    "asset": "illustrazione-siamo-ecosistema-piccolo-laboratorio-ecologista.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-553.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 717"
+  },
+  {
+    "eventId": "befana-in-vetta",
+    "title": "Befana in Vetta",
+    "source": "https://www.facebook.com/photo/?fbid=1606162954889124",
+    "description": "Sulla Rocca di Cavour, lungo il percorso del Presepe in Vetta, arriva la Befana che distribuisce doni e fa animazione per i ragazzi. Il pomeriggio continua alle 15 con «Gofri in Vetta» e alle 15:30 con musiche occitane e danze folk.",
+    "asset": "illustrazione-befana-in-vetta.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-553.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 718"
+  },
+  {
+    "eventId": "arriva-la-befana-parata-eroi-trampolieri-e-gioco",
+    "title": "Arriva la Befana! Parata, eroi, trampolieri e giocoleria",
+    "source": "https://www.torinochristmasvillage.com/",
+    "description": "Per l'Epifania il villaggio di Natale di piazza Solferino accoglie la Befana con una parata di supereroi, trampolieri e giocolieri.",
+    "asset": "illustrazione-arriva-la-befana-parata-eroi-trampolieri-e-gioco.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-544.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 719"
+  },
+  {
+    "eventId": "nel-ripostiglio-di-mastro-geppetto",
+    "title": "Nel ripostiglio di Mastro Geppetto",
+    "source": "https://piemontedalvivo.it/spettacolo/nel-ripostiglio-di-mastro-geppetto/?&blink=cartellone&data=2027/02/13&luogo=cirie-teatro-magnetti&ora=21:00&season=Ciri%C3%A8&type=stagione",
+    "description": "Rilettura ironica di Pinocchio con clown e teatro di figura: dal ripostiglio di Geppetto escono un ciocco di legno, un burattino e perfino un pescecane volante. Uno spettacolo leggero sul rapporto tra genitori e figli.",
+    "asset": "illustrazione-nel-ripostiglio-di-mastro-geppetto.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-544.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 720"
+  },
+  {
+    "eventId": "concert-jouet-concerto-comico-per-voce-e-violonc",
+    "title": "Concert Jouet – concerto comico per voce e violoncello",
+    "source": "https://piemontedalvivo.it/spettacolo/concert-jouet-2/?&blink=cartellone&data=2027/03/06&luogo=cirie-teatro-magnetti&ora=21:00&season=Ciri%C3%A8&type=stagione",
+    "description": "Concerto teatrale comico per voce e violoncello con Paola Lombardo e Paola Torsi: tra imprevisti, gag e improvvisazioni da clown, l'esibizione va fuori dalle righe.",
+    "asset": "illustrazione-concert-jouet-concerto-comico-per-voce-e-violonc.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-544.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 721"
+  },
+  {
+    "eventId": "befana-tra-le-stelle-al-planetario",
+    "title": "Befana tra le stelle al Planetario",
+    "source": "https://www.planetarioditorino.it/natale-al-planetario",
+    "description": "Per l'Epifania il Planetario apre con visita libera al museo interattivo e spettacolo sotto la cupola, in tre turni al giorno. Alle 16 lo spettacolo dal vivo 'Curiosi dallo Spazio' è pensato dai 6 anni.",
+    "asset": "illustrazione-befana-tra-le-stelle-al-planetario.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-544.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 722"
+  },
+  {
+    "eventId": "festa-della-befana-e-falo-in-piazza-san-rocco",
+    "title": "Festa della Befana e falò in piazza San Rocco",
+    "source": "https://www.comune.rivoli.to.it/Vivere-il-Comune/Eventi/Festa-della-Befana-e-il-Falo-in-piazza-San-Rocco",
+    "description": "Alle 16 animazione per bambini con canzoni di Natale, befane in moto e merenda; alle 17 benedizione e accensione del falò.",
+    "asset": "illustrazione-festa-della-befana-e-falo-in-piazza-san-rocco.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-551.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 723"
+  },
+  {
+    "eventId": "la-grande-parata-dei-trampolieri-per-l-epifania",
+    "title": "La grande parata dei trampolieri per l'Epifania",
+    "source": "https://www.comune.chieri.to.it/it/eventi/che-natale-a-chieri-2026",
+    "description": "Parata di trampolieri per le vie del centro di Chieri nel giorno dell'Epifania, presentata come spettacolo per le famiglie. Chiude il programma «Che Natale a Chieri».",
+    "asset": "illustrazione-la-grande-parata-dei-trampolieri-per-l-epifania.png",
+    "generatedOn": "2026-12-28",
+    "prompt": "Style reference: stile-551.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 724"
   }
 ]
