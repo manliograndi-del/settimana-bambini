@@ -21334,7 +21334,7 @@
     {
       "id": "una-fiaba-da-re-a-palazzo-reale",
       "organizationId": "org-somewhere",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-una-fiaba-da-re-a-palazzo-reale.webp",
       "title": "Una Fiaba da Re a Palazzo Reale",
       "category": "Museo",
       "municipality": "Torino",
@@ -25170,7 +25170,7 @@
     {
       "id": "parole-in-volo-con-bombettabook-aspettando-la-be",
       "organizationId": "org-fondazione-tancredi-di-barolo-musli",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-parole-in-volo-con-bombettabook-aspettando-la-be.webp",
       "title": "Parole in volo con BombettaBook – Aspettando la Befana",
       "category": "Lettura",
       "municipality": "Torino",
@@ -25331,7 +25331,7 @@
     {
       "id": "la-befana-del-vigile",
       "organizationId": "org-comune-ivrea",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-la-befana-del-vigile.webp",
       "title": "La Befana del Vigile",
       "category": "Festa",
       "municipality": "Ivrea",
@@ -25393,7 +25393,7 @@
     {
       "id": "la-befana-nel-camino",
       "organizationId": "org-35",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-la-befana-nel-camino.webp",
       "title": "La Befana nel camino",
       "category": "Festa",
       "municipality": "Torino",
@@ -25425,7 +25425,7 @@
     {
       "id": "mercoledi-da-fiaba-letture-ad-alta-voce-in-bibli",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-mercoledi-da-fiaba-letture-ad-alta-voce-in-bibli.webp",
       "title": "Mercoledì da fiaba – letture ad alta voce in biblioteca",
       "category": "Lettura",
       "municipality": "Torino",
@@ -25459,7 +25459,7 @@
     {
       "id": "biblioplay-giochi-da-tavolo-in-biblioteca",
       "organizationId": "org-35",
-      "illustration": "icona-gioco.webp",
+      "illustration": "illustrazione-biblioplay-giochi-da-tavolo-in-biblioteca.webp",
       "title": "BiblioPlay – giochi da tavolo in biblioteca",
       "category": "Gioco e parchi",
       "municipality": "Torino",
@@ -25491,7 +25491,7 @@
     {
       "id": "cavalcando-l-inesistente",
       "organizationId": "org-casa-fools",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-cavalcando-l-inesistente.webp",
       "title": "Cavalcando l'inesistente",
       "category": "Teatro",
       "municipality": "Torino",
@@ -25521,7 +25521,7 @@
     {
       "id": "ballando-con-i-robot-laboratorio-lego-education",
       "organizationId": "org-biblioteca-archimede",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-ballando-con-i-robot-laboratorio-lego-education.webp",
       "title": "Ballando con i robot – laboratorio LEGO Education",
       "category": "Laboratorio",
       "municipality": "Settimo Torinese",
@@ -25553,7 +25553,7 @@
     {
       "id": "ogni-parola-e-illuminata-laboratorio-di-calligra",
       "organizationId": "org-8",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-ogni-parola-e-illuminata-laboratorio-di-calligra.webp",
       "title": "Ogni parola è illuminata – laboratorio di calligrafia per famiglie",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -25585,7 +25585,7 @@
     {
       "id": "la-storia-della-befana-lettura-e-laboratorio-d-a",
       "organizationId": "org-46",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-la-storia-della-befana-lettura-e-laboratorio-d-a.webp",
       "title": "La Storia della Befana – lettura e laboratorio d'argilla",
       "category": "Laboratorio",
       "municipality": "Cambiano",
@@ -25614,7 +25614,7 @@
     {
       "id": "la-regina-delle-nevi-lettura-e-laboratorio-d-arg",
       "organizationId": "org-46",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-la-regina-delle-nevi-lettura-e-laboratorio-d-arg.webp",
       "title": "La Regina delle Nevi – lettura e laboratorio d'argilla",
       "category": "Laboratorio",
       "municipality": "Cambiano",
@@ -25643,7 +25643,7 @@
     {
       "id": "un-mondo-di-giganti-visita-e-laboratorio-per-fam",
       "organizationId": "mrsn-new",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-un-mondo-di-giganti-visita-e-laboratorio-per-fam.webp",
       "title": "Un mondo di giganti – visita e laboratorio per famiglie",
       "category": "Museo",
       "municipality": "Torino",
@@ -25679,7 +25679,7 @@
     {
       "id": "le-voci-del-museo-un-viaggio-tra-versi-canti-e-g",
       "organizationId": "mrsn-new",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-le-voci-del-museo-un-viaggio-tra-versi-canti-e-g.webp",
       "title": "Le voci del museo – un viaggio tra versi, canti e gesti",
       "category": "Museo",
       "municipality": "Torino",
@@ -25711,7 +25711,7 @@
     {
       "id": "merenda-col-mago-natale-bestiale",
       "organizationId": "new-zoom",
-      "illustration": "icona-circo.webp",
+      "illustration": "illustrazione-merenda-col-mago-natale-bestiale.webp",
       "title": "Merenda col mago – Natale Bestiale",
       "category": "Circo",
       "municipality": "Cumiana",
@@ -25745,7 +25745,7 @@
     {
       "id": "happy-new-year-dance-music",
       "organizationId": "new-zoom",
-      "illustration": "icona-musica.webp",
+      "illustration": "illustrazione-happy-new-year-dance-music.webp",
       "title": "Happy New Year – Dance & Music",
       "category": "Musica",
       "municipality": "Cumiana",
@@ -25785,7 +25785,7 @@
     {
       "id": "andy-magic-spettacolo-di-magia",
       "organizationId": "org-bardonecchia-scena-1312",
-      "illustration": "icona-circo.webp",
+      "illustration": "illustrazione-andy-magic-spettacolo-di-magia.webp",
       "title": "Andy Magic – spettacolo di magia",
       "category": "Circo",
       "municipality": "Bardonecchia",
@@ -25814,7 +25814,7 @@
     {
       "id": "la-calza-della-gentilezza-spettacolo-in-bibliote",
       "organizationId": "org-bardonecchia-scena-1312",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-la-calza-della-gentilezza-spettacolo-in-bibliote.webp",
       "title": "La calza della gentilezza – spettacolo in biblioteca",
       "category": "Teatro",
       "municipality": "Bardonecchia",
@@ -25843,7 +25843,7 @@
     {
       "id": "sabati-favolosi-gli-alieni-sono-tra-noi-alla-sco",
       "organizationId": "second-autunno-valigia",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-sabati-favolosi-gli-alieni-sono-tra-noi-alla-sco.webp",
       "title": "Sabati favolosi – Gli alieni sono tra noi. Alla scoperta del pesce siluro",
       "category": "Lettura",
       "municipality": "Avigliana",
@@ -25872,7 +25872,7 @@
     {
       "id": "sabati-favolosi-storie-d-inverno",
       "organizationId": "second-autunno-valigia",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-sabati-favolosi-storie-d-inverno.webp",
       "title": "Sabati favolosi – Storie d'inverno",
       "category": "Lettura",
       "municipality": "Avigliana",
@@ -25901,7 +25901,7 @@
     {
       "id": "sabati-favolosi-amici",
       "organizationId": "second-autunno-valigia",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-sabati-favolosi-amici.webp",
       "title": "Sabati favolosi – Amici!",
       "category": "Lettura",
       "municipality": "Avigliana",
@@ -25930,7 +25930,7 @@
     {
       "id": "laboratori-invernali-in-famiglia-suoni-dalla-pre",
       "organizationId": "org-museo-laboratorio-della-preistoria-di-va",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-laboratori-invernali-in-famiglia-suoni-dalla-pre.webp",
       "title": "Laboratori invernali in famiglia: Suoni dalla preistoria",
       "category": "Museo",
       "municipality": "Vaie",
@@ -25960,7 +25960,7 @@
     {
       "id": "lullaby-valdistorie",
       "organizationId": "org-star-cultura",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-lullaby-valdistorie.webp",
       "title": "Lullaby – VALdiSTORIE",
       "category": "Teatro",
       "municipality": "Condove",
@@ -25992,7 +25992,7 @@
     {
       "id": "pigiami-valdistorie",
       "organizationId": "org-star-cultura",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-pigiami-valdistorie.webp",
       "title": "Pigiami – VALdiSTORIE",
       "category": "Teatro",
       "municipality": "Avigliana",
@@ -26024,7 +26024,7 @@
     {
       "id": "cenerentola-301-valdistorie",
       "organizationId": "org-star-cultura",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-cenerentola-301-valdistorie.webp",
       "title": "Cenerentola 301 – VALdiSTORIE",
       "category": "Teatro",
       "municipality": "Torino",
@@ -26056,7 +26056,7 @@
     {
       "id": "l-elefante-smemorato-e-la-papera-ficcanaso-valdi",
       "organizationId": "org-star-cultura",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-l-elefante-smemorato-e-la-papera-ficcanaso-valdi.webp",
       "title": "L'elefante smemorato e la papera ficcanaso – VALdiSTORIE",
       "category": "Teatro",
       "municipality": "Chiusa di San Michele",
@@ -26088,7 +26088,7 @@
     {
       "id": "fa-natale-fantasy-2026-al-mufant",
       "organizationId": "org-mufant",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-fa-natale-fantasy-2026-al-mufant.webp",
       "title": "Fa' Natale Fantasy 2026 al MUFANT",
       "category": "Festa",
       "municipality": "Torino",
@@ -26122,7 +26122,7 @@
     {
       "id": "befana-labs-laboratori-creativi-aspettando-la-be",
       "organizationId": "org-22",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-befana-labs-laboratori-creativi-aspettando-la-be.webp",
       "title": "Befana Labs – laboratori creativi aspettando la Befana",
       "category": "Laboratorio",
       "municipality": "Moncalieri",
@@ -26160,7 +26160,7 @@
     {
       "id": "ciao-pimpa-leggiamo-storie-con-giorgio-scaramuzz",
       "organizationId": "org-36",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-ciao-pimpa-leggiamo-storie-con-giorgio-scaramuzz.webp",
       "title": "Ciao, Pimpa! Leggiamo storie con Giorgio Scaramuzzino",
       "category": "Lettura",
       "municipality": "Torino",
@@ -26192,7 +26192,7 @@
     {
       "id": "ladro-di-uova-day-festa-con-scoiattolo-e-uccello",
       "organizationId": "org-36",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-ladro-di-uova-day-festa-con-scoiattolo-e-uccello.webp",
       "title": "Ladro di uova day! Festa con Scoiattolo e Uccello",
       "category": "Lettura",
       "municipality": "Torino",
@@ -26222,7 +26222,7 @@
     {
       "id": "pav-kids-strumenti-dal-bosco-pennelli-selvatici",
       "organizationId": "org-7",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-pav-kids-strumenti-dal-bosco-pennelli-selvatici.webp",
       "title": "PAV Kids – Strumenti dal bosco: pennelli selvatici",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -26254,7 +26254,7 @@
     {
       "id": "pav-kids-special-luci-d-artista-il-teatro-delle",
       "organizationId": "org-7",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-pav-kids-special-luci-d-artista-il-teatro-delle.webp",
       "title": "PAV Kids Special – Luci d'Artista: Il Teatro delle Ombre",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -26286,7 +26286,7 @@
     {
       "id": "mani-che-giocano-letture-e-laboratorio-con-donat",
       "organizationId": "org-36",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-mani-che-giocano-letture-e-laboratorio-con-donat.webp",
       "title": "Mani che giocano – letture e laboratorio con Donatella Tuberga",
       "category": "Lettura",
       "municipality": "Torino",
@@ -26318,7 +26318,7 @@
     {
       "id": "festeggia-il-carnevale-in-libreria-letture-e-lab",
       "organizationId": "org-36",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-festeggia-il-carnevale-in-libreria-letture-e-lab.webp",
       "title": "Festeggia il Carnevale in libreria – letture e laboratorio di maschere",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -26350,7 +26350,7 @@
     {
       "id": "pollicino-show",
       "organizationId": "org-teatro-pinelli",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-pollicino-show.webp",
       "title": "Pollicino show",
       "category": "Teatro",
       "municipality": "Cuorgnè",
@@ -26379,7 +26379,7 @@
     {
       "id": "pierino-e-il-lupo",
       "organizationId": "org-teatro-pinelli",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-pierino-e-il-lupo.webp",
       "title": "Pierino e il lupo",
       "category": "Teatro",
       "municipality": "Cuorgnè",
@@ -26408,7 +26408,7 @@
     {
       "id": "aspettando-la-befana-pattinaggio-gratuito-al-pal",
       "organizationId": "org-circoscrizione-2",
-      "illustration": "icona-sport.webp",
+      "illustration": "illustrazione-aspettando-la-befana-pattinaggio-gratuito-al-pal.webp",
       "title": "Aspettando la Befana – pattinaggio gratuito al PalaTazzoli",
       "category": "Sport",
       "municipality": "Torino",
@@ -26442,7 +26442,7 @@
     {
       "id": "arriva-la-befana-festa-alla-casetta-di-babbo-nat",
       "organizationId": "org-proloco-altessano",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-arriva-la-befana-festa-alla-casetta-di-babbo-nat.webp",
       "title": "Arriva la Befana – festa alla Casetta di Babbo Natale",
       "category": "Festa",
       "municipality": "Venaria Reale",
@@ -26474,7 +26474,7 @@
     {
       "id": "evento-eccezionale-a-binaria-arriva-kristien-aer",
       "organizationId": "org-36",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-evento-eccezionale-a-binaria-arriva-kristien-aer.webp",
       "title": "Evento eccezionale! A Binaria arriva Kristien Aertssen",
       "category": "Lettura",
       "municipality": "Torino",
@@ -26506,7 +26506,7 @@
     {
       "id": "siamo-ecosistema-piccolo-laboratorio-ecologista",
       "organizationId": "org-36",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-siamo-ecosistema-piccolo-laboratorio-ecologista.webp",
       "title": "Siamo ecosistema – piccolo laboratorio ecologista",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -26538,7 +26538,7 @@
     {
       "id": "befana-in-vetta",
       "organizationId": "org-vivi-la-rocca",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-befana-in-vetta.webp",
       "title": "Befana in Vetta",
       "category": "Festa",
       "municipality": "Cavour",
@@ -26567,7 +26567,7 @@
     {
       "id": "arriva-la-befana-parata-eroi-trampolieri-e-gioco",
       "organizationId": "org-torino-christmas-village",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-arriva-la-befana-parata-eroi-trampolieri-e-gioco.webp",
       "title": "Arriva la Befana! Parata, eroi, trampolieri e giocoleria",
       "category": "Festa",
       "municipality": "Torino",
@@ -26596,7 +26596,7 @@
     {
       "id": "nel-ripostiglio-di-mastro-geppetto",
       "organizationId": "org-piemonte-dal-vivo-cirie",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-nel-ripostiglio-di-mastro-geppetto.webp",
       "title": "Nel ripostiglio di Mastro Geppetto",
       "category": "Teatro",
       "municipality": "Ciriè",
@@ -26625,7 +26625,7 @@
     {
       "id": "concert-jouet-concerto-comico-per-voce-e-violonc",
       "organizationId": "org-piemonte-dal-vivo-cirie",
-      "illustration": "icona-musica.webp",
+      "illustration": "illustrazione-concert-jouet-concerto-comico-per-voce-e-violonc.webp",
       "title": "Concert Jouet – concerto comico per voce e violoncello",
       "category": "Musica",
       "municipality": "Ciriè",
@@ -26654,7 +26654,7 @@
     {
       "id": "befana-tra-le-stelle-al-planetario",
       "organizationId": "org-infini-to",
-      "illustration": "icona-museo.webp",
+      "illustration": "illustrazione-befana-tra-le-stelle-al-planetario.webp",
       "title": "Befana tra le stelle al Planetario",
       "category": "Museo",
       "municipality": "Pino Torinese",
@@ -26688,7 +26688,7 @@
     {
       "id": "festa-della-befana-e-falo-in-piazza-san-rocco",
       "organizationId": "org-64",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-festa-della-befana-e-falo-in-piazza-san-rocco.webp",
       "title": "Festa della Befana e falò in piazza San Rocco",
       "category": "Festa",
       "municipality": "Rivoli",
@@ -26720,7 +26720,7 @@
     {
       "id": "la-grande-parata-dei-trampolieri-per-l-epifania",
       "organizationId": "org-citta-di-chieri",
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-la-grande-parata-dei-trampolieri-per-l-epifania.webp",
       "title": "La grande parata dei trampolieri per l'Epifania",
       "category": "Festa",
       "municipality": "Chieri",
