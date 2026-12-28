@@ -56,6 +56,10 @@
   45.13593,
   7.76638
  ],
+ "Biblioteca Archimede · piazza Campidoglio 50, Settimo Torinese (TO)": [
+  45.13593,
+  7.76638
+ ],
  "Biblioteca Archimede, anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese": [
   45.13593,
   7.76638
@@ -136,6 +140,7 @@
   45.01564,
   7.64922
  ],
+ "Biblioteca civica di Bardonecchia · viale Bramafam 17, Bardonecchia": null,
  "Biblioteca civica di Collegno · corso Francia 275, Collegno": [
   45.07362,
   7.60453
@@ -160,6 +165,7 @@
   45.09756,
   7.63882
  ],
+ "Biblioteca civica Francesco Cognasso, corso Cincinnato 115, Torino": null,
  "Biblioteca civica Gianni Rodari · via Italia 45, Borgaro Torinese": [
   45.15153,
   7.66063
@@ -320,6 +326,10 @@
   45.05101,
   7.71485
  ],
+ "Casa Fools – Teatro Vanchiglia · via Eusebio Bava 39, Torino": [
+  45.06956,
+  7.70229
+ ],
  "Casa Fools Teatro Vanchiglia · via Eusebio Bava 39, Torino": [
   45.06956,
   7.70229
@@ -340,6 +350,10 @@
   45.0004,
   7.68515
  ],
+ "Casa Zoe (mattina) e MicroZoe (pomeriggio) · Moncalieri": [
+  45.00046,
+  7.68475
+ ],
  "Cascina Roccafranca · via Rubino 45, Torino": [
   45.0411,
   7.62454
@@ -347,6 +361,10 @@
  "Casetta degli Ecovolontari, Parco Porporati · Grugliasco": [
   45.06805,
   7.57762
+ ],
+ "Casetta di Babbo Natale · via Andrea Mensa 34, Venaria Reale": [
+  45.13507,
+  7.62634
  ],
  "Castello Cavour · piazza Visconti Venosta 2, Santena": [
   44.94916,
@@ -516,6 +534,7 @@
   45.0574,
   7.65233
  ],
+ "Forno comunale, via Bruino, frazione Rivera, Almese (TO)": null,
  "Gallerie d'Italia · piazza San Carlo 156, Torino": [
   45.0683,
   7.68233
@@ -525,6 +544,10 @@
   7.68233
  ],
  "GAM – Galleria Civica d'Arte Moderna e Contemporanea · via Magenta 31, Torino": [
+  45.06517,
+  7.66918
+ ],
+ "GAM · via Magenta 31, Torino": [
   45.06517,
   7.66918
  ],
@@ -617,7 +640,15 @@
   45.1425,
   7.75446
  ],
+ "MUFANT · piazza Riccardo Valla 5, Torino": [
+  45.10707,
+  7.69144
+ ],
  "Munlab Ecomuseo dell'Argilla · via Camporelle 50, Cambiano": [
+  44.97701,
+  7.78706
+ ],
+ "Munlab Ecomuseo dell'Argilla · via Camporelle 50, Cambiano (TO)": [
   44.97701,
   7.78706
  ],
@@ -657,6 +688,10 @@
   45.0958,
   7.2935
  ],
+ "Museo Laboratorio della Preistoria · via San Pancrazio 4, Vaie": [
+  45.10141,
+  7.28845
+ ],
  "Museo Laboratorio della Preistoria · via San Pancrazio 4, Vaie (TO)": [
   45.10141,
   7.28845
@@ -664,6 +699,10 @@
  "Museo Lavazza · Nuvola Lavazza, via Bologna 32, Torino": [
   45.08036,
   7.69215
+ ],
+ "Museo Nazionale del Cinema (Mole Antonelliana), Aula Paideia, via Montebello 20, Torino": [
+  45.06911,
+  7.69297
  ],
  "Museo Nazionale del Cinema, Aula Paideia · Mole Antonelliana, via Montebello 20, Torino": [
   45.06899,
@@ -733,7 +772,15 @@
   45.10244,
   7.52903
  ],
+ "PalaTazzoli · via Sanremo 67, Torino": [
+  44.94319,
+  7.6674
+ ],
  "Palazzina di Caccia di Stupinigi · piazza Principe Amedeo 7, Nichelino": [
+  44.99559,
+  7.60577
+ ],
+ "Palazzina di Caccia di Stupinigi · piazza Principe Amedeo 7, Nichelino (TO)": [
   44.99559,
   7.60577
  ],
@@ -745,6 +792,10 @@
   44.99559,
   7.60577
  ],
+ "Palazzo Barolo, Salone d'Onore · via Corte d'Appello 20/F, Torino": [
+  45.07006,
+  7.68564
+ ],
  "Palazzo Carignano – Appartamento dei Principi · via Accademia delle Scienze 5, Torino (ritrovo in biglietteria)": [
   45.06921,
   7.68545
@@ -753,6 +804,8 @@
   45.07297,
   7.68149
  ],
+ "Palazzo delle Feste, Sala Viglione · piazza Valle Stretta 4, Bardonecchia": null,
+ "Palazzo delle Feste, Sala Viglione, piazza Valle Stretta 4, Bardonecchia (TO)": null,
  "Palazzo Madama · piazza Castello, Torino": [
   45.07033,
   7.68541
@@ -776,6 +829,10 @@
  "Parco La Mandria · Cascina Brero, via Scodeggio 197/A, Venaria Reale": [
   45.14432,
   7.61852
+ ],
+ "Partenza da CAMERA · via delle Rosine 18, Torino; arrivo alle Gallerie d’Italia": [
+  45.06522,
+  7.6866
  ],
  "Partenza da corso Martiri della Libertà, arrivo in Borgo Loreto · Ciriè (TO)": [
   45.22036,
@@ -808,6 +865,10 @@
  "Piazza della Liberazione (Savonera) · Collegno": [
   45.07755,
   7.57243
+ ],
+ "Piazza di Città · Ivrea": [
+  45.4518,
+  7.89325
  ],
  "Piazza di Città, davanti al Municipio · Ivrea": [
   45.4518,
@@ -869,6 +930,10 @@
   45.07059,
   7.68796
  ],
+ "Piccolo Regio Puccini · piazza Castello 215, Torino": [
+  45.07059,
+  7.68796
+ ],
  "Pinacoteca Agnelli · Lingotto, via Nizza 262/103, Torino": [
   45.03237,
   7.66614
@@ -904,6 +969,10 @@
  "Portineria di quartiere Villaggio Dora · piazza Europa Unita 1, Collegno": [
   45.09075,
   7.56991
+ ],
+ "Punto bibliotecario via Negarville · via Celeste Negarville 30/8, Torino": [
+  45.01912,
+  7.60792
  ],
  "Punto di servizio bibliotecario I ragazzi e le ragazze di Utøya · via Zumaglia 39, Torino": [
   45.08013,
@@ -949,6 +1018,10 @@
  "Salone Cruto (ex Opificio Cruto) · via Matteotti 2, Alpignano": [
   45.09791,
   7.52587
+ ],
+ "Salone Polivalente Ex Società Operaia · via General Cantore 14, Chiusa di San Michele (TO)": [
+  45.10211,
+  7.32645
  ],
  "Sant'Anna · via Brione 40, Torino": [
   45.07865,
@@ -1030,6 +1103,14 @@
   45.14279,
   7.77661
  ],
+ "Teatro Comunale · piazza Martiri della Libertà 13, Condove (TO)": [
+  45.11703,
+  7.31192
+ ],
+ "Teatro Comunale Tullio Pinelli · via Costantino Nigra, Cuorgnè (TO)": [
+  45.39156,
+  7.64849
+ ],
  "Teatro della Concordia · corso Puccini, Venaria Reale": [
   45.11639,
   7.62303
@@ -1037,6 +1118,18 @@
  "Teatro Educatorio della Provvidenza · corso Govone 16, Torino": [
   45.06027,
   7.66387
+ ],
+ "Teatro Fassino · via IV Novembre 19, Avigliana (TO)": [
+  45.08555,
+  7.39427
+ ],
+ "Teatro Il Mulino · via Riva Po 9, Piossasco (TO)": [
+  44.98636,
+  7.46427
+ ],
+ "Teatro Magnetti, via Cavour 28, Ciriè (TO)": [
+  45.23595,
+  7.6051
  ],
  "Teatro Monterosa · via Brandizzo 65, Torino": [
   45.09102,
@@ -1049,6 +1142,10 @@
  "Teatro Principessa Isabella · via Verolengo 212, Torino": [
   45.0951,
   7.64927
+ ],
+ "Teatro Provvidenza · via Asinari di Bernezzo 34, Torino": [
+  45.07939,
+  7.63609
  ],
  "Teatro Regio · piazza Castello 215, Torino": [
   45.07059,
@@ -1078,6 +1175,10 @@
   45.08184,
   7.62629
  ],
+ "Tendone al Parco della Pellerina · corso Lecce, Torino": [
+  45.08137,
+  7.64757
+ ],
  "The Place Torino (3° piano di Green Pea) · via Ermanno Fenoglietti 20, Torino": [
   45.03482,
   7.66731
@@ -1085,6 +1186,10 @@
  "Ufficio Turistico · piazza Lantelme, Pragelato": [
   45.01499,
   6.94223
+ ],
+ "Vetta della Rocca · Cavour (TO)": [
+  44.7855,
+  7.37384
  ],
  "Via al Castello 8, Rivoli": [
   45.0711,
