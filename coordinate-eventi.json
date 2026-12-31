@@ -51,6 +51,11 @@
   45.07127,
   7.6803
  ],
+ "Bibliobus 1 – sosta di piazza Santa Giulia, Torino": [
+  45.06965,
+  7.69951
+ ],
+ "Bibliobus 1 – sosta di via Osasco 19/A, Torino": null,
  "Bibliobus delle Biblioteche civiche · soste diverse (vedi descrizione), Torino": null,
  "Biblioteca Archimede · piazza Campidoglio 50, Settimo Torinese": [
   45.13593,
@@ -61,6 +66,10 @@
   7.76638
  ],
  "Biblioteca Archimede, anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese": [
+  45.13593,
+  7.76638
+ ],
+ "Biblioteca Archimede, Anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese": [
   45.13593,
   7.76638
  ],
@@ -233,6 +242,10 @@
  "Biblioteca della Regione Piemonte «Umberto Eco» · via Confienza 14, Torino": [
   45.06843,
   7.67542
+ ],
+ "Biblioteca di Sestriere · via Pinerolo 19, Sestriere": [
+  45.06667,
+  7.63975
  ],
  "Biblioteca MezzeLune · piazza Carlo Freguglia, Torino (Cavoretto)": [
   45.02927,
@@ -612,6 +625,10 @@
   45.01334,
   7.82118
  ],
+ "MAcA – Museo A come Ambiente · corso Umbria 90, Torino": [
+  45.09006,
+  7.6637
+ ],
  "MAcA · corso Umbria 90, Torino": [
   45.09006,
   7.6637
@@ -986,6 +1003,10 @@
   45.08013,
   7.6437
  ],
+ "Punto di servizio bibliotecario Rita Atria · strada San Mauro 26/a, Torino": [
+  45.09972,
+  7.72647
+ ],
  "Punto di servizio bibliotecario Rita Atria · Torino": null,
  "Punto di servizio bibliotecario via Negarville · via Celeste Negarville 30/8, Torino": [
   45.01912,
@@ -1110,6 +1131,10 @@
  "Teatro Civico Garybaldi · via Partigiani 4, Settimo Torinese": [
   45.14279,
   7.77661
+ ],
+ "Teatro Colosseo · via Madama Cristina 71, Torino": [
+  45.05233,
+  7.67932
  ],
  "Teatro Comunale · piazza Martiri della Libertà 13, Condove (TO)": [
   45.11703,

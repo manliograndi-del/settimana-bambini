@@ -2974,14 +2974,14 @@
       "costLabel": "Show 5 € a visitatore pagante; 0–4 anni gratis (biglietto separato dall'ingresso al museo)",
       "costBand": "low",
       "booking": "Online consigliata (pulsante 'Prenota online')",
-      "url": "https://www.mu-ch.it/evento/chimici-ignoti-24-ottobre-2026-much/",
+      "url": "https://www.mu-ch.it/evento/show-scientifico-chimici-ignoti-9-gennaio-2027-much/",
       "description": "Un gioco a quiz sulla chimica in cui i concorrenti devono abbinare gli elementi della tavola periodica alle loro caratteristiche più strane. Indizi, l'aiuto di un esperto e curiosità per conoscere le proprietà degli elementi.",
       "discoverySources": [
         "https://www.mu-ch.it/programmazione/"
       ],
       "verificationMethod": "Pagina originale dell’organizzatore letta il 19 ottobre 2026. Note: Età massima non indicata. Prezzo dalla pagina Biglietti.",
       "status": "published",
-      "verifiedAt": "2026-11-21",
+      "verifiedAt": "2026-12-31",
       "verifiedBy": "Ricerca assistita su fonte originale",
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
@@ -2992,13 +2992,21 @@
         "2026-11-14T15:00:00+01:00",
         "2026-11-15T15:00:00+01:00",
         "2026-12-05T15:00:00+01:00",
-        "2026-12-06T15:00:00+01:00"
+        "2026-12-06T15:00:00+01:00",
+        "2027-01-09T15:00:00+01:00",
+        "2027-01-10T15:00:00+01:00",
+        "2027-01-30T15:00:00+01:00",
+        "2027-01-31T15:00:00+01:00"
       ],
       "occurrenceEnds": {
         "2026-10-24T15:00:00+02:00": "2026-10-24T16:00:00+02:00",
         "2026-10-25T15:00:00+01:00": "2026-10-25T16:00:00+01:00",
         "2026-12-05T15:00:00+01:00": "2026-12-05T16:00:00+01:00",
-        "2026-12-06T15:00:00+01:00": "2026-12-06T16:00:00+01:00"
+        "2026-12-06T15:00:00+01:00": "2026-12-06T16:00:00+01:00",
+        "2027-01-09T15:00:00+01:00": "2027-01-09T16:00:00+01:00",
+        "2027-01-10T15:00:00+01:00": "2027-01-10T16:00:00+01:00",
+        "2027-01-30T15:00:00+01:00": "2027-01-30T16:00:00+01:00",
+        "2027-01-31T15:00:00+01:00": "2027-01-31T16:00:00+01:00"
       },
       "startsAt": "2026-10-24T15:00:00+02:00"
     },
@@ -6157,7 +6165,7 @@
       "costLabel": "Non indicato",
       "costBand": "unknown",
       "booking": "Non indicata",
-      "url": "https://www.bibliotecarchimede.it/lora-del-racconto-novembre-2026/",
+      "url": "https://www.bibliotecarchimede.it/lora-del-racconto-gennaio-2027/",
       "description": "Letture ad alta voce pensate per i più piccoli, da 0 a 2 anni, insieme ai loro genitori. Un momento tranquillo in biblioteca per scoprire i primi libri.",
       "discoverySources": [
         "https://www.cultura0-6.it/lora-del-racconto-2026/"
@@ -6167,11 +6175,12 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-12T17:00:00+01:00",
-        "2026-12-10T17:00:00+01:00"
+        "2026-12-10T17:00:00+01:00",
+        "2027-01-07T17:00:00+01:00"
       ],
       "startsAt": "2026-11-12T17:00:00+01:00"
     },
@@ -6783,7 +6792,7 @@
       "costLabel": "Non indicato (attività di biblioteca)",
       "costBand": "unknown",
       "booking": "Info: 011 01137570",
-      "url": "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf",
+      "url": "https://bct.comune.torino.it/eventi-attivita/storie-da-raccontare-15",
       "description": "Letture ad alta voce per i più piccoli il sabato mattina, con il personale della biblioteca e i volontari del Servizio Civile.",
       "discoverySources": [
         "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf"
@@ -6793,16 +6802,22 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-07T10:30:00+01:00",
         "2026-11-14T10:30:00+01:00",
         "2026-11-28T10:30:00+01:00",
         "2026-12-05T10:30:00+01:00",
-        "2026-12-12T10:30:00+01:00"
+        "2026-12-12T10:30:00+01:00",
+        "2027-01-09T10:30:00+01:00",
+        "2027-01-30T10:30:00+01:00"
       ],
-      "startsAt": "2026-11-07T10:30:00+01:00"
+      "startsAt": "2026-11-07T10:30:00+01:00",
+      "occurrenceEnds": {
+        "2027-01-09T10:30:00+01:00": "2027-01-09T11:45:00+01:00",
+        "2027-01-30T10:30:00+01:00": "2027-01-30T11:45:00+01:00"
+      }
     },
     {
       "id": "la-magia-della-lettura-ad-alta-voce-geisser",
@@ -7145,7 +7160,7 @@
       "costLabel": "Non indicato (attività di biblioteca)",
       "costBand": "unknown",
       "booking": "Info: 011 01126720",
-      "url": "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf",
+      "url": "https://bct.comune.torino.it/eventi-attivita/viaggiando-tra-le-storie-2",
       "description": "Letture di albi illustrati per bambini da 3 a 6 anni, a cura delle volontarie LaAV.",
       "discoverySources": [
         "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf"
@@ -7155,13 +7170,17 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-12T17:00:00+01:00",
-        "2026-12-10T17:00:00+01:00"
+        "2026-12-10T17:00:00+01:00",
+        "2027-01-14T17:00:00+01:00"
       ],
-      "startsAt": "2026-11-12T17:00:00+01:00"
+      "startsAt": "2026-11-12T17:00:00+01:00",
+      "occurrenceEnds": {
+        "2027-01-14T17:00:00+01:00": "2027-01-14T18:00:00+01:00"
+      }
     },
     {
       "id": "sabato-quante-storie-carluccio",
@@ -7177,7 +7196,7 @@
       "costLabel": "Non indicato (attività di biblioteca)",
       "costBand": "unknown",
       "booking": "Info: 011 01126720",
-      "url": "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf",
+      "url": "https://bct.comune.torino.it/eventi-attivita/sabato-quante-storie-2",
       "description": "Storie e filastrocche il sabato mattina con la famiglia, a cura delle volontarie LaAV.",
       "discoverySources": [
         "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf"
@@ -7187,13 +7206,17 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-14T10:30:00+01:00",
-        "2026-12-12T10:30:00+01:00"
+        "2026-12-12T10:30:00+01:00",
+        "2027-01-16T10:30:00+01:00"
       ],
-      "startsAt": "2026-11-14T10:30:00+01:00"
+      "startsAt": "2026-11-14T10:30:00+01:00",
+      "occurrenceEnds": {
+        "2027-01-16T10:30:00+01:00": "2027-01-16T11:30:00+01:00"
+      }
     },
     {
       "id": "crear-leggendo-carluccio",
@@ -7209,7 +7232,7 @@
       "costLabel": "Non indicato (attività di biblioteca)",
       "costBand": "unknown",
       "booking": "Obbligatoria: 011 01126720 o biblioteca.carluccio@comune.torino.it",
-      "url": "https://bct.comune.torino.it/eventi-attivita/crear-leggendo-4",
+      "url": "https://bct.comune.torino.it/eventi-attivita/crear-leggendo-5",
       "description": "Letture e un laboratorio creativo a tema, a cura di Roberta Di Martino con i volontari del Servizio Civile.",
       "discoverySources": [
         "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf"
@@ -7219,15 +7242,17 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-21T10:30:00+01:00",
-        "2026-12-19T11:00:00+01:00"
+        "2026-12-19T11:00:00+01:00",
+        "2027-01-30T11:00:00+01:00"
       ],
       "startsAt": "2026-11-21T10:30:00+01:00",
       "occurrenceEnds": {
-        "2026-12-19T11:00:00+01:00": "2026-12-19T12:30:00+01:00"
+        "2026-12-19T11:00:00+01:00": "2026-12-19T12:30:00+01:00",
+        "2027-01-30T11:00:00+01:00": "2027-01-30T12:00:00+01:00"
       }
     },
     {
@@ -7279,7 +7304,7 @@
       "costLabel": "Non indicato (attività di biblioteca)",
       "costBand": "unknown",
       "booking": "Info e prenotazioni: 011 01128485",
-      "url": "https://bct.comune.torino.it/eventi-attivita/piccoli-racconti-0-3-anni",
+      "url": "https://bct.comune.torino.it/eventi-attivita/piccoli-racconti-0-3-anni-6",
       "description": "Attività con le storie per i più piccoli, ogni secondo mercoledì del mese, a cura di Maria Carbone.",
       "discoverySources": [
         "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf"
@@ -7289,15 +7314,17 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-23",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-11T16:30:00+01:00",
-        "2026-12-09T16:30:00+01:00"
+        "2026-12-09T16:30:00+01:00",
+        "2027-01-13T16:30:00+01:00"
       ],
       "startsAt": "2026-11-11T16:30:00+01:00",
       "occurrenceEnds": {
-        "2026-12-09T16:30:00+01:00": "2026-12-09T17:30:00+01:00"
+        "2026-12-09T16:30:00+01:00": "2026-12-09T17:30:00+01:00",
+        "2027-01-13T16:30:00+01:00": "2027-01-13T17:30:00+01:00"
       }
     },
     {
@@ -7314,7 +7341,7 @@
       "costLabel": "Non indicato (attività di biblioteca)",
       "costBand": "unknown",
       "booking": "Info e prenotazioni: 011 01128485",
-      "url": "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf",
+      "url": "https://bct.comune.torino.it/eventi-attivita/in-biblioteca-si-legge-e-poi-1",
       "description": "Letture ad alta voce e un laboratorio creativo a tema, a cura di Roberta Di Martino e della volontaria del Servizio Civile.",
       "discoverySources": [
         "https://bct.comune.torino.it/sites/default/files/articoli/2026-10/In_Biblioteca_Novembre_2026.pdf"
@@ -7324,13 +7351,17 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-11-26T17:00:00+01:00",
-        "2026-12-17T17:00:00+01:00"
+        "2026-12-17T17:00:00+01:00",
+        "2027-01-28T17:00:00+01:00"
       ],
-      "startsAt": "2026-11-26T17:00:00+01:00"
+      "startsAt": "2026-11-26T17:00:00+01:00",
+      "occurrenceEnds": {
+        "2027-01-28T17:00:00+01:00": "2027-01-28T18:00:00+01:00"
+      }
     },
     {
       "municipality": "Torino",
@@ -15163,7 +15194,7 @@
       "costLabel": "Non indicato (attività di biblioteca)",
       "costBand": "unknown",
       "booking": "Info e prenotazioni: 011 01128485",
-      "url": "https://bct.comune.torino.it/sites/default/files/articoli/2026-11/Web_2026_12_3_0.pdf",
+      "url": "https://bct.comune.torino.it/eventi-attivita/e-poi-cosa-succede-0",
       "description": "Albi illustrati, filastrocche e attività a tema con la volontaria del Servizio Civile.",
       "discoverySources": [
         "https://bct.comune.torino.it/sites/default/files/articoli/2026-11/Web_2026_12_3_0.pdf"
@@ -15173,13 +15204,19 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-12-03T17:00:00+01:00",
-        "2026-12-10T17:00:00+01:00"
+        "2026-12-10T17:00:00+01:00",
+        "2027-01-14T17:00:00+01:00",
+        "2027-01-21T17:00:00+01:00"
       ],
-      "startsAt": "2026-12-03T17:00:00+01:00"
+      "startsAt": "2026-12-03T17:00:00+01:00",
+      "occurrenceEnds": {
+        "2027-01-14T17:00:00+01:00": "2027-01-14T18:30:00+01:00",
+        "2027-01-21T17:00:00+01:00": "2027-01-21T18:30:00+01:00"
+      }
     },
     {
       "id": "i-colori-dell-autunno-negarville",
@@ -23433,11 +23470,15 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-17",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-12-19T11:00:00+01:00",
-        "2026-12-19T15:00:00+01:00"
+        "2026-12-19T15:00:00+01:00",
+        "2027-01-16T11:00:00+01:00",
+        "2027-01-16T15:00:00+01:00",
+        "2027-01-17T11:00:00+01:00",
+        "2027-01-17T15:00:00+01:00"
       ],
       "startsAt": "2026-12-19T11:00:00+01:00"
     },
@@ -26744,6 +26785,510 @@
       "occurrences": [
         "2027-01-06T16:00:00+01:00"
       ],
+      "startsAt": "2027-01-06T16:00:00+01:00"
+    },
+    {
+      "id": "piccole-letture-ad-un-passo-dalla-scuola",
+      "organizationId": "org-35",
+      "illustration": "icona-lettura.webp",
+      "title": "Piccole letture… ad un passo dalla scuola",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Punto di servizio bibliotecario Rita Atria · strada San Mauro 26/a, Torino",
+      "ageMinMonths": 0,
+      "ageMaxMonths": 83,
+      "ageLabel": "0–6 anni",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://bct.comune.torino.it/eventi-attivita/piccole-letture-ad-un-passo-dalla-scuola",
+      "description": "Ogni lunedì pomeriggio letture ad alta voce per bambine e bambini da 0 a 6 anni e le loro famiglie, con il personale della biblioteca e i volontari del Servizio Civile.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-11T16:30:00+01:00",
+        "2027-01-18T16:30:00+01:00",
+        "2027-01-25T16:30:00+01:00",
+        "2027-02-01T16:30:00+01:00",
+        "2027-02-08T16:30:00+01:00",
+        "2027-02-15T16:30:00+01:00",
+        "2027-02-22T16:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-11T16:30:00+01:00": "2027-01-11T17:30:00+01:00",
+        "2027-01-18T16:30:00+01:00": "2027-01-18T17:30:00+01:00",
+        "2027-01-25T16:30:00+01:00": "2027-01-25T17:30:00+01:00",
+        "2027-02-01T16:30:00+01:00": "2027-02-01T17:30:00+01:00",
+        "2027-02-08T16:30:00+01:00": "2027-02-08T17:30:00+01:00",
+        "2027-02-15T16:30:00+01:00": "2027-02-15T17:30:00+01:00",
+        "2027-02-22T16:30:00+01:00": "2027-02-22T17:30:00+01:00"
+      },
+      "startsAt": "2027-01-11T16:30:00+01:00"
+    },
+    {
+      "id": "dov-e-finito-l-uovonero-letture-0-6-anni",
+      "organizationId": "org-35",
+      "illustration": "icona-lettura.webp",
+      "title": "Dov'è finito l'uovonero? – letture 0-6 anni",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Biblioteca civica Villa Amoretti · corso Orbassano 200, Torino",
+      "ageMinMonths": 0,
+      "ageMaxMonths": 83,
+      "ageLabel": "0–6 anni (ore 10: 0-3 anni; ore 11: 4-6 anni)",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://bct.comune.torino.it/eventi-attivita/dove-finito-luovonero",
+      "description": "Letture ad alta voce per bambini e famiglie: alle 10 per la fascia 0-3 anni, alle 11 per i 4-6 anni, con le volontarie del Servizio Civile.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-16T10:00:00+01:00",
+        "2027-01-16T11:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-16T10:00:00+01:00": "2027-01-16T11:00:00+01:00",
+        "2027-01-16T11:00:00+01:00": "2027-01-16T12:00:00+01:00"
+      },
+      "startsAt": "2027-01-16T10:00:00+01:00"
+    },
+    {
+      "id": "cinema-in-famiglia-film-d-animazione-in-bibliote",
+      "organizationId": "org-35",
+      "illustration": "illustrazione-al-cinema-in-famiglia-calvino.webp",
+      "title": "Cinema in famiglia – film d'animazione in biblioteca",
+      "category": "Cinema",
+      "municipality": "Torino",
+      "venue": "Biblioteca civica Cesare Pavese · via Candiolo 79, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Bambini e famiglie",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://bct.comune.torino.it/eventi-attivita/cinema-in-famiglia-1",
+      "description": "Proiezione di un film d'animazione per grandi e piccoli in biblioteca; il titolo si scopre sul posto.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-23T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-23T10:30:00+01:00": "2027-01-23T12:00:00+01:00"
+      },
+      "startsAt": "2027-01-23T10:30:00+01:00"
+    },
+    {
+      "id": "abbasso-i-muri-letture-sul-bibliobus-piazza-sant",
+      "organizationId": "org-35",
+      "illustration": "icona-lettura.webp",
+      "title": "Abbasso i muri – letture sul Bibliobus (piazza Santa Giulia)",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Bibliobus 1 – sosta di piazza Santa Giulia, Torino",
+      "ageMinMonths": 36,
+      "ageMaxMonths": null,
+      "ageLabel": "dai 3 anni",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://bct.comune.torino.it/eventi-attivita/abbasso-i-muri",
+      "description": "Per il Giorno della Memoria, letture sul Bibliobus con storie che insegnano a costruire ponti invece di muri, per bambini dai 3 anni.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-25T17:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-25T17:00:00+01:00": "2027-01-25T18:00:00+01:00"
+      },
+      "startsAt": "2027-01-25T17:00:00+01:00"
+    },
+    {
+      "id": "abbasso-i-muri-letture-sul-bibliobus-via-osasco",
+      "organizationId": "org-35",
+      "illustration": "icona-lettura.webp",
+      "title": "Abbasso i muri – letture sul Bibliobus (via Osasco)",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Bibliobus 1 – sosta di via Osasco 19/A, Torino",
+      "ageMinMonths": 36,
+      "ageMaxMonths": null,
+      "ageLabel": "dai 3 anni",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://bct.comune.torino.it/eventi-attivita/abbasso-i-muri-0",
+      "description": "Per il Giorno della Memoria, letture sul Bibliobus con storie che insegnano a costruire ponti invece di muri, per bambini dai 3 anni.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-28T17:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-28T17:00:00+01:00": "2027-01-28T18:00:00+01:00"
+      },
+      "startsAt": "2027-01-28T17:00:00+01:00"
+    },
+    {
+      "id": "alla-scoperta-delle-terre-di-mezzo-letture-0-6-a",
+      "organizationId": "org-35",
+      "illustration": "icona-lettura.webp",
+      "title": "Alla scoperta delle Terre di Mezzo – letture 0-6 anni",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Biblioteca civica Villa Amoretti · corso Orbassano 200, Torino",
+      "ageMinMonths": 0,
+      "ageMaxMonths": 83,
+      "ageLabel": "0–6 anni (ore 10: 0-3 anni; ore 11: 4-6 anni)",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://bct.comune.torino.it/eventi-attivita/alla-scoperta-delle-terre-di-mezzo",
+      "description": "Letture ad alta voce per bambini e famiglie: alle 10 per i piccoli 0-3 anni, alle 11 per i 4-6 anni, con le volontarie del Servizio Civile.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "limited_series",
+      "occurrences": [
+        "2027-01-30T10:00:00+01:00",
+        "2027-01-30T11:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-30T10:00:00+01:00": "2027-01-30T11:00:00+01:00",
+        "2027-01-30T11:00:00+01:00": "2027-01-30T12:00:00+01:00"
+      },
+      "startsAt": "2027-01-30T10:00:00+01:00"
+    },
+    {
+      "id": "la-magia-del-kamishibai",
+      "organizationId": "org-35",
+      "illustration": "icona-lettura.webp",
+      "title": "La magia del Kamishibai",
+      "category": "Lettura",
+      "municipality": "Torino",
+      "venue": "Biblioteca civica Italo Calvino · lungo Dora Agrigento 94, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Bambini e famiglie",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://bct.comune.torino.it/eventi-attivita/la-magia-del-kamishibai",
+      "description": "Lettura animata con il kamishibai, il teatrino di legno giapponese dove le storie scorrono per immagini, accompagnata da musica.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-30T10:30:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-30T10:30:00+01:00": "2027-01-30T12:00:00+01:00"
+      },
+      "startsAt": "2027-01-30T10:30:00+01:00"
+    },
+    {
+      "id": "letture-della-befana",
+      "organizationId": "org-comune-sestriere",
+      "illustration": "icona-lettura.webp",
+      "title": "Letture della Befana",
+      "category": "Lettura",
+      "municipality": "Sestriere",
+      "venue": "Biblioteca di Sestriere · via Pinerolo 19, Sestriere",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Gratuito",
+      "costBand": "free",
+      "booking": "Non indicata",
+      "url": "https://www.comune.sestriere.to.it/it-it/novita/avvisi/2026/news-comunicati-stampa/sestriere-aggiornamento-calendario-appuntamenti-ed-eventi-festivita-natalizie-412047-1-d0d51cac520fc2b04d4c7a301e74cf75",
+      "description": "Pomeriggio di letture a tema Befana nella biblioteca di Sestriere, con distribuzione di caramelle da parte della Pro Loco.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-04T17:00:00+01:00"
+      ],
+      "startsAt": "2027-01-04T17:00:00+01:00"
+    },
+    {
+      "id": "roby-jenny-e-lorenzist-modalita-teatro-la-sfida",
+      "organizationId": "org-teatro-colosseo",
+      "illustration": "icona-teatro.webp",
+      "title": "Roby, Jenny e Lorenzist – Modalità Teatro: La Sfida",
+      "category": "Teatro",
+      "municipality": "Torino",
+      "venue": "Teatro Colosseo · via Madama Cristina 71, Torino",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Non indicato",
+      "costBand": "unknown",
+      "booking": "Biglietti su TicketOne o alla biglietteria del teatro; minori fino a 14 anni accompagnati da un adulto con biglietto",
+      "url": "https://www.teatrocolosseo.it/stagione/2027-01-09/2027-01-09/Roby--Jenny-E-Lorenzist",
+      "description": "Spettacolo dal vivo dei creator Roby, Jenny e Lorenzist, nati su Roblox: giochi, sfide e interazione con il pubblico di bambini e ragazzi.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-09T15:00:00+01:00"
+      ],
+      "startsAt": "2027-01-09T15:00:00+01:00"
+    },
+    {
+      "id": "racconti-freddi-anzi-ghiacciati-letture-dai-3-an",
+      "organizationId": "org-biblioteca-archimede",
+      "illustration": "illustrazione-l-ora-del-racconto-letture-per-famiglie.webp",
+      "title": "Racconti freddi… anzi, ghiacciati – letture dai 3 anni",
+      "category": "Lettura",
+      "municipality": "Settimo Torinese",
+      "venue": "Biblioteca Archimede, Anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese",
+      "ageMinMonths": 36,
+      "ageMaxMonths": null,
+      "ageLabel": "dai 3 anni",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Info e prenotazioni su cultura0-6.it; info@bibliotecarchimede.it, 011 8028722",
+      "url": "https://www.bibliotecarchimede.it/lora-del-racconto-gennaio-2027/",
+      "description": "Letture a tema inverno a cura dei volontari lettori.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-14T17:00:00+01:00"
+      ],
+      "startsAt": "2027-01-14T17:00:00+01:00"
+    },
+    {
+      "id": "quante-domande-lettura-e-laboratorio",
+      "organizationId": "org-biblioteca-archimede",
+      "illustration": "illustrazione-l-ora-del-racconto-letture-per-famiglie.webp",
+      "title": "Quante domande – lettura e laboratorio",
+      "category": "Lettura",
+      "municipality": "Settimo Torinese",
+      "venue": "Biblioteca Archimede, Anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Info e prenotazioni su cultura0-6.it; info@bibliotecarchimede.it, 011 8028722",
+      "url": "https://www.bibliotecarchimede.it/lora-del-racconto-gennaio-2027/",
+      "description": "Lettura e laboratorio creativo sulla curiosità dei bambini, a cura del Servizio Civile Universale.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-21T17:00:00+01:00"
+      ],
+      "startsAt": "2027-01-21T17:00:00+01:00"
+    },
+    {
+      "id": "ridiamoci-sopra-ma-anche-sotto-letture-per-famig",
+      "organizationId": "org-biblioteca-archimede",
+      "illustration": "illustrazione-l-ora-del-racconto-letture-per-famiglie.webp",
+      "title": "Ridiamoci sopra ma anche sotto! – letture per famiglie",
+      "category": "Lettura",
+      "municipality": "Settimo Torinese",
+      "venue": "Biblioteca Archimede, Anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese",
+      "ageMinMonths": 36,
+      "ageMaxMonths": null,
+      "ageLabel": "dai 3 anni",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Info e prenotazioni su cultura0-6.it; info@bibliotecarchimede.it, 011 8028722",
+      "url": "https://www.bibliotecarchimede.it/lora-del-racconto-gennaio-2027/",
+      "description": "Letture divertenti per famiglie a cura dei volontari lettori.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-28T17:00:00+01:00"
+      ],
+      "startsAt": "2027-01-28T17:00:00+01:00"
+    },
+    {
+      "id": "ugualmente-diversi-percorso-di-letture",
+      "organizationId": "org-biblioteca-archimede",
+      "illustration": "illustrazione-l-ora-del-racconto-letture-per-famiglie.webp",
+      "title": "Ugualmente diversi – percorso di letture",
+      "category": "Lettura",
+      "municipality": "Settimo Torinese",
+      "venue": "Biblioteca Archimede, Anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Info e prenotazioni su cultura0-6.it; info@bibliotecarchimede.it, 011 8028722",
+      "url": "https://www.bibliotecarchimede.it/lora-del-racconto-gennaio-2027/",
+      "description": "Percorso di letture su diversità, unicità e inclusione.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-16T10:30:00+01:00"
+      ],
+      "startsAt": "2027-01-16T10:30:00+01:00"
+    },
+    {
+      "id": "ma-perche-percorso-di-letture",
+      "organizationId": "org-biblioteca-archimede",
+      "illustration": "illustrazione-l-ora-del-racconto-letture-per-famiglie.webp",
+      "title": "Ma perché? – percorso di letture",
+      "category": "Lettura",
+      "municipality": "Settimo Torinese",
+      "venue": "Biblioteca Archimede, Anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Info e prenotazioni su cultura0-6.it; info@bibliotecarchimede.it, 011 8028722",
+      "url": "https://www.bibliotecarchimede.it/lora-del-racconto-gennaio-2027/",
+      "description": "Esplorazione del mondo attraverso le domande dei bambini.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-23T10:30:00+01:00"
+      ],
+      "startsAt": "2027-01-23T10:30:00+01:00"
+    },
+    {
+      "id": "cose-dell-altro-mondo-percorso-di-letture",
+      "organizationId": "org-biblioteca-archimede",
+      "illustration": "illustrazione-l-ora-del-racconto-letture-per-famiglie.webp",
+      "title": "Cose dell'altro mondo – percorso di letture",
+      "category": "Lettura",
+      "municipality": "Settimo Torinese",
+      "venue": "Biblioteca Archimede, Anfiteatro Sala 0-15 · piazza Campidoglio 50, Settimo Torinese",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "ageLabel": "Età non indicata",
+      "costLabel": "Gratuito (attività in biblioteca)",
+      "costBand": "free",
+      "booking": "Info e prenotazioni su cultura0-6.it; info@bibliotecarchimede.it, 011 8028722",
+      "url": "https://www.bibliotecarchimede.it/lora-del-racconto-gennaio-2027/",
+      "description": "Viaggio tra mondi immaginari e creature fantastiche.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-30T10:30:00+01:00"
+      ],
+      "startsAt": "2027-01-30T10:30:00+01:00"
+    },
+    {
+      "id": "la-befana-vien-di-notte-giochi-curiosi-e-dove-tr",
+      "organizationId": "org-3",
+      "illustration": "icona-laboratorio.webp",
+      "title": "La Befana vien di notte: giochi curiosi e dove trovarli",
+      "category": "Laboratorio",
+      "municipality": "Torino",
+      "venue": "MAcA – Museo A come Ambiente · corso Umbria 90, Torino",
+      "ageMinMonths": 72,
+      "ageMaxMonths": null,
+      "ageLabel": "età consigliata 6-80 anni (bambini con adulti)",
+      "costLabel": "7 € a bambino; 1 accompagnatore 1,50 €, altri 7 €",
+      "costBand": "paid",
+      "booking": "Prenotazione obbligatoria: info@acomeambiente.org, 011 070.25.35",
+      "url": "https://www.acomeambiente.org/blog/2026/12/02/laboratorio-la-befana-vien-di-notte-giochi-curiosi-e-dove-trovarli-5/",
+      "description": "Laboratorio dell'Epifania: si aiutano la Befana a costruire giochi divertenti e sostenibili con materiali di recupero.",
+      "discoverySources": [],
+      "verificationMethod": "Pagina originale dell’organizzatore letta il 31 dicembre 2026.",
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "occurrences": [
+        "2027-01-06T16:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-06T16:00:00+01:00": "2027-01-06T18:00:00+01:00"
+      },
       "startsAt": "2027-01-06T16:00:00+01:00"
     }
   ],
@@ -30211,6 +30756,32 @@
       "rightsStatus": "da_valutare",
       "acquisitionMethod": "manuale",
       "notes": "Aggiunta con il giro del lunedì 28 dicembre 2026."
+    },
+    {
+      "id": "org-comune-sestriere",
+      "name": "Comune di Sestriere – Biblioteca",
+      "category": "Comuni",
+      "municipality": "Sestriere",
+      "url": "https://www.comune.sestriere.to.it/it-it/novita/avvisi",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-31",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del giovedì 31 dicembre 2026."
+    },
+    {
+      "id": "org-teatro-colosseo",
+      "name": "Teatro Colosseo",
+      "category": "Teatri",
+      "municipality": "Torino",
+      "url": "https://www.teatrocolosseo.it/stagione",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-31",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta con il giro del giovedì 31 dicembre 2026."
     }
   ]
 }
