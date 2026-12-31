@@ -20962,17 +20962,21 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-31",
       "scheduleType": "limited_series",
       "occurrences": [
         "2026-12-17T17:00:00+01:00",
         "2026-12-18T10:30:00+01:00",
-        "2026-12-19T10:30:00+01:00"
+        "2026-12-19T10:30:00+01:00",
+        "2027-01-04T10:30:00+01:00",
+        "2027-01-05T10:30:00+01:00"
       ],
       "occurrenceEnds": {
         "2026-12-17T17:00:00+01:00": "2026-12-17T18:00:00+01:00",
         "2026-12-18T10:30:00+01:00": "2026-12-18T11:30:00+01:00",
-        "2026-12-19T10:30:00+01:00": "2026-12-19T11:30:00+01:00"
+        "2026-12-19T10:30:00+01:00": "2026-12-19T11:30:00+01:00",
+        "2027-01-04T10:30:00+01:00": "2027-01-04T11:30:00+01:00",
+        "2027-01-05T10:30:00+01:00": "2027-01-05T11:30:00+01:00"
       },
       "startsAt": "2026-12-17T17:00:00+01:00"
     },
@@ -20998,13 +21002,17 @@
       "isExample": false,
       "accessibility": "Da chiedere all’organizzatore",
       "status": "published",
-      "verifiedAt": "2026-12-07",
-      "scheduleType": "single",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "limited_series",
       "occurrences": [
-        "2026-12-19T16:30:00+01:00"
+        "2026-12-19T16:30:00+01:00",
+        "2027-01-04T16:30:00+01:00",
+        "2027-01-05T16:30:00+01:00"
       ],
       "occurrenceEnds": {
-        "2026-12-19T16:30:00+01:00": "2026-12-19T17:30:00+01:00"
+        "2026-12-19T16:30:00+01:00": "2026-12-19T17:30:00+01:00",
+        "2027-01-04T16:30:00+01:00": "2027-01-04T17:30:00+01:00",
+        "2027-01-05T16:30:00+01:00": "2027-01-05T17:30:00+01:00"
       },
       "startsAt": "2026-12-19T16:30:00+01:00"
     },
@@ -27290,6 +27298,67 @@
         "2027-01-06T16:00:00+01:00": "2027-01-06T18:00:00+01:00"
       },
       "startsAt": "2027-01-06T16:00:00+01:00"
+    },
+    {
+      "discoverySources": [],
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "illustration": "icona-festa.webp",
+      "category": "Festa",
+      "costLabel": "Prezzo non indicato, probabilmente gratuito. Da verificare con l'organizzatore",
+      "costBand": "free",
+      "id": "arriva-la-befana-animazione-itinerante-a-to-dream",
+      "organizationId": "org-to-dream",
+      "title": "Arriva la Befana! – animazione itinerante a To Dream",
+      "municipality": "Torino",
+      "venue": "Centro commerciale To Dream · via Florence Nightingale 9, Torino",
+      "ageLabel": "Famiglie",
+      "booking": "Telefonare per conferma: la pagina di To Dream dice solo «nel corso del pomeriggio» (orario 15–19.30 da Turismo Torino)",
+      "url": "https://www.todream.it/arriva-la-befana-un-pomeriggio-di-festa-per-chiudere-le-festivita-a-to-dream/",
+      "description": "Per l'Epifania la Befana gira tra i viali di To Dream con uno spettacolo itinerante per i più piccoli e i genitori.",
+      "verificationMethod": "Pagina di To Dream letta il 31 dicembre 2026; orario da Turismo Torino. Pubblicato su decisione di Manlio del 31/12.",
+      "occurrences": [
+        "2027-01-06T15:00:00+01:00"
+      ],
+      "occurrenceEnds": {
+        "2027-01-06T15:00:00+01:00": "2027-01-06T19:30:00+01:00"
+      },
+      "startsAt": "2027-01-06T15:00:00+01:00"
+    },
+    {
+      "discoverySources": [],
+      "verifiedBy": "Ricerca assistita su fonte originale",
+      "isExample": false,
+      "accessibility": "Da chiedere all’organizzatore",
+      "status": "published",
+      "verifiedAt": "2026-12-31",
+      "scheduleType": "single",
+      "ageMinMonths": null,
+      "ageMaxMonths": null,
+      "illustration": "icona-festa.webp",
+      "category": "Festa",
+      "costLabel": "Prezzo non indicato, probabilmente gratuito. Da verificare con l'organizzatore",
+      "costBand": "free",
+      "id": "accendi-la-befana-avigliana",
+      "organizationId": "org-ucaa-avigliana",
+      "title": "Accendi la Befana – festa in piazzetta De André",
+      "municipality": "Avigliana",
+      "venue": "Piazzetta De André · Avigliana",
+      "ageLabel": "Età non indicata",
+      "booking": "Non indicata",
+      "url": "https://avigliananotizie.it/vivi-il-natale-2026-ad-avigliana/",
+      "description": "La tradizionale festa con l'arrivo della Befana che chiude le feste di Natale ad Avigliana, a cura dei commercianti con la Pro Loco.",
+      "verificationMethod": "Notizia di AVIGLIAN@ notizie letta il 31 dicembre 2026. Pubblicato su decisione di Manlio del 31/12.",
+      "occurrences": [
+        "2027-01-06T16:00:00+01:00"
+      ],
+      "startsAt": "2027-01-06T16:00:00+01:00"
     }
   ],
   "organizations": [
@@ -30782,6 +30851,32 @@
       "rightsStatus": "da_valutare",
       "acquisitionMethod": "manuale",
       "notes": "Aggiunta con il giro del giovedì 31 dicembre 2026."
+    },
+    {
+      "id": "org-to-dream",
+      "name": "To Dream – centro commerciale",
+      "category": "Feste",
+      "municipality": "Torino",
+      "url": "https://www.todream.it/",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-31",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta il 31 dicembre 2026 (decisione di Manlio)."
+    },
+    {
+      "id": "org-ucaa-avigliana",
+      "name": "Unione Commercianti e Artigiani di Avigliana",
+      "category": "Feste",
+      "municipality": "Avigliana",
+      "url": "https://avigliananotizie.it/vivi-il-natale-2026-ad-avigliana/",
+      "sourceType": "originale",
+      "verificationStatus": "canale_consultato",
+      "lastCheckedAt": "2026-12-31",
+      "rightsStatus": "da_valutare",
+      "acquisitionMethod": "manuale",
+      "notes": "Aggiunta il 31 dicembre 2026 (decisione di Manlio)."
     }
   ]
 }
