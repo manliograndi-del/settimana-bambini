@@ -26798,7 +26798,7 @@
     {
       "id": "piccole-letture-ad-un-passo-dalla-scuola",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-piccole-letture-ad-un-passo-dalla-scuola.webp",
       "title": "Piccole letture… ad un passo dalla scuola",
       "category": "Lettura",
       "municipality": "Torino",
@@ -26842,7 +26842,7 @@
     {
       "id": "dov-e-finito-l-uovonero-letture-0-6-anni",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-dov-e-finito-l-uovonero-letture-0-6-anni.webp",
       "title": "Dov'è finito l'uovonero? – letture 0-6 anni",
       "category": "Lettura",
       "municipality": "Torino",
@@ -26908,7 +26908,7 @@
     {
       "id": "abbasso-i-muri-letture-sul-bibliobus-piazza-sant",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-abbasso-i-muri-letture-sul-bibliobus-piazza-sant.webp",
       "title": "Abbasso i muri – letture sul Bibliobus (piazza Santa Giulia)",
       "category": "Lettura",
       "municipality": "Torino",
@@ -26940,7 +26940,7 @@
     {
       "id": "abbasso-i-muri-letture-sul-bibliobus-via-osasco",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-abbasso-i-muri-letture-sul-bibliobus-piazza-sant.webp",
       "title": "Abbasso i muri – letture sul Bibliobus (via Osasco)",
       "category": "Lettura",
       "municipality": "Torino",
@@ -26972,7 +26972,7 @@
     {
       "id": "alla-scoperta-delle-terre-di-mezzo-letture-0-6-a",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-alla-scoperta-delle-terre-di-mezzo-letture-0-6-a.webp",
       "title": "Alla scoperta delle Terre di Mezzo – letture 0-6 anni",
       "category": "Lettura",
       "municipality": "Torino",
@@ -27006,7 +27006,7 @@
     {
       "id": "la-magia-del-kamishibai",
       "organizationId": "org-35",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-la-magia-del-kamishibai.webp",
       "title": "La magia del Kamishibai",
       "category": "Lettura",
       "municipality": "Torino",
@@ -27038,7 +27038,7 @@
     {
       "id": "letture-della-befana",
       "organizationId": "org-comune-sestriere",
-      "illustration": "icona-lettura.webp",
+      "illustration": "illustrazione-letture-della-befana.webp",
       "title": "Letture della Befana",
       "category": "Lettura",
       "municipality": "Sestriere",
@@ -27067,7 +27067,7 @@
     {
       "id": "roby-jenny-e-lorenzist-modalita-teatro-la-sfida",
       "organizationId": "org-teatro-colosseo",
-      "illustration": "icona-teatro.webp",
+      "illustration": "illustrazione-roby-jenny-e-lorenzist-modalita-teatro-la-sfida.webp",
       "title": "Roby, Jenny e Lorenzist – Modalità Teatro: La Sfida",
       "category": "Teatro",
       "municipality": "Torino",
@@ -27270,7 +27270,7 @@
     {
       "id": "la-befana-vien-di-notte-giochi-curiosi-e-dove-tr",
       "organizationId": "org-3",
-      "illustration": "icona-laboratorio.webp",
+      "illustration": "illustrazione-la-befana-vien-di-notte-giochi-curiosi-e-dove-tr.webp",
       "title": "La Befana vien di notte: giochi curiosi e dove trovarli",
       "category": "Laboratorio",
       "municipality": "Torino",
@@ -27309,7 +27309,7 @@
       "scheduleType": "single",
       "ageMinMonths": null,
       "ageMaxMonths": null,
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-arriva-la-befana-animazione-itinerante-a-to-dream.webp",
       "category": "Festa",
       "costLabel": "Prezzo non indicato, probabilmente gratuito. Da verificare con l'organizzatore",
       "costBand": "free",
@@ -27341,7 +27341,7 @@
       "scheduleType": "single",
       "ageMinMonths": null,
       "ageMaxMonths": null,
-      "illustration": "icona-festa.webp",
+      "illustration": "illustrazione-accendi-la-befana-avigliana.webp",
       "category": "Festa",
       "costLabel": "Prezzo non indicato, probabilmente gratuito. Da verificare con l'organizzatore",
       "costBand": "free",

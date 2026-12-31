@@ -12140,5 +12140,104 @@
     "asset": "illustrazione-la-grande-parata-dei-trampolieri-per-l-epifania.png",
     "generatedOn": "2026-12-28",
     "prompt": "Style reference: stile-551.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 724"
+  },
+  {
+    "eventId": "piccole-letture-ad-un-passo-dalla-scuola",
+    "title": "Piccole letture… ad un passo dalla scuola",
+    "source": "https://bct.comune.torino.it/eventi-attivita/piccole-letture-ad-un-passo-dalla-scuola",
+    "description": "Ogni lunedì pomeriggio letture ad alta voce per bambine e bambini da 0 a 6 anni e le loro famiglie, con il personale della biblioteca e i volontari del Servizio Civile.",
+    "asset": "illustrazione-piccole-letture-ad-un-passo-dalla-scuola.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 727"
+  },
+  {
+    "eventId": "dov-e-finito-l-uovonero-letture-0-6-anni",
+    "title": "Dov'è finito l'uovonero? – letture 0-6 anni",
+    "source": "https://bct.comune.torino.it/eventi-attivita/dove-finito-luovonero",
+    "description": "Letture ad alta voce per bambini e famiglie: alle 10 per la fascia 0-3 anni, alle 11 per i 4-6 anni, con le volontarie del Servizio Civile.",
+    "asset": "illustrazione-dov-e-finito-l-uovonero-letture-0-6-anni.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 728"
+  },
+  {
+    "eventId": "abbasso-i-muri-letture-sul-bibliobus-piazza-sant",
+    "title": "Abbasso i muri – letture sul Bibliobus (piazza Santa Giulia)",
+    "source": "https://bct.comune.torino.it/eventi-attivita/abbasso-i-muri",
+    "description": "Per il Giorno della Memoria, letture sul Bibliobus con storie che insegnano a costruire ponti invece di muri, per bambini dai 3 anni.",
+    "asset": "illustrazione-abbasso-i-muri-letture-sul-bibliobus-piazza-sant.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 729"
+  },
+  {
+    "eventId": "abbasso-i-muri-letture-sul-bibliobus-via-osasco",
+    "title": "Abbasso i muri – letture sul Bibliobus (via Osasco)",
+    "source": "https://bct.comune.torino.it/eventi-attivita/abbasso-i-muri-0",
+    "description": "Per il Giorno della Memoria, letture sul Bibliobus con storie che insegnano a costruire ponti invece di muri, per bambini dai 3 anni.",
+    "asset": "illustrazione-abbasso-i-muri-letture-sul-bibliobus-piazza-sant.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 729"
+  },
+  {
+    "eventId": "alla-scoperta-delle-terre-di-mezzo-letture-0-6-a",
+    "title": "Alla scoperta delle Terre di Mezzo – letture 0-6 anni",
+    "source": "https://bct.comune.torino.it/eventi-attivita/alla-scoperta-delle-terre-di-mezzo",
+    "description": "Letture ad alta voce per bambini e famiglie: alle 10 per i piccoli 0-3 anni, alle 11 per i 4-6 anni, con le volontarie del Servizio Civile.",
+    "asset": "illustrazione-alla-scoperta-delle-terre-di-mezzo-letture-0-6-a.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-539.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 730"
+  },
+  {
+    "eventId": "la-magia-del-kamishibai",
+    "title": "La magia del Kamishibai",
+    "source": "https://bct.comune.torino.it/eventi-attivita/la-magia-del-kamishibai",
+    "description": "Lettura animata con il kamishibai, il teatrino di legno giapponese dove le storie scorrono per immagini, accompagnata da musica.",
+    "asset": "illustrazione-la-magia-del-kamishibai.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 731"
+  },
+  {
+    "eventId": "letture-della-befana",
+    "title": "Letture della Befana",
+    "source": "https://www.comune.sestriere.to.it/it-it/novita/avvisi/2026/news-comunicati-stampa/sestriere-aggiornamento-calendario-appuntamenti-ed-eventi-festivita-natalizie-412047-1-d0d51cac520fc2b04d4c7a301e74cf75",
+    "description": "Pomeriggio di letture a tema Befana nella biblioteca di Sestriere, con distribuzione di caramelle da parte della Pro Loco.",
+    "asset": "illustrazione-letture-della-befana.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 732"
+  },
+  {
+    "eventId": "roby-jenny-e-lorenzist-modalita-teatro-la-sfida",
+    "title": "Roby, Jenny e Lorenzist – Modalità Teatro: La Sfida",
+    "source": "https://www.teatrocolosseo.it/stagione/2027-01-09/2027-01-09/Roby--Jenny-E-Lorenzist",
+    "description": "Spettacolo dal vivo dei creator Roby, Jenny e Lorenzist, nati su Roblox: giochi, sfide e interazione con il pubblico di bambini e ragazzi.",
+    "asset": "illustrazione-roby-jenny-e-lorenzist-modalita-teatro-la-sfida.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 733"
+  },
+  {
+    "eventId": "la-befana-vien-di-notte-giochi-curiosi-e-dove-tr",
+    "title": "La Befana vien di notte: giochi curiosi e dove trovarli",
+    "source": "https://www.acomeambiente.org/blog/2026/12/02/laboratorio-la-befana-vien-di-notte-giochi-curiosi-e-dove-trovarli-5/",
+    "description": "Laboratorio dell'Epifania: si aiutano la Befana a costruire giochi divertenti e sostenibili con materiali di recupero.",
+    "asset": "illustrazione-la-befana-vien-di-notte-giochi-curiosi-e-dove-tr.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-535.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 734"
+  },
+  {
+    "eventId": "arriva-la-befana-animazione-itinerante-a-to-dream",
+    "title": "Arriva la Befana! – animazione itinerante a To Dream",
+    "source": "https://www.todream.it/arriva-la-befana-un-pomeriggio-di-festa-per-chiudere-le-festivita-a-to-dream/",
+    "description": "Per l'Epifania la Befana gira tra i viali di To Dream con uno spettacolo itinerante per i più piccoli e i genitori.",
+    "asset": "illustrazione-arriva-la-befana-animazione-itinerante-a-to-dream.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-536.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 735"
+  },
+  {
+    "eventId": "accendi-la-befana-avigliana",
+    "title": "Accendi la Befana – festa in piazzetta De André",
+    "source": "https://avigliananotizie.it/vivi-il-natale-2026-ad-avigliana/",
+    "description": "La tradizionale festa con l'arrivo della Befana che chiude le feste di Natale ad Avigliana, a cura dei commercianti con la Pro Loco.",
+    "asset": "illustrazione-accendi-la-befana-avigliana.png",
+    "generatedOn": "2026-12-31",
+    "prompt": "Style reference: stile-536.jpg from Manlio's EsempiGrafica folder, Google Flow Nano Banana 3, 2x2 sheet, tile 736"
   }
 ]
